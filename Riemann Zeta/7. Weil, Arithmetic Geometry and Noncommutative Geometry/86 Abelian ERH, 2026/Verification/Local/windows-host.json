@@ -1,0 +1,11 @@
+{
+  "run_id": "20261202T091437Z-60d6d5be",
+  "checked_utc": "2026-12-02T10:23:31.8357483Z",
+  "container_state": "exited",
+  "vm_max_map_count": 262144,
+  "active_swaps": [
+    "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority",
+    "/dev/sdc                                partition\t8388608\t\t121532\t\t-2"
+  ],
+  "temporary_swap_removed": true
+}

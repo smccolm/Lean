@@ -1,0 +1,35 @@
+/- This file is appended to the pinned unconditional source by verify.py. -/
+namespace Node86Verification
+
+open AbelianERH.Unconditional
+
+/-- Check the field hypotheses and target without relying on the project's ERH abbreviation. -/
+theorem strip (K : Type) [Field K] [NumberField K] [IsAbelianGalois ℚ K]
+    (Z : ℂ → ℂ) (hhol : DifferentiableOn ℂ Z {1}ᶜ)
+    (hseries : ∀ s : ℂ, 1 < s.re → Z s = NumberField.dedekindZeta K s)
+    (s : ℂ) (hl : 0 < s.re) (hr : s.re < 1) (hz : Z s = 0) : s.re = 1 / 2 :=
+  abelianERH K Z ⟨hhol, hseries⟩ s hl hr hz
+
+/-- There exists an actual continuation with this property. -/
+theorem witness (K : Type) [Field K] [NumberField K] [IsAbelianGalois ℚ K] :
+    ∃ Z : ℂ → ℂ, (DifferentiableOn ℂ Z {1}ᶜ ∧
+      ∀ s : ℂ, 1 < s.re → Z s = NumberField.dedekindZeta K s) ∧
+      ∀ s : ℂ, 0 < s.re → s.re < 1 → Z s = 0 → s.re = 1 / 2 :=
+  ⟨GroundTheory.Global.continuedDedekindZeta K, isDedekindZeta_continuedDedekindZeta K,
+    fun s hl hr hz => abelian_continuedDedekindZeta_zero K s hl hr hz⟩
+
+-- Each guard fails the run if the advertised theorem accepts the altered type.
+example (K : Type) [Field K] [NumberField K] : True := by
+  fail_if_success have _h : ERH.ExtendedRiemannHypothesis K := abelianERH K
+  trivial
+
+example (K : Type) [Field K] [NumberField K] [IsAbelianGalois ℚ K]
+    (s : ℂ) (hl : 0 < s.re) (hr : s.re < 1)
+    (hz : GroundTheory.Global.continuedDedekindZeta K s = 0) : s.re = 1 / 2 := by
+  fail_if_success have _h : s.re = 1 / 3 := abelian_continuedDedekindZeta_zero K s hl hr hz
+  exact abelian_continuedDedekindZeta_zero K s hl hr hz
+
+end Node86Verification
+
+#print axioms Node86Verification.strip
+#print axioms Node86Verification.witness

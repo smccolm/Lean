@@ -1,0 +1,26 @@
+import AbelianERH
+
+namespace Node86Verification
+
+local instance : IsCyclotomicExtension {(4 : ℕ)} ℚ (CyclotomicField 4 ℚ) := by
+  have : NeZero ((4 : ℕ) : ℚ) := ⟨by norm_num⟩
+  exact CyclotomicField.isCyclotomicExtension 4 ℚ
+
+local instance : IsAbelianGalois ℚ (CyclotomicField 4 ℚ) :=
+  IsCyclotomicExtension.isAbelianGalois {(4 : ℕ)} ℚ (CyclotomicField 4 ℚ)
+
+/-- The fourth cyclotomic field is a degree-two extension of the rationals. -/
+theorem fourthCyclotomicDegree : Module.finrank ℚ (CyclotomicField 4 ℚ) = 2 := calc
+  _ = Nat.totient 4 := IsCyclotomicExtension.finrank (CyclotomicField 4 ℚ)
+    (Polynomial.cyclotomic.irreducible_rat (show 0 < 4 by decide))
+  _ = 2 := by decide
+
+/-- Apply the abelian theorem to this specific field, with no field-class premises. -/
+theorem fourthCyclotomicSpecialization (h : AbelianERH.AbelianERHStatement) :
+    ERH.ExtendedRiemannHypothesis (CyclotomicField 4 ℚ) :=
+  h (CyclotomicField 4 ℚ)
+
+end Node86Verification
+
+#print axioms Node86Verification.fourthCyclotomicDegree
+#print axioms Node86Verification.fourthCyclotomicSpecialization

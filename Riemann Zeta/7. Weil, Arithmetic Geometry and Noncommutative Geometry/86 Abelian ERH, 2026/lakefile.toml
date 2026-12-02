@@ -1,0 +1,26 @@
+name = "Node86"
+srcDir = "Proof"
+defaultTargets = ["Node86"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "tree"
+path = ".lake/local/tree"
+
+[[require]]
+name = "Artin"
+path = ".lake/local/Artin"
+
+[[require]]
+name = "Erdos985"
+git = "https://github.com/senamakel/erdos-985.git"
+rev = "9538edb73dc72c8fdc04b4e0df076c8930ee2fba"
+
+[[lean_lib]]
+name = "AbelianERH"
+
+[[lean_lib]]
+name = "Node86"

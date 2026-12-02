@@ -1,0 +1,47 @@
+con-leche: reading Node86.Endpoint
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 160952 modules t=30.3s RSS=0.10G
+con-leche: read: loaded 42576 modules (26%), 1357302 constants t=60.0s RSS=7.04G
+con-leche: read: loaded 137535 modules (85%), 2174367 constants t=120.0s RSS=16.37G
+con-leche: read: merging the constants of 160952 modules t=146.4s RSS=19.31G
+con-leche: read: checking the blocks of 2342638 constants t=148.1s RSS=19.42G
+con-leche: read: emitting records from 79 constants t=148.8s RSS=19.46G
+con-leche: parse done: 1483228 fold records — the file's 1483228, 0 built-in prelude records synthesised t=172.5s (parse 172.5s)
+con-leche: checking: 1483228 declarations on 6 workers t=179.4s
+con-leche: check 150524 (10%) t=239.4s busy=5/6
+con-leche: check 239479 (16%) t=299.4s busy=4/6
+con-leche: check 318428 (21%) t=359.4s busy=5/6
+con-leche: check 359059 (24%) t=419.4s busy=5/6
+con-leche: check 402086 (27%) t=479.4s busy=5/6
+con-leche: check 446320 (30%) t=539.4s busy=5/6
+con-leche: check 504693 (34%) t=599.5s busy=5/6
+con-leche: check 531377 (35%) t=659.5s busy=5/6
+con-leche: check 565727 (38%) t=719.5s busy=5/6
+con-leche: check 610454 (41%) t=779.5s busy=5/6, oldest theorem _private.src.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ChebyshevPrimeBounds.SmallLoop.0.PI.PC.loop_run._proof_1_1 (#603466) 10.771s
+con-leche: check 645218 (43%) t=839.6s busy=5/6
+con-leche: check 672555 (45%) t=899.6s busy=5/6
+con-leche: check 732267 (49%) t=959.6s busy=5/6
+con-leche: check 795877 (53%) t=1019.6s busy=5/6
+con-leche: check 825140 (55%) t=1079.6s busy=5/6
+con-leche: check 855279 (57%) t=1139.6s busy=5/6
+con-leche: check 878975 (59%) t=1199.6s busy=5/6
+con-leche: check 908440 (61%) t=1259.6s busy=5/6
+con-leche: check 945591 (63%) t=1319.6s busy=5/6
+con-leche: check 1004019 (67%) t=1379.6s busy=5/6
+con-leche: check 1059698 (71%) t=1439.6s busy=5/6
+con-leche: check 1115329 (75%) t=1499.6s busy=5/6
+con-leche: check 1158340 (78%) t=1559.6s busy=5/6
+con-leche: check 1213993 (81%) t=1619.6s busy=5/6
+con-leche: check 1236062 (83%) t=1679.6s busy=5/6
+con-leche: check 1273752 (85%) t=1739.6s busy=5/6
+con-leche: check 1321548 (89%) t=1799.6s busy=5/6
+con-leche: check 1369428 (92%) t=1859.6s busy=5/6
+con-leche: check 1429275 (96%) t=1919.6s busy=5/6
+con-leche: check 1457809 (98%) t=1979.6s busy=5/6
+con-leche: check done: 1483228 declarations t=2021.4s (check 1848.8s)
+con-leche: done: parse 172.5s, check 1848.8s, 6 workers t=2021.4s
+con-leche: stats: phases: parse 172.5s (index 7.8s), check 1848.8s
+con-leche: stats: check pool: 1841.928s wall, 6 workers, 1483228 records, busy 11043.225s (99.9%); tail 0.763s after the last start, 6 busy then, 0.273s worker-time in it (5.9%)
+con-leche: stats: slowest checks: 30.815s theorem _private.src.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ChebyshevPrimeBounds.SmallLoop.0.PI.PC.loop_run._proof_1_1 (#603466); 15.845s theorem _private.src.Formalism.PadicSubsetSums.StableGradedCounts.IRRPrimeRecipSum.0.Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#293842); 11.415s theorem GlobalTheory.Mem.R3.SelectionPairing.sp_pin (#890543); 11.031s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1222128); 9.579s theorem GlobalTheory.Reg.exists_scharts_of_covers (#638830)
+con-leche: stats: peak RSS 19.88 GiB
+con-leche: accepted 1483228 declarations (--verified)

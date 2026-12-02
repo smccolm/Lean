@@ -1,0 +1,12 @@
+diff --git a/ConLeche/Verify/Cached/DiscC4.lean b/ConLeche/Verify/Cached/DiscC4.lean
+--- a/ConLeche/Verify/Cached/DiscC4.lean
++++ b/ConLeche/Verify/Cached/DiscC4.lean
+@@ -531,7 +531,7 @@
+   ∀ k ∈ pend, Expr.WScoped d k ∧ ∀ v, Runs ((fueledFns mode eager env).whnfCore c d e) v →
+     Runs ((fueledFns mode eager env).whnfCore c d k) v
+ 
+-@[conleche_grind] theorem PendOK.nil {c : Bool} {d : Nat} {e : Expr} :
++@[conleche_grind .] theorem PendOK.nil {c : Bool} {d : Nat} {e : Expr} :
+     PendOK mode eager env c d [] e := by
+   intro k hk; exact nomatch hk
+ 

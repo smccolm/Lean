@@ -1,0 +1,96 @@
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+⚠ [18251/18277] Built AbelianERH.Statement (3.7s)
+warning: AbelianERH/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18277] Ran AbelianERH.Statement:irArts
+warning: AbelianERH/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18277] Built AbelianERH.DirichletExp (4.3s)
+warning: AbelianERH/DirichletExp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18277] Ran AbelianERH.DirichletExp:irArts
+warning: AbelianERH/DirichletExp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18277] Built Artin.Statement (4.3s)
+warning: Artin/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18277] Ran Artin.Statement:irArts
+warning: Artin/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18257/18277] Built Artin.Interfaces (3.5s)
+✔ [18259/18277] Built Artin.Kummer.Degree (7.1s)
+✔ [18261/18277] Built Artin.Analytic.Interface (3.7s)
+✔ [18263/18277] Built Artin.Analytic.Continuation (3.5s)
+✔ [18265/18277] Built Artin.Analytic.Splitting (4.5s)
+⚠ [18267/18277] Built Artin.Analytic.Core.VonMangoldt (4.9s)
+warning: Artin/Analytic/Core/VonMangoldt.lean:71:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:79:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:96:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:96:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:97:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:97:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:106:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:122:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:47:29: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Artin/Analytic/Core/VonMangoldt.lean:184:56: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:209:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:224:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:224:61: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:271:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:279:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:575:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:575:61: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18269/18277] Built AbelianERH.Factorisation (4.4s)
+✔ [18271/18277] Built AbelianERH.Cyclotomic (4.1s)
+✔ [18273/18277] Built AbelianERH.Subfield (5.1s)
+✔ [18275/18277] Built AbelianERH (3.5s)
+Build completed successfully (18277 jobs).

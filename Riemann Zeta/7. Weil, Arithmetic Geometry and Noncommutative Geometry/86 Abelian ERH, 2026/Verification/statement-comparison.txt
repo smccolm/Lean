@@ -1,0 +1,12 @@
+PASS IsDedekindZeta: identical declaration after whitespace normalization.
+PASS ExtendedRiemannHypothesis: identical declaration after whitespace normalization.
+PASS DirichletLZerosOnLine: identical declaration after whitespace normalization.
+Reference formal-conjectures file SHA256 7699274d57b7af381004e7574c0de93478e84bcf8d2ae87f649fb3cbba832152
+Scanned these first-party Lean sources for proof escapes and assumptions:
+AbelianERH/Cyclotomic.lean
+AbelianERH/DirichletExp.lean
+AbelianERH/Factorisation.lean
+AbelianERH/Statement.lean
+AbelianERH/Subfield.lean
+AbelianERH.lean
+Unconditional/AbelianERHUnconditional.lean

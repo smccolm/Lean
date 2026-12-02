@@ -1,0 +1,1676 @@
+﻿{
+    "schemaVersion":  1,
+    "verifierVersion":  "gm-foundation-freeze-v1",
+    "verifierSha256":  "c648a0dff965aa0585c2d693fcc08e315828193b64daee232d35b98ced33111b",
+    "publicationContractVersion":  "GM-PUBLICATION-CONTRACT-v1",
+    "mode":  "development",
+    "status":  "PASS",
+    "timestamp":  "2026-12-02T02:14:40.4712387-07:00",
+    "timezone":  "Yukon Standard Time",
+    "repositoryRoot":  "E:\\Lean",
+    "projectPath":  "E:\\Lean\\Riemann Zeta",
+    "git":  {
+                "commit":  "bed45b21cb18f26f4d234422ebaa8b17e6624f05",
+                "branch":  "main",
+                "dirty":  true
+            },
+    "toolchain":  "leanprover/lean4:v4.30.0",
+    "leanVersion":  "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+    "lakeVersion":  "Lake version 5.0.0-src+d024af0 (Lean version 4.30.0)",
+    "dependencies":  [
+                         {
+                             "name":  "mathlib",
+                             "revision":  "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+                             "url":  "https://github.com/leanprover-community/mathlib4.git"
+                         },
+                         {
+                             "name":  "PrimeNumberTheoremAnd",
+                             "revision":  "4ecb950126c4290293c5662dfe0e884123171df5",
+                             "url":  "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd.git"
+                         },
+                         {
+                             "name":  "plausible",
+                             "revision":  "a456461b368b71d2accd95234832cd9c174b5437",
+                             "url":  "https://github.com/leanprover-community/plausible"
+                         },
+                         {
+                             "name":  "LeanSearchClient",
+                             "revision":  "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+                             "url":  "https://github.com/leanprover-community/LeanSearchClient"
+                         },
+                         {
+                             "name":  "importGraph",
+                             "revision":  "515cf9d0c00ece5e661f6de4326a53dedc1e8ea1",
+                             "url":  "https://github.com/leanprover-community/import-graph"
+                         },
+                         {
+                             "name":  "proofwidgets",
+                             "revision":  "a84b3e2475d5c5ab979567b1ad8aea21b764bcf8",
+                             "url":  "https://github.com/leanprover-community/ProofWidgets4"
+                         },
+                         {
+                             "name":  "aesop",
+                             "revision":  "558915ae105bfd8074e22d597613d1961822adc2",
+                             "url":  "https://github.com/leanprover-community/aesop"
+                         },
+                         {
+                             "name":  "Qq",
+                             "revision":  "a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c",
+                             "url":  "https://github.com/leanprover-community/quote4"
+                         },
+                         {
+                             "name":  "batteries",
+                             "revision":  "32dc18cde3684679f3c003de608743b57498c56f",
+                             "url":  "https://github.com/leanprover-community/batteries"
+                         },
+                         {
+                             "name":  "Cli",
+                             "revision":  "6b907cf12b2e445ccb7c24bc208ef04a1f39e84c",
+                             "url":  "https://github.com/leanprover/lean4-cli"
+                         },
+                         {
+                             "name":  "PrimeCert",
+                             "revision":  "beeecef76cb3c72e8710df6dcf693d59e69472af",
+                             "url":  "https://github.com/b-mehta/PrimeCert"
+                         },
+                         {
+                             "name":  "leancert",
+                             "revision":  "87c4ec2af2b18227ca2c98c4459c3ea60b88ce52",
+                             "url":  "https://github.com/alerad/leancert"
+                         },
+                         {
+                             "name":  "checkdecls",
+                             "revision":  "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+                             "url":  "https://github.com/PatrickMassot/checkdecls.git"
+                         },
+                         {
+                             "name":  "LeanArchitect",
+                             "revision":  "b72ae37b08d264cf371f164f4ba60c5257c17727",
+                             "url":  "https://github.com/hanwenzhu/LeanArchitect.git"
+                         }
+                     ],
+    "stages":  [
+                   {
+                       "name":  "Root/default production build",
+                       "command":  "lake build RiemannZeta",
+                       "exitCode":  0,
+                       "warnings":  0,
+                       "tacticInfo":  0,
+                       "informationalBuilds":  0,
+                       "linterFailures":  0,
+                       "passed":  true
+                   },
+                   {
+                       "name":  "Exact publication contract",
+                       "command":  "lake env lean 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/PublicationContract.lean",
+                       "exitCode":  0,
+                       "warnings":  0,
+                       "tacticInfo":  0,
+                       "informationalBuilds":  0,
+                       "linterFailures":  0,
+                       "passed":  true
+                   },
+                   {
+                       "name":  "Retained regression TestExp",
+                       "command":  "lake env lean TestExp.lean",
+                       "exitCode":  0,
+                       "warnings":  0,
+                       "tacticInfo":  0,
+                       "informationalBuilds":  0,
+                       "linterFailures":  0,
+                       "passed":  true
+                   },
+                   {
+                       "name":  "Retained regression test_separated",
+                       "command":  "lake env lean test_separated.lean",
+                       "exitCode":  0,
+                       "warnings":  0,
+                       "tacticInfo":  0,
+                       "informationalBuilds":  0,
+                       "linterFailures":  0,
+                       "passed":  true
+                   },
+                   {
+                       "name":  "Transitive axiom and exact-output audit",
+                       "command":  "lake env lean 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/Audit.lean",
+                       "exitCode":  0,
+                       "warnings":  0,
+                       "tacticInfo":  0,
+                       "informationalBuilds":  0,
+                       "linterFailures":  0,
+                       "passed":  true
+                   },
+                   {
+                       "name":  "Declaration linter gate",
+                       "command":  "lake env lean 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/Lint.lean",
+                       "exitCode":  0,
+                       "warnings":  0,
+                       "tacticInfo":  0,
+                       "informationalBuilds":  0,
+                       "linterFailures":  0,
+                       "passed":  true
+                   }
+               ],
+    "moduleClassification":  [
+                                 {
+                                     "module":  "Audit",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\Audit.lean",
+                                     "classification":  "EXPLICIT_REGRESSION"
+                                 },
+                                 {
+                                     "module":  "CompletedZetaSymmetry",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\CompletedZetaSymmetry.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "CrossNormProduct",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\CrossNormProduct.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "FiniteDirichletPolynomial",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\FiniteDirichletPolynomial.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ArithmeticCoefficients",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ArithmeticCoefficients.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Asymptotics",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Asymptotics.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.BetaDependence",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\BetaDependence.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.CentralTypeI",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\CentralTypeI.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalArgumentPrinciple",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalArgumentPrinciple.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalDensity",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalDensity.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalDetector",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalDetector.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalDichotomy",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalDichotomy.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalEndpointDensity",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalEndpointDensity.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalEndpointSlab",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalEndpointSlab.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalLargeValues",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalLargeValues.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalMoments",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalMoments.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ClassicalPowering",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ClassicalPowering.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DensityReduction",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DensityReduction.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIBesselKernel",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIBesselKernel.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIBesselMellin",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIBesselMellin.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIBesselTransformBridge",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIBesselTransformBridge.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIBiMellin",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIBiMellin.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIComplexLaplace",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIComplexLaplace.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIDelta",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIDelta.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIDeltaSmooth",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIDeltaSmooth.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIDivisorEpsilon",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIDivisorEpsilon.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation12",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation12.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation21",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation21.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation22",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation22.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation22Source",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation22Source.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation23",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation23.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation23Main",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation23Main.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation23Weight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation23Weight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation24",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation24.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation24DoubleDual",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation24DoubleDual.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation26",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation26.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation27",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation27.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation28",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation28.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation29",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation29.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEquation30",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEquation30.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIErrorOptimization",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIErrorOptimization.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIErrorTerms",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIErrorTerms.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEstimates",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEstimates.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIEulerMaclaurin",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIEulerMaclaurin.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIHighOrderEuler",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIHighOrderEuler.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIMellinPairing",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIMellinPairing.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIParametricMellin",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIParametricMellin.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIParametricSmooth",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIParametricSmooth.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIPeriodicBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIPeriodicBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIPointwise",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIPointwise.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIProposition1",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIProposition1.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIProposition1Native",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIProposition1Native.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIPsi",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIPsi.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIReducedModulus",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIReducedModulus.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFISourceCutoffs",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFISourceCutoffs.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFITheorem1",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFITheorem1.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIVoronoiDual",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIVoronoiDual.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIWeight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIWeight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIY0Abel",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIY0Abel.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIY0Mellin",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIY0Mellin.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DFIY0PhysicalMellin",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DFIY0PhysicalMellin.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DirichletPolynomial",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DirichletPolynomial.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DivisorVoronoi",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DivisorVoronoi.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.DyadicTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\DyadicTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Estermann",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Estermann.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ExponentArithmetic",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ExponentArithmetic.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ExtractSeparated",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ExtractSeparated.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.FiniteDensityEndpoint",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\FiniteDensityEndpoint.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.FiniteDensityExponents",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\FiniteDensityExponents.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.FiniteDensityTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\FiniteDensityTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.FiniteScaleAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\FiniteScaleAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.GammaPairBound",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\GammaPairBound.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.GammaVerticalDecay",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\GammaVerticalDecay.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HalaszMontgomery",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HalaszMontgomery.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HeathBrown",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HeathBrown.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HeathBrownReflection",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HeathBrownReflection.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungAbsoluteConvergence",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungAbsoluteConvergence.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveCentralSource",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveCentralSource.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementContourLimit",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementContourLimit.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementGlobalBound",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementGlobalBound.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementGlobalContour",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementGlobalContour.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementSmallContourTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementSmallContourTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementSourceLine",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementSourceLine.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveComplementWholeLine",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveComplementWholeLine.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveDFIConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveDFIConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveDyadic",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveDyadic.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveGlobal",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveGlobal.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveMoment",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveMoment.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveNativeAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveNativeAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungActiveTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungActiveTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungAFE",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungAFE.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungArithmetic",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungArithmetic.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungBetaIntegral",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungBetaIntegral.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungBoundary",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungBoundary.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungBoundaryBound",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungBoundaryBound.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungBoundaryFar",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungBoundaryFar.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungBoxConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungBoxConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungBoxScaleSplit",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungBoxScaleSplit.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCanonicalBox",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCanonicalBox.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralArithmeticBridge",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralArithmeticBridge.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralBetaBridge",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralBetaBridge.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralContinuity",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralContinuity.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralContour",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralContour.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralDifferentiation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralDifferentiation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralExpansion",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralExpansion.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralFubini",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralFubini.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralMaster",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralMaster.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralReassembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralReassembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralResidue",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralResidue.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralResidueLimit",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralResidueLimit.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralSeriesBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralSeriesBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralSeriesFubini",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralSeriesFubini.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralSeriesFubiniNegative",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralSeriesFubiniNegative.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralSourceBridge",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralSourceBridge.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCentralTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCentralTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCFunctionalEquation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCFunctionalEquation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCleaning",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCleaning.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungComplementContourTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungComplementContourTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCompleteCentralContinuation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCompleteCentralContinuation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCompleteContour",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCompleteContour.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungContourShift",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungContourShift.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungCutoff",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungCutoff.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungDFIProfile",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungDFIProfile.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungDFIWeight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungDFIWeight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungDiagonalConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungDiagonalConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungDyadic",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungDyadic.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungDyadicAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungDyadicAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEndpointDecay",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEndpointDecay.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation65",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation65.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation84SourceLine",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation84SourceLine.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96Continuation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96Continuation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96CoprimeBound",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96CoprimeBound.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96Derivatives",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96Derivatives.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96DFIBridge",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96DFIBridge.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96Jet",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96Jet.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96LogSummability",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96LogSummability.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation96Operators",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation96Operators.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation98",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation98.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEquation98Bounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEquation98Bounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEulerFactors",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEulerFactors.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungEulerProduct",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungEulerProduct.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFarShift",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFarShift.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFiniteCentralSource",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFiniteCentralSource.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFiniteComparison",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFiniteComparison.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFiniteContourSet",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFiniteContourSet.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFiniteMoment",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFiniteMoment.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFiniteSquareBridge",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFiniteSquareBridge.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungFubini",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungFubini.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungGammaDerivatives",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungGammaDerivatives.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungGammaRatioJets",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungGammaRatioJets.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungGCD",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungGCD.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungGlobalAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungGlobalAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungGlobalBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungGlobalBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungHighLine",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungHighLine.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungHighTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungHighTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungInactiveDFIAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungInactiveDFIAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungInfiniteBox",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungInfiniteBox.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungInfiniteDyadic",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungInfiniteDyadic.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungInfiniteTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungInfiniteTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungIntegratedConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungIntegratedConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungIntegratedDiscrepancy",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungIntegratedDiscrepancy.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungIntegratedSmallContourTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungIntegratedSmallContourTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungLemma61",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungLemma61.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungLocalFactors",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungLocalFactors.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungLogBeta",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungLogBeta.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungMainTerms",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungMainTerms.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungMoment",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungMoment.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungMomentTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungMomentTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNative",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNative.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNativeCentralAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNativeCentralAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNativeCompletion",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNativeCompletion.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNativeCorrections",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNativeCorrections.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNativeMoment",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNativeMoment.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNearDFI",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNearDFI.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungNonLargeBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungNonLargeBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungParameterChoice",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungParameterChoice.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungPointwiseDFIAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungPointwiseDFIAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungPolygamma",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungPolygamma.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungPolynomialRatioJets",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungPolynomialRatioJets.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungPositiveScaleCentralSeries",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungPositiveScaleCentralSeries.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungProductTruncation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungProductTruncation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungQuantitativeCentral",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungQuantitativeCentral.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungReducedCleaning",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungReducedCleaning.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungReducedConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungReducedConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungReducedFubini",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungReducedFubini.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungReducedIntegratedConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungReducedIntegratedConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungRightTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungRightTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungScaleChoice",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungScaleChoice.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSharpGammaRatio",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSharpGammaRatio.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungShiftRanges",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungShiftRanges.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungShiftRegularization",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungShiftRegularization.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungShiftTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungShiftTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungShiftTailConsumer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungShiftTailConsumer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungShiftWeight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungShiftWeight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSignedCentralAssembly",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSignedCentralAssembly.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSignedCentralGlobal",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSignedCentralGlobal.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSignedCentralHeight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSignedCentralHeight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSmallBox",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSmallBox.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSmallContourJoint",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSmallContourJoint.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSmallContourQuantitative",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSmallContourQuantitative.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSmallContourTail",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSmallContourTail.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSmallSquareBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSmallSquareBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSquareIntegral",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSquareIntegral.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungSquareTruncation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungSquareTruncation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungStaticScalarBound",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungStaticScalarBound.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungZeroShiftC",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungZeroShiftC.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.HughesYoungZFactors",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\HughesYoungZFactors.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.InghamBound",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\InghamBound.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanArtinSchreier",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanArtinSchreier.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanAuxiliary",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanAuxiliary.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanClosedPoints",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanClosedPoints.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanComposite",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanComposite.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanCRT",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanCRT.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanCurveCount",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanCurveCount.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanCurveTrace",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanCurveTrace.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanEquationEight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanEquationEight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanEquationTen",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanEquationTen.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanEulerProduct",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanEulerProduct.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanExtensionCurve",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanExtensionCurve.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanExtensionSum",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanExtensionSum.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanFactorization",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanFactorization.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanLocalEuler",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanLocalEuler.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanParameters",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanParameters.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanPolynomialL",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanPolynomialL.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanPrime",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanPrime.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanPrimePower",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanPrimePower.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanPrimeWeil",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanPrimeWeil.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanRoots",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanRoots.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanStepanov",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanStepanov.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanTraceInverse",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanTraceInverse.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.KloostermanWeil",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\KloostermanWeil.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValues",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValues.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesAffine",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesAffine.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesAffineHeight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesAffineHeight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesAffineIteration",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesAffineIteration.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesCubic",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesCubic.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesDefinitions",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesDefinitions.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesEnergy",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesEnergy.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesEnergyFinal",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesEnergyFinal.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesFinal",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesFinal.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesLanguage",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesLanguage.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesLocalization",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesLocalization.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesMatrix",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesMatrix.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesPoisson",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesPoisson.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesReflection",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesReflection.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesS2",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesS2.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesS3",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesS3.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LargeValuesS3Refined",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LargeValuesS3Refined.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.LogarithmicKernel",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\LogarithmicKernel.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.MeanValue",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\MeanValue.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.MeanValueCS",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\MeanValueCS.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.MeanValueProof",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\MeanValueProof.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.MediumReflection",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\MediumReflection.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.MediumTypeIEndpoint",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\MediumTypeIEndpoint.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.NativeZeroDensity",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\NativeZeroDensity.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Pigeonhole",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Pigeonhole.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.PolynomialPowers",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\PolynomialPowers.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.PowerSumSpectral",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\PowerSumSpectral.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.QuadraticDivisor",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\QuadraticDivisor.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.QuantitativeSmoothReflection",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\QuantitativeSmoothReflection.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ScaledSeparated",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ScaledSeparated.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.SecondDerivative",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\SecondDerivative.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.SecondOrderMeanValue",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\SecondOrderMeanValue.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Separated",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Separated.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.SmoothZetaAFE",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\SmoothZetaAFE.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Statements",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Statements.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.SymmetryTransfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\SymmetryTransfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TerminalTypeI",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TerminalTypeI.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TraceDispersion",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TraceDispersion.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Transfer",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Transfer.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TwistedDiagonal",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TwistedDiagonal.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TwistedMoment",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TwistedMoment.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIFiniteEstimates",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIFiniteEstimates.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIFiniteWindow",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIFiniteWindow.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIFourierDeweight",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIFourierDeweight.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIIContour",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIIContour.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIICoverage",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIICoverage.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIIFourthMomentReduction",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIIFourthMomentReduction.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIIZeros",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIIZeros.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeIReflection",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeIReflection.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.TypeISmoothing",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\TypeISmoothing.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.VanDerCorput",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\VanDerCorput.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.Weyl",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\Weyl.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.WeylExplicit",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\WeylExplicit.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.WeylZeta",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\WeylZeta.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ZeroCount",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ZeroCount.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ZeroDetector",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ZeroDetector.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ZetaBounds",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ZetaBounds.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynard.ZetaTruncation",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynard\\ZetaTruncation.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynardExternal.PNT.DivisorSupport",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynardExternal\\PNT\\DivisorSupport.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynardExternal.PNT.Rectangle",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynardExternal\\PNT\\Rectangle.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynardExternal.PNT.RectangleArgumentPrinciple",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynardExternal\\PNT\\RectangleArgumentPrinciple.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynardExternal.PNT.ResidueCalcOnRectangles",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynardExternal\\PNT\\ResidueCalcOnRectangles.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynardExternal.PNT.ZetaAppendix",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynardExternal\\PNT\\ZetaAppendix.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "GuthMaynardExternal.PNT.ZetaBoundsUpstream",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\GuthMaynardExternal\\PNT\\ZetaBoundsUpstream.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "HardyZ",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\HardyZ.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "Lint",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\Lint.lean",
+                                     "classification":  "EXPLICIT_REGRESSION"
+                                 },
+                                 {
+                                     "module":  "Nonvanishing",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\Nonvanishing.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 },
+                                 {
+                                     "module":  "PublicationContract",
+                                     "path":  "9. Zero Density, Large Values and Prime Transfer\\71 Guth-Maynard, 2026\\PublicationContract.lean",
+                                     "classification":  "ROOT_GRAPH"
+                                 }
+                             ],
+    "failures":  [
+
+                 ],
+    "logPath":  "E:\\Lean\\Riemann Zeta\\logs\\foundation_freeze_20261202_021440.log",
+    "logSha256BeforeFinalSummary":  "0fb5abf29a698058be4f028bd8da69b4e4eaf8c67d20984d0c7c27a444f7975c"
+}

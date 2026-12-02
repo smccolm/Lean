@@ -1,0 +1,8 @@
+Extension/** text eol=lf
+Verification/*.py text eol=lf
+Verification/*.txt text eol=lf
+Verification/*.patch text eol=lf
+Proof/** text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+lean-toolchain text eol=lf

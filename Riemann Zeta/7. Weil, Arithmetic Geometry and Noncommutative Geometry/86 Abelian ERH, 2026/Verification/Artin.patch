@@ -1,0 +1,123 @@
+--- a/Artin/Statement.lean
++++ b/Artin/Statement.lean
+@@ -1,4 +1,8 @@
+-import Mathlib
++module
++
++public import Mathlib
++
++@[expose] public section
+ 
+ /-!
+ # Artin's primitive root conjecture under Hooley's hypothesis (target statement)
+--- a/Artin/Analytic/Core/VonMangoldt.lean
++++ b/Artin/Analytic/Core/VonMangoldt.lean
+@@ -68,7 +68,7 @@
+       have hm1 : 1 ≤ m := (mem_Icc.1 hm).1
+       have hmn : n < m := by rw [mem_Icc] at hm'; omega
+       have := (key hp' hP hm1).2
+-      rw [if_neg (by omega)]
++      rw [ite_eq_right (by omega)]
+     · intro p hp hp'
+       have hpr := (mem_filter.1 hp).2
+       have hpn : n < p := by
+@@ -76,12 +76,14 @@
+         exact hp' (mem_filter.2 ⟨mem_range.2 (by omega), hpr⟩)
+       refine sum_eq_zero fun P hP => sum_eq_zero fun m hm => ?_
+       have := (key hpr hP (mem_Icc.1 hm).1).1
+-      rw [if_neg (by omega)]
++      rw [ite_eq_right (by omega)]
+   rw [sum_congr rfl step1, sum_comm]
+   -- Step 2: the left side over the same box.
+   unfold psiK
+   rw [sum_subset (filter_subset_filter _ (range_subset_range.2
+-    (by have := Nat.floor_le_ceil x; omega : ⌊x⌋₊ + 1 ≤ X + 1)))]
++    (by
++      apply Nat.succ_le_succ
++      exact_mod_cast (Nat.floor_le hx).trans (Nat.le_ceil x) : ⌊x⌋₊ + 1 ≤ X + 1)))]
+   · refine sum_congr rfl fun p hp => ?_
+     have hpr := (mem_filter.1 hp).2
+     conv_rhs => rw [sum_comm]
+@@ -93,8 +95,8 @@
+       have hiff : Ideal.absNorm P ^ m ∈ range X ↔ ((Ideal.absNorm P : ℕ) : ℝ) ^ m < x := by
+         rw [mem_range, ← Nat.cast_pow]; exact Nat.lt_ceil
+       by_cases hc : ((Ideal.absNorm P : ℕ) : ℝ) ^ m < x
+-      · rw [if_pos hc, if_pos (hiff.2 hc)]
+-      · rw [if_neg hc, if_neg (fun h => hc (hiff.1 h))]
++      · rw [ite_eq_left hc, ite_eq_left (hiff.2 hc)]
++      · rw [ite_eq_right hc, ite_eq_right (fun h => hc (hiff.1 h))]
+     · intro m hm hm'
+       have hm1 : 1 ≤ m := (mem_Icc.1 hm).1
+       have hmx : ⌊x⌋₊ < m := by rw [mem_Icc] at hm'; omega
+@@ -103,7 +105,7 @@
+         have : ((⌊x⌋₊ + 1 : ℕ) : ℝ) ≤ m := by exact_mod_cast hmx
+         push_cast at this; linarith
+       have := (key hpr hP hm1).2
+-      rw [if_neg]
++      rw [ite_eq_right]
+       intro h
+       have : ((m : ℕ) : ℝ) < ((Ideal.absNorm P ^ m : ℕ) : ℝ) := by exact_mod_cast this
+       push_cast at this
+@@ -119,7 +121,7 @@
+       push_cast at this; linarith
+     refine sum_eq_zero fun P hP => sum_eq_zero fun m hm => ?_
+     have := (key hpr hP (mem_Icc.1 hm).1).1
+-    rw [if_neg]
++    rw [ite_eq_right]
+     intro h
+     have : ((p : ℕ) : ℝ) ≤ ((Ideal.absNorm P ^ m : ℕ) : ℝ) := by exact_mod_cast this
+     push_cast at this
+@@ -181,7 +183,7 @@
+             ≤ 1 * ((P.inertiaDeg ℤ : ℕ) * Real.log p) :=
+               mul_le_mul_of_nonneg_right (by exact_mod_cast hcard) this
+           _ = _ := one_mul _
+-      · refine le_of_eq (Finset.sum_eq_zero fun m hm => if_neg fun h => hpq ?_)
++      · refine le_of_eq (Finset.sum_eq_zero fun m hm => ite_eq_right fun h => hpq ?_)
+         have hm1 : 1 ≤ m := (mem_Icc.1 hm).1
+         have hdvd : p ∣ q ^ k := by
+           rw [← h, ← hN, ← pow_mul]
+@@ -206,7 +208,7 @@
+   · have : ∀ p ∈ (range (n + 1)).filter Nat.Prime, ∀ P ∈ primesAbove K p, ∀ m ∈ Icc 1 n,
+         (if Ideal.absNorm P ^ m = n then Real.log (Ideal.absNorm P) else 0) = 0 := by
+       intro p hp P hP m hm
+-      refine if_neg fun h => hn ?_
++      refine ite_eq_right fun h => hn ?_
+       have hpr := (mem_filter.1 hp).2
+       have hf := one_le_inertiaDeg hpr hP
+       rw [← absNorm_eq_pow hpr hP, ← pow_mul] at h
+@@ -221,7 +223,7 @@
+   refine Summable.of_norm_bounded h fun n => ?_
+   rcases eq_or_ne n 0 with rfl | hn
+   · simp
+-  rw [LSeries.norm_term_eq, LSeries.norm_term_eq, if_neg hn, if_neg hn, Complex.norm_real,
++  rw [LSeries.norm_term_eq, LSeries.norm_term_eq, ite_eq_right hn, ite_eq_right hn, Complex.norm_real,
+     Real.norm_of_nonneg (vonMangoldtK_nonneg K n), Complex.norm_real,
+     Real.norm_of_nonneg vonMangoldt_nonneg, ← mul_div_assoc]
+   gcongr
+@@ -268,7 +270,7 @@
+     have hm1 : 1 ≤ m := (mem_Icc.1 hm).1
+     have hmn : n < m := by rw [mem_Icc] at hm'; omega
+     have := (absNorm_pow_bounds hp' hP hm1).2
+-    rw [if_neg (by omega)]
++    rw [ite_eq_right (by omega)]
+   · intro p hp hp'
+     have hpr := (mem_filter.1 hp).2
+     have hpn : n < p := by
+@@ -276,7 +278,7 @@
+       exact hp' (mem_filter.2 ⟨mem_range.2 (by omega), hpr⟩)
+     refine sum_eq_zero fun P hP => sum_eq_zero fun m hm => ?_
+     have := (absNorm_pow_bounds hpr hP (mem_Icc.1 hm).1).1
+-    rw [if_neg (by omega)]
++    rw [ite_eq_right (by omega)]
+ 
+ variable {K}
+ 
+@@ -572,7 +574,7 @@
+   refine Summable.of_norm_bounded h fun n => ?_
+   rcases eq_or_ne n 0 with rfl | hn
+   · simp
+-  rw [LSeries.norm_term_eq, LSeries.norm_term_eq, if_neg hn, if_neg hn, Complex.norm_real,
++  rw [LSeries.norm_term_eq, LSeries.norm_term_eq, ite_eq_right hn, ite_eq_right hn, Complex.norm_real,
+     Real.norm_of_nonneg (logZetaCoeff_nonneg K n), Pi.one_apply, norm_one, ← mul_div_assoc,
+     mul_one]
+   gcongr

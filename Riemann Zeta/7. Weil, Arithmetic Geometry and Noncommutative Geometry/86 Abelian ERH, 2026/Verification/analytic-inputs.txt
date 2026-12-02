@@ -1,0 +1,10 @@
+95093ccd023c4c2774a2ef699fc31611f03610aef56c5d227ea97b52a77c88c4  /work/analytic-inputs.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 110272 fold records — 110264 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=4.644s (parse 4.644s)
+con-ron: install 0/110272 basis t=4.644s
+con-ron: install 75000/110272 def ContinuousMap.instNormedAddCommGroup t=24.723s
+con-ron: install done: 110272/110272 declarations installed, 108751 checks pending t=45.707s (install 41.063s)
+con-ron: check 75000/108751 theorem CompactExhaustion.subset t=60.081s
+con-ron: check done: 108751/108751 t=78.702s (check 32.995s)
+con-ron: done: parse 4.644s, install 41.063s, check 32.995s, 6 workers t=78.702s
+con-ron: accepted 110242 declarations (--verified)

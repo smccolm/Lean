@@ -1,0 +1,2 @@
+analytic.ndjson axioms: Classical.choice, Quot.sound, propext
+Verified theorem declarations: GroundTheory.Global.continuedDedekindZeta_eq, GroundTheory.Global.differentiableOn_continuedDedekindZeta, UpperTheory.V.CF.kwHom

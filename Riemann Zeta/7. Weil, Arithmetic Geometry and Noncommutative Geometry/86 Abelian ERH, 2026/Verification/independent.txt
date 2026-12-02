@@ -1,0 +1,19 @@
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+a9cbc1ec97aa791bde7ee474d897d838552246083d83433271ac2f05131864b8  /work/reduction.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 85687 fold records — 85679 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=2.434s (parse 2.434s)
+con-ron: install 0/85687 basis t=2.434s
+con-ron: install 20000/85687 thm Function.Surjective.of_comp t=6.694s
+con-ron: install 40000/85687 thm dist_le_of_le_geometric_of_tendsto t=11.341s
+con-ron: install 60000/85687 thm Polynomial.derivative_X t=17.057s
+con-ron: install 80000/85687 thm IsCyclic.exists_ofOrder_eq_natCard t=28.079s
+con-ron: install done: 85687/85687 declarations installed, 84351 checks pending t=29.719s (install 27.285s)
+con-ron: check 20000/84351 theorem continuous_sInf_rng t=31.199s
+con-ron: check 40000/84351 theorem MultilinearMap.curryFinFinset_symm_apply_piecewise_const t=34.200s
+con-ron: check 60000/84351 theorem existsUnique_eq t=38.763s
+con-ron: check 80000/84351 theorem Nat.totient_gcd_mul_totient_mul t=46.206s
+con-ron: check done: 84351/84351 t=48.530s (check 18.811s)
+con-ron: done: parse 2.434s, install 27.285s, check 18.811s, 6 workers t=48.531s
+con-ron: accepted 85657 declarations (--verified)

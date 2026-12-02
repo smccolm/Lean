@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-01T22:50:42.6982406-07:00",
+  "mode": "development",
+  "status": "PASS",
+  "leanVersion": "Lean (version 4.30.0, x86_64-w64-windows-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "verifierSha256": "c648a0dff965aa0585c2d693fcc08e315828193b64daee232d35b98ced33111b",
+  "stages": [
+    {
+      "name": "Root/default production build",
+      "command": "lake build RiemannZeta",
+      "exitCode": 0,
+      "warnings": 0,
+      "tacticInfo": 0,
+      "informationalBuilds": 0,
+      "linterFailures": 0,
+      "passed": true
+    },
+    {
+      "name": "Exact publication contract",
+      "command": "lake env lean 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/PublicationContract.lean",
+      "exitCode": 0,
+      "warnings": 0,
+      "tacticInfo": 0,
+      "informationalBuilds": 0,
+      "linterFailures": 0,
+      "passed": true
+    },
+    {
+      "name": "Retained regression TestExp",
+      "command": "lake env lean TestExp.lean",
+      "exitCode": 0,
+      "warnings": 0,
+      "tacticInfo": 0,
+      "informationalBuilds": 0,
+      "linterFailures": 0,
+      "passed": true
+    },
+    {
+      "name": "Retained regression test_separated",
+      "command": "lake env lean test_separated.lean",
+      "exitCode": 0,
+      "warnings": 0,
+      "tacticInfo": 0,
+      "informationalBuilds": 0,
+      "linterFailures": 0,
+      "passed": true
+    },
+    {
+      "name": "Transitive axiom and exact-output audit",
+      "command": "lake env lean 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/Audit.lean",
+      "exitCode": 0,
+      "warnings": 0,
+      "tacticInfo": 0,
+      "informationalBuilds": 0,
+      "linterFailures": 0,
+      "passed": true
+    },
+    {
+      "name": "Declaration linter gate",
+      "command": "lake env lean 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/Lint.lean",
+      "exitCode": 0,
+      "warnings": 0,
+      "tacticInfo": 0,
+      "informationalBuilds": 0,
+      "linterFailures": 0,
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "canonicalManifestSha256": "7ad06e163b583a103cba57372cbc745758801f7e15ac8471466fa2ce0b7a0295"
+}
