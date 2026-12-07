@@ -41,3 +41,7 @@ historical runs `33258211182` and `33278864901` ended with external exit `143`
 before artifact upload. No hosted PASS or artifact is claimed. Local execution
 of the canonical verifier is the maintained authority for the internal
 foundation freeze and map-organized follow-on work.
+
+## Node 86
+
+The separate Lean 4.36.0 abelian ERH project passed its Windows launcher with zero warnings. The default build includes the unconditional theorem, and local independent kernels replay the reduction, analytic inputs and exact Dirichlet GRH dependency. [Verification record](../7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Verification/Report.md) · [Windows instructions](../7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/README.md)

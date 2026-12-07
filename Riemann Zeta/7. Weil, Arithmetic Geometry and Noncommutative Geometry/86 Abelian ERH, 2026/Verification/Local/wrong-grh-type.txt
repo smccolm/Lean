@@ -1,0 +1,9 @@
+con-leche: stats: phases: parse 0.8s (index 0.0s), check 2.8s
+con-leche: stats: check pool: 2.833s wall, 6 workers, 51908 records, busy 16.938s (99.6%); tail 0.004s after the last start, 6 busy then, 0.001s worker-time in it (4.4%)
+con-leche: stats: slowest checks: 0.023s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35803); 0.022s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#24712); 0.019s theorem FormalMultilinearSeries.changeOrigin_eval (#40914); 0.019s theorem HasFPowerSeriesWithinOnBall.hasSum_derivSeries_of_hasFDerivWithinAt (#40922); 0.016s theorem _private.Mathlib.Analysis.Complex.Trigonometric.0.Complex.sin_bound._proof_1_4 (#16009)
+con-leche: stats: peak RSS 0.80 GiB
+con-leche: stats: phases: parse 4.4s (index 0.0s), check 2.8s
+con-leche: stats: check pool: 2.851s wall, 6 workers, 51908 records, busy 17.064s (99.7%); tail 0.002s after the last start, 6 busy then, 0.001s worker-time in it (9.3%)
+con-leche: stats: slowest checks: 0.025s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#24712); 0.023s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35803); 0.021s theorem _private.Mathlib.Analysis.Complex.Trigonometric.0.Complex.sin_bound._proof_1_4 (#16009); 0.020s theorem HasFPowerSeriesWithinOnBall.hasSum_derivSeries_of_hasFDerivWithinAt (#40922); 0.020s theorem FormalMultilinearSeries.changeOrigin_eval (#40914)
+con-leche: stats: peak RSS 0.80 GiB
+con-leche: invalid: axiom LFunction_eq_zero_re is not justified by the solution: the solution's LFunction_eq_zero_re has another type [at axiom LFunction_eq_zero_re, fold position 51907] (--verified) t=7.2s

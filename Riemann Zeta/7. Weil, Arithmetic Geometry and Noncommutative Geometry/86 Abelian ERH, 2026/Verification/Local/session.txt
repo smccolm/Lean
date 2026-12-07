@@ -1,0 +1,208 @@
++ /usr/bin/python3 -B /work/node86-runs/20261202T091437Z-60d6d5be/Verification/prepare.py
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Verified 12 dependency revisions and every resolved LEAN_PATH directory.
++ lake --wfail --fail-fast build
+✔ [19151/19476] Built Node86.DirichletSpecification (5.1s)
+✔ [317044/317074] Built AbelianERH.Statement (6.8s)
+✔ [317046/317074] Built Artin.Statement (6.9s)
+✔ [317048/317074] Built AbelianERH.DirichletExp (7.2s)
+✔ [317050/317074] Built Artin.Interfaces (18s)
+✔ [317052/317074] Built Artin.Kummer.Degree (6.7s)
+✔ [317054/317074] Built Artin.Analytic.Interface (3.2s)
+✔ [317056/317074] Built Artin.Analytic.Continuation (3.2s)
+✔ [317058/317074] Built Artin.Analytic.Splitting (3.0s)
+✔ [317060/317074] Built Artin.Analytic.Core.VonMangoldt (3.8s)
+✔ [317062/317074] Built AbelianERH.Factorisation (3.5s)
+✔ [317064/317074] Built AbelianERH.Cyclotomic (3.2s)
+✔ [317066/317074] Built AbelianERH.Subfield (4.4s)
+✔ [317068/317074] Built AbelianERH (3.0s)
+✔ [317070/317074] Built Node86.Endpoint (827s)
+ℹ [317072/317074] Built Node86 (709s)
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Statement
+info: Proof/Node86.lean:34:0: NODE86_THEOREM ERH.ExtendedRiemannHypothesis._proof_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.DirichletExp
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.norm_logLCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_5 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.abscissaOfAbsConv_logLCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_2 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_4 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_7 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_6 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.LSeries_eq_exp_logLCoeff._simp_1_2 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.logMul_logLCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.logLCoeff.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.LSeries_eq_exp_logLCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_3 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldt_div_log_le_one [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_8 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldt_div_log_nonneg [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.LSeriesSummable_logLCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Factorisation
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.ramCoeff_support [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.ramCoeff.congr_simp [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_eq_zero [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.logZetaCoeff_eq [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.summable_indicator_powers [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow._proof_1_2 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow._proof_1_3 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.norm_ramCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_3 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Artin.Analytic.logDedekindZeta.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.dedekindZeta_eq_mul_prod [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.extendedRiemannHypothesis_of_coeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.LSeriesSummable_ramCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow._proof_1_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.differentiableAt_LSeries_ramCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.abscissaOfAbsConv_ramCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_2 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_4 [propext]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Cyclotomic
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.coeffIdentity_cyclotomic [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.inertiaDeg_cyclotomic [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.card_mul_orderOf_cyclotomic [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.cyclotomic_extendedRiemannHypothesis_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.cyclotomicERH_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Subfield
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf._proof_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.abelianERH_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf._proof_2 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.mem_unitsOf_iff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.unitsOf.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.mem_charsOf [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.coeffIdentity_subfield [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.extendedRiemannHypothesis_of_algHom [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.pow_mem_iff_dvd [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.pow_mem_iff_dvd._simp_1_2 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf.congr_simp [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.subfield_extendedRiemannHypothesis_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.sum_charsOf [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.extendedRiemannHypothesis_congr [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM NumberField.dedekindZeta.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.subfield_split [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.pow_mem_iff_dvd._simp_1_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.dedekindZeta_congr [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.card_charsOf [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH
+info: Proof/Node86.lean:34:0: NODE86_MODULE Node86.DirichletSpecification
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.DirichletZeroLocation._proof_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_MODULE Node86.Endpoint
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.kroneckerWeber [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.fourthCyclotomicSpecialization [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.instIsCyclotomicExtensionSingletonNatSetOfNatRatCyclotomicField_node86 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.instIsAbelianGaloisRatCyclotomicFieldOfNatNat_node86 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.cyclotomicERH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.witness [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.strip [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.dirichletInputType [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.fourthCyclotomicDegree [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.dirichletInput [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.abelianERH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_AUDITED 78
+info: Proof/Node86.lean:36:0: -- Found 0 errors in 48 declarations (plus 30 automatically generated ones) in AbelianERH with 15 linters
+
+
+-- All linting checks passed!
+info: Proof/Node86.lean:37:0: -- Found 0 errors in 16 declarations (plus 5 automatically generated ones) in Node86 with 15 linters
+
+
+-- All linting checks passed!
+Build completed successfully (317074 jobs).
+Source coverage: {'RH': 149395, 'Artin': 7, 'Erdos985': 0, 'node': 9}
++ lake env leanexport AbelianERH -- AbelianERH.abelianERH_of_GRH AbelianERH.cyclotomicERH_of_GRH
++ con-ron --verified --jobs=6 /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/reduction.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 85656 declarations (--verified)
++ /usr/bin/python3 /work/node86-runs/20261202T091437Z-60d6d5be/Verification/export_axioms.py /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/reduction.ndjson --theorem AbelianERH.abelianERH_of_GRH --theorem AbelianERH.cyclotomicERH_of_GRH
+reduction.ndjson axioms: Classical.choice, Quot.sound, propext
+Verified theorem declarations: AbelianERH.abelianERH_of_GRH, AbelianERH.cyclotomicERH_of_GRH
++ lake env leanexport GroundTheory.GlobalFields.TateThesis.DedekindZetaContinuation Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.ClassFieldRamification.KwHom -- GroundTheory.Global.differentiableOn_continuedDedekindZeta GroundTheory.Global.continuedDedekindZeta_eq UpperTheory.V.CF.kwHom
++ con-ron --verified --jobs=6 /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/analytic.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 110242 declarations (--verified)
++ /usr/bin/python3 /work/node86-runs/20261202T091437Z-60d6d5be/Verification/export_axioms.py /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/analytic.ndjson --theorem GroundTheory.Global.differentiableOn_continuedDedekindZeta --theorem GroundTheory.Global.continuedDedekindZeta_eq --theorem UpperTheory.V.CF.kwHom
+analytic.ndjson axioms: Classical.choice, Quot.sound, propext
+Verified theorem declarations: GroundTheory.Global.continuedDedekindZeta_eq, GroundTheory.Global.differentiableOn_continuedDedekindZeta, UpperTheory.V.CF.kwHom
++ /usr/bin/python3 /work/node86-runs/20261202T091437Z-60d6d5be/Verification/corrupt_export.py /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/reduction.ndjson /work/node86-runs/20261202T091437Z-60d6d5be/.lake/evidence/mutant.ndjson
+Only last theorem changed, name ID 560525; proof expression 12858689 -> 12858674.
++ con-ron --verified --jobs=6 /work/node86-runs/20261202T091437Z-60d6d5be/.lake/evidence/mutant.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: rejected: type mismatch in declaration [at thm AbelianERH.cyclotomicERH_of_GRH, fold position 85685] (--verified) t=38.390s
++ lake --wfail build
+Build completed successfully (1697 jobs).
++ lake env lean -o /work/node86-runs/20261202T091437Z-60d6d5be/.lake/build/lib/lean/Verification/GrhSignature.olean Verification/GrhSignature.lean
++ lake env leanexport Verification.GrhSignature -- LFunction_eq_zero_re
++ /usr/bin/python3 /work/node86-runs/20261202T091437Z-60d6d5be/Verification/comparison.py /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/signature.ndjson /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/grh-specification.ndjson
++ /work/packages/con-leche/.lake/build/bin/con-leche --verified --jobs=6 --compare /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/grh-specification.ndjson /work/node86-runs/20261202T091437Z-60d6d5be/.lake/exports/signature.ndjson
+con-leche: stats: phases: parse 0.8s (index 0.0s), check 2.8s
+con-leche: stats: check pool: 2.833s wall, 6 workers, 51908 records, busy 16.938s (99.6%); tail 0.004s after the last start, 6 busy then, 0.001s worker-time in it (4.4%)
+con-leche: stats: slowest checks: 0.023s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35803); 0.022s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#24712); 0.019s theorem FormalMultilinearSeries.changeOrigin_eval (#40914); 0.019s theorem HasFPowerSeriesWithinOnBall.hasSum_derivSeries_of_hasFDerivWithinAt (#40922); 0.016s theorem _private.Mathlib.Analysis.Complex.Trigonometric.0.Complex.sin_bound._proof_1_4 (#16009)
+con-leche: stats: peak RSS 0.80 GiB
+con-leche: stats: phases: parse 4.4s (index 0.0s), check 2.8s
+con-leche: stats: check pool: 2.851s wall, 6 workers, 51908 records, busy 17.064s (99.7%); tail 0.002s after the last start, 6 busy then, 0.001s worker-time in it (9.3%)
+con-leche: stats: slowest checks: 0.025s theorem Lean.Grind.Ring.OfSemiring.mul_helper (#24712); 0.023s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35803); 0.021s theorem _private.Mathlib.Analysis.Complex.Trigonometric.0.Complex.sin_bound._proof_1_4 (#16009); 0.020s theorem HasFPowerSeriesWithinOnBall.hasSum_derivSeries_of_hasFDerivWithinAt (#40922); 0.020s theorem FormalMultilinearSeries.changeOrigin_eval (#40914)
+con-leche: stats: peak RSS 0.80 GiB
+con-leche: invalid: axiom LFunction_eq_zero_re is not justified by the solution: the solution's LFunction_eq_zero_re has another type [at axiom LFunction_eq_zero_re, fold position 51907] (--verified) t=7.2s
++ /work/packages/con-leche/.lake/build/bin/con-leche --verified --jobs=6 --progress=60s --olean --search-path=/work/rh/.lake/packages/Cli/.lake/build/lib/lean:/work/rh/.lake/packages/batteries/.lake/build/lib/lean:/work/rh/.lake/packages/Qq/.lake/build/lib/lean:/work/rh/.lake/packages/aesop/.lake/build/lib/lean:/work/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/rh/.lake/packages/importGraph/.lake/build/lib/lean:/work/rh/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/rh/.lake/packages/plausible/.lake/build/lib/lean:/work/rh/.lake/packages/mathlib/.lake/build/lib/lean:/work/rh/.lake/build/lib/lean:/work/node86-runs/20261202T091437Z-60d6d5be/.lake/local/Artin/.lake/build/lib/lean:/work/abelian/.lake/packages/Erdos985/.lake/build/lib/lean:/work/node86-runs/20261202T091437Z-60d6d5be/.lake/build/lib/lean:/work/tools/lean-4.36.0-linux/lib/lean --constant=AbelianERH.LSeriesSummable_logLCoeff --constant=AbelianERH.LSeriesSummable_ramCoeff --constant=AbelianERH.LSeries_eq_exp_logLCoeff --constant=AbelianERH.Unconditional.abelianERH --constant=AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero --constant=AbelianERH.Unconditional.cyclotomicERH --constant=AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero --constant=AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta --constant=AbelianERH.Unconditional.kroneckerWeber --constant=AbelianERH.abelianERH_of_GRH --constant=AbelianERH.abscissaOfAbsConv_logLCoeff_le --constant=AbelianERH.abscissaOfAbsConv_ramCoeff_le --constant=AbelianERH.card_charsOf --constant=AbelianERH.card_mul_orderOf_cyclotomic --constant=AbelianERH.charsOf._proof_1 --constant=AbelianERH.charsOf._proof_2 --constant=AbelianERH.charsOf.congr_simp --constant=AbelianERH.charsOf.eq_1 --constant=AbelianERH.coeffIdentity_cyclotomic --constant=AbelianERH.coeffIdentity_subfield --constant=AbelianERH.cyclotomicERH_of_GRH --constant=AbelianERH.cyclotomic_extendedRiemannHypothesis_of_GRH --constant=AbelianERH.dedekindZeta_congr --constant=AbelianERH.dedekindZeta_eq_mul_prod --constant=AbelianERH.differentiableAt_LSeries_ramCoeff --constant=AbelianERH.extendedRiemannHypothesis_congr --constant=AbelianERH.extendedRiemannHypothesis_of_algHom --constant=AbelianERH.extendedRiemannHypothesis_of_coeff --constant=AbelianERH.inertiaDeg_cyclotomic --constant=AbelianERH.isPreconnected_halfPlane_diff_one --constant=AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_1 --constant=AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_2 --constant=AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_3 --constant=AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_4 --constant=AbelianERH.logLCoeff.eq_1 --constant=AbelianERH.logMul_logLCoeff --constant=AbelianERH.logZetaCoeff_eq --constant=AbelianERH.mem_charsOf --constant=AbelianERH.mem_unitsOf_iff --constant=AbelianERH.norm_logLCoeff_le --constant=AbelianERH.norm_ramCoeff_le --constant=AbelianERH.pow_mem_iff_dvd --constant=AbelianERH.pow_mem_iff_dvd._simp_1_1 --constant=AbelianERH.pow_mem_iff_dvd._simp_1_2 --constant=AbelianERH.ramCoeff.congr_simp --constant=AbelianERH.ramCoeff_support --constant=AbelianERH.subfield_extendedRiemannHypothesis_of_GRH --constant=AbelianERH.subfield_split --constant=AbelianERH.sum_charsOf --constant=AbelianERH.summable_indicator_powers --constant=AbelianERH.unitsOf.eq_1 --constant=AbelianERH.vonMangoldtK_eq_zero --constant=AbelianERH.vonMangoldtK_prime_pow --constant=AbelianERH.vonMangoldtK_prime_pow._proof_1_1 --constant=AbelianERH.vonMangoldtK_prime_pow._proof_1_2 --constant=AbelianERH.vonMangoldtK_prime_pow._proof_1_3 --constant=AbelianERH.vonMangoldt_div_log_le_one --constant=AbelianERH.vonMangoldt_div_log_nonneg --constant=Artin.Analytic.logDedekindZeta.eq_1 --constant=ERH.ExtendedRiemannHypothesis._proof_1 --constant=LFunction_eq_zero_re --constant=Node86Verification.DirichletZeroLocation._proof_1 --constant=Node86Verification.dirichletInput --constant=Node86Verification.dirichletInputType --constant=Node86Verification.fourthCyclotomicDegree --constant=Node86Verification.fourthCyclotomicSpecialization --constant=Node86Verification.instIsAbelianGaloisRatCyclotomicFieldOfNatNat_node86 --constant=Node86Verification.instIsCyclotomicExtensionSingletonNatSetOfNatRatCyclotomicField_node86 --constant=Node86Verification.strip --constant=Node86Verification.witness --constant=NumberField.dedekindZeta.eq_1 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.LSeries_eq_exp_logLCoeff._simp_1_2 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_2 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_3 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_4 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_5 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_6 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_7 --constant=_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_8 Node86.Endpoint
+con-leche: reading Node86.Endpoint
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 160952 modules t=30.3s RSS=0.10G
+con-leche: read: loaded 42576 modules (26%), 1357302 constants t=60.0s RSS=7.04G
+con-leche: read: loaded 137535 modules (85%), 2174367 constants t=120.0s RSS=16.37G
+con-leche: read: merging the constants of 160952 modules t=146.4s RSS=19.31G
+con-leche: read: checking the blocks of 2342638 constants t=148.1s RSS=19.42G
+con-leche: read: emitting records from 79 constants t=148.8s RSS=19.46G
+con-leche: parse done: 1483228 fold records — the file's 1483228, 0 built-in prelude records synthesised t=172.5s (parse 172.5s)
+con-leche: checking: 1483228 declarations on 6 workers t=179.4s
+con-leche: check 150524 (10%) t=239.4s busy=5/6
+con-leche: check 239479 (16%) t=299.4s busy=4/6
+con-leche: check 318428 (21%) t=359.4s busy=5/6
+con-leche: check 359059 (24%) t=419.4s busy=5/6
+con-leche: check 402086 (27%) t=479.4s busy=5/6
+con-leche: check 446320 (30%) t=539.4s busy=5/6
+con-leche: check 504693 (34%) t=599.5s busy=5/6
+con-leche: check 531377 (35%) t=659.5s busy=5/6
+con-leche: check 565727 (38%) t=719.5s busy=5/6
+con-leche: check 610454 (41%) t=779.5s busy=5/6, oldest theorem _private.src.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ChebyshevPrimeBounds.SmallLoop.0.PI.PC.loop_run._proof_1_1 (#603466) 10.771s
+con-leche: check 645218 (43%) t=839.6s busy=5/6
+con-leche: check 672555 (45%) t=899.6s busy=5/6
+con-leche: check 732267 (49%) t=959.6s busy=5/6
+con-leche: check 795877 (53%) t=1019.6s busy=5/6
+con-leche: check 825140 (55%) t=1079.6s busy=5/6
+con-leche: check 855279 (57%) t=1139.6s busy=5/6
+con-leche: check 878975 (59%) t=1199.6s busy=5/6
+con-leche: check 908440 (61%) t=1259.6s busy=5/6
+con-leche: check 945591 (63%) t=1319.6s busy=5/6
+con-leche: check 1004019 (67%) t=1379.6s busy=5/6
+con-leche: check 1059698 (71%) t=1439.6s busy=5/6
+con-leche: check 1115329 (75%) t=1499.6s busy=5/6
+con-leche: check 1158340 (78%) t=1559.6s busy=5/6
+con-leche: check 1213993 (81%) t=1619.6s busy=5/6
+con-leche: check 1236062 (83%) t=1679.6s busy=5/6
+con-leche: check 1273752 (85%) t=1739.6s busy=5/6
+con-leche: check 1321548 (89%) t=1799.6s busy=5/6
+con-leche: check 1369428 (92%) t=1859.6s busy=5/6
+con-leche: check 1429275 (96%) t=1919.6s busy=5/6
+con-leche: check 1457809 (98%) t=1979.6s busy=5/6
+con-leche: check done: 1483228 declarations t=2021.4s (check 1848.8s)
+con-leche: done: parse 172.5s, check 1848.8s, 6 workers t=2021.4s
+con-leche: stats: phases: parse 172.5s (index 7.8s), check 1848.8s
+con-leche: stats: check pool: 1841.928s wall, 6 workers, 1483228 records, busy 11043.225s (99.9%); tail 0.763s after the last start, 6 busy then, 0.273s worker-time in it (5.9%)
+con-leche: stats: slowest checks: 30.815s theorem _private.src.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ChebyshevPrimeBounds.SmallLoop.0.PI.PC.loop_run._proof_1_1 (#603466); 15.845s theorem _private.src.Formalism.PadicSubsetSums.StableGradedCounts.IRRPrimeRecipSum.0.Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#293842); 11.415s theorem GlobalTheory.Mem.R3.SelectionPairing.sp_pin (#890543); 11.031s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#1222128); 9.579s theorem GlobalTheory.Reg.exists_scharts_of_covers (#638830)
+con-leche: stats: peak RSS 19.88 GiB
+con-leche: accepted 1483228 declarations (--verified)
+{"status": "PASS", "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9", "rh": "507a75d91d131d627b380df4e32f6e9fb21dd067", "checker": "5dc36dc15b7bee891a02406b78a8ac816a47baad", "upstream_files": 14, "theorems": 78, "source_modules": {"RH": 149395, "Artin": 7, "Erdos985": 0, "node": 9}, "warnings": 0, "reduction_sha256": "07be21297f1737a5f2e7d6ab544e608dd8584dc4232f33c665a29771623c26e5", "analytic_sha256": "95093ccd023c4c2774a2ef699fc31611f03610aef56c5d227ea97b52a77c88c4", "checker_binary_sha256": "588c0b86a3cb5e9fbee489ec1d609435599d82b155df1bb4f5e6886d43e3a12e", "full_kernel_declarations": 1483228, "kernel_targets": ["AbelianERH.LSeriesSummable_logLCoeff", "AbelianERH.LSeriesSummable_ramCoeff", "AbelianERH.LSeries_eq_exp_logLCoeff", "AbelianERH.Unconditional.abelianERH", "AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero", "AbelianERH.Unconditional.cyclotomicERH", "AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero", "AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta", "AbelianERH.Unconditional.kroneckerWeber", "AbelianERH.abelianERH_of_GRH", "AbelianERH.abscissaOfAbsConv_logLCoeff_le", "AbelianERH.abscissaOfAbsConv_ramCoeff_le", "AbelianERH.card_charsOf", "AbelianERH.card_mul_orderOf_cyclotomic", "AbelianERH.charsOf._proof_1", "AbelianERH.charsOf._proof_2", "AbelianERH.charsOf.congr_simp", "AbelianERH.charsOf.eq_1", "AbelianERH.coeffIdentity_cyclotomic", "AbelianERH.coeffIdentity_subfield", "AbelianERH.cyclotomicERH_of_GRH", "AbelianERH.cyclotomic_extendedRiemannHypothesis_of_GRH", "AbelianERH.dedekindZeta_congr", "AbelianERH.dedekindZeta_eq_mul_prod", "AbelianERH.differentiableAt_LSeries_ramCoeff", "AbelianERH.extendedRiemannHypothesis_congr", "AbelianERH.extendedRiemannHypothesis_of_algHom", "AbelianERH.extendedRiemannHypothesis_of_coeff", "AbelianERH.inertiaDeg_cyclotomic", "AbelianERH.isPreconnected_halfPlane_diff_one", "AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_1", "AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_2", "AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_3", "AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_4", "AbelianERH.logLCoeff.eq_1", "AbelianERH.logMul_logLCoeff", "AbelianERH.logZetaCoeff_eq", "AbelianERH.mem_charsOf", "AbelianERH.mem_unitsOf_iff", "AbelianERH.norm_logLCoeff_le", "AbelianERH.norm_ramCoeff_le", "AbelianERH.pow_mem_iff_dvd", "AbelianERH.pow_mem_iff_dvd._simp_1_1", "AbelianERH.pow_mem_iff_dvd._simp_1_2", "AbelianERH.ramCoeff.congr_simp", "AbelianERH.ramCoeff_support", "AbelianERH.subfield_extendedRiemannHypothesis_of_GRH", "AbelianERH.subfield_split", "AbelianERH.sum_charsOf", "AbelianERH.summable_indicator_powers", "AbelianERH.unitsOf.eq_1", "AbelianERH.vonMangoldtK_eq_zero", "AbelianERH.vonMangoldtK_prime_pow", "AbelianERH.vonMangoldtK_prime_pow._proof_1_1", "AbelianERH.vonMangoldtK_prime_pow._proof_1_2", "AbelianERH.vonMangoldtK_prime_pow._proof_1_3", "AbelianERH.vonMangoldt_div_log_le_one", "AbelianERH.vonMangoldt_div_log_nonneg", "Artin.Analytic.logDedekindZeta.eq_1", "ERH.ExtendedRiemannHypothesis._proof_1", "LFunction_eq_zero_re", "Node86Verification.DirichletZeroLocation._proof_1", "Node86Verification.dirichletInput", "Node86Verification.dirichletInputType", "Node86Verification.fourthCyclotomicDegree", "Node86Verification.fourthCyclotomicSpecialization", "Node86Verification.instIsAbelianGaloisRatCyclotomicFieldOfNatNat_node86", "Node86Verification.instIsCyclotomicExtensionSingletonNatSetOfNatRatCyclotomicField_node86", "Node86Verification.strip", "Node86Verification.witness", "NumberField.dedekindZeta.eq_1", "_private.AbelianERH.DirichletExp.0.AbelianERH.LSeries_eq_exp_logLCoeff._simp_1_2", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_2", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_3", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_4", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_5", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_6", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_7", "_private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_8"], "elapsed_seconds": 4107.3}

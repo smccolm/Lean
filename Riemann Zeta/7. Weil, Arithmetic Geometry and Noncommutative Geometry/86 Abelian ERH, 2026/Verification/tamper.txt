@@ -1,0 +1,3 @@
+Only last theorem changed, name ID 560521; proof expression 12858708 -> 12858693.
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: rejected: type mismatch in declaration [at thm AbelianERH.cyclotomicERH_of_GRH, fold position 85686] (--verified) t=81.509s

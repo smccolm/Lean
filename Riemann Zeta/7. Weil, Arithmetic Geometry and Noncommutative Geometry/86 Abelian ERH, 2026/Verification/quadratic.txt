@@ -1,0 +1,5 @@
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+'Node86Verification.fourthCyclotomicDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Node86Verification.fourthCyclotomicSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]

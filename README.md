@@ -21,6 +21,8 @@ The human-readable numbered directory names under `Riemann Zeta/` intentionally
 mirror the research map and are stable navigation labels. Lean module names and
 package roots are documented inside the relevant projects.
 
+The [December RH map](Riemann%20Zeta/The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid%20Diagram.txt) includes [node 86 on abelian number fields](Riemann%20Zeta/7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/README.md).
+
 ## Principal formal projects
 
 ### Guth--Maynard foundation

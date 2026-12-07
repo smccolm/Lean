@@ -1,0 +1,10 @@
+'AbelianERH.Unconditional.kroneckerWeber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.abelianERH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.cyclotomicERH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

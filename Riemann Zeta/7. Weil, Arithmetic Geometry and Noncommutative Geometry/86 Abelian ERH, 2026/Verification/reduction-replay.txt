@@ -1,0 +1,24 @@
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+replaying AbelianERH.Statement
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+replaying AbelianERH.DirichletExp
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+replaying Artin.Analytic.Core.VonMangoldt
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+replaying AbelianERH.Factorisation
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+replaying AbelianERH.Cyclotomic
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+replaying AbelianERH.Subfield

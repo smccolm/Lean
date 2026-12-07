@@ -1,6 +1,6 @@
 # Research Organization
 
-The [November 21, 2026 RH map](The%20RH%20Map%20-%20Nov%2021,%202026%20-%20Mermaid%20Diagram.txt) organizes the research tree into nine corridors.
+The [December 1, 2026 RH map](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid%20Diagram.txt) organizes the research tree into nine corridors.
 
 1. `1. Classical Analytic Foundations/`
 2. `2. Computation and Explicit Zero-Free Control/`
@@ -15,6 +15,10 @@ The [November 21, 2026 RH map](The%20RH%20Map%20-%20Nov%2021,%202026%20-%20Merma
 Each corridor contains numbered node directories matching the map. These are stable homes for source material, research notes, and Lean packages as each line of work matures. The placeholders do not claim that their corresponding results have been formalized.
 
 ## Current formalizations and groundwork
+
+- [86 Abelian ERH, 2026](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/README.md) derives ERH for abelian number fields from node 84. The [verification record](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Verification/Report.md) distinguishes the theorem, its inputs and its local checks.
+
+- [85 Masullo, 2026](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/85%20Masullo,%202026/README.md) was added to Corridor 7 after the November 21 map. It holds the original manuscript of *The Music of the Primes* and the community Lean formalization of its proposed adelic trace formula argument for Hecke L-functions. The main proof remains open in the archived revision.
 
 - [84 Alpöge with Claude, 2026](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/84%20Alpoge,%202026/README.md) adds a direct proof edge from Corridor 7 to RH. The node records the original Lean release, its five exported statements and the independent checks. It supplies the November bibliography entry and reading guide for the addition to the [September bibliography](The%20RH%20Map%20-%20Sep%2019,%202026%20-%20Bibliography.docx) and [September explanation](The%20RH%20Map%20-%20Sep%2019,%202026%20-%20Explanation.docx).
 

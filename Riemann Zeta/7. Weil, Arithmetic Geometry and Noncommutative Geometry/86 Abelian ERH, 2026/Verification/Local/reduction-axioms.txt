@@ -1,0 +1,2 @@
+reduction.ndjson axioms: Classical.choice, Quot.sound, propext
+Verified theorem declarations: AbelianERH.abelianERH_of_GRH, AbelianERH.cyclotomicERH_of_GRH

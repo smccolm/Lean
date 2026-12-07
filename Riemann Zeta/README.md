@@ -14,7 +14,7 @@ Project 83 has an [active Dubon 2026 goal](9.%20Zero%20Density,%20Large%20Values
 
 ## Research Map Layout
 
-The [November 21, 2026 research map](The%20RH%20Map%20-%20Nov%2021,%202026%20-%20Mermaid%20Diagram.txt) covers nine corridors. [Research Organization](Research%20Organization.md) indexes the numbered sources and cross-node investigations.
+The [December 1, 2026 research map](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid%20Diagram.txt) covers nine corridors. [Research Organization](Research%20Organization.md) indexes the numbered sources and cross-node investigations.
 
 [Node 84, Alpöge with Claude](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/84%20Alpoge,%202026/README.md), records the November 20 Lean proof of classical RH and GRH for Dirichlet L-functions. The node contains instructions for restoring the original source and records the independent kernel checks. The release uses its own Lean 4.33.1 toolchain.
 
@@ -38,6 +38,8 @@ proof BAT share the unchanged pinned foundation graph. This is internal kernel/p
 ---
 
 Node 78 contains the [Dhiman–Kadiri–Quesada-Herrera corrected formalization](9.%20Zero%20Density,%20Large%20Values%20and%20Prime%20Transfer/78%20Dhiman-Kadiri-Quesada-Herrera,%202026/README.md), completed on 6 October 2026 with **20/20 accepted gates**. The isolated package proves the adopted corrected Poisson and AFE contracts, preserves the literal B-process, and certifies all adopted numerical consequences. The frozen paper, original displays and counterexamples remain preserved; the owner-approved hypotheses, sign/branch repairs and Table 1–2 replacements are documented explicitly. Its 127 production modules, 299 semantic consumers and exhaustive audit pass the separate paper verifier with zero Lean diagnostics; the foundation verifier also passes. This is internal completion of the corrected package, not every unchanged statement in v1 or independent review. Existing foundation contracts and dependency pins are unchanged.
+
+[Node 86, ERH for abelian number fields](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/README.md), applies node 84’s Dirichlet GRH theorem to the continued Dedekind zeta function of every finite abelian extension of ℚ. The node includes the pinned Lean source, a local verification record and the exact test commands. [Bibliography](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Bibliography.docx) · [Explanation](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Explanation.docx)
 
 ## Package Structure
 

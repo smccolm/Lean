@@ -44,3 +44,7 @@ The authoritative artifact identities and provenance are recorded in the
 project-local `PINS.md`, `SHA256SUMS.txt`, source ledgers, crosswalks, and
 reproduction manifests. Those records should be consulted before any
 redistribution.
+
+## Abelian ERH
+
+The [node 86 source](Riemann%20Zeta/7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Extension/LICENSE) carries the upstream GNU General Public License v3. Its provenance and dependency pins are listed in the [Riemann Zeta notices](Riemann%20Zeta/THIRD_PARTY_NOTICES.md).

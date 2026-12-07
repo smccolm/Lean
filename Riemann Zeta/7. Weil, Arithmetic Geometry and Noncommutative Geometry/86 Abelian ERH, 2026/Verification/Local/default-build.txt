@@ -1,0 +1,120 @@
+✔ [19151/19476] Built Node86.DirichletSpecification (5.1s)
+✔ [317044/317074] Built AbelianERH.Statement (6.8s)
+✔ [317046/317074] Built Artin.Statement (6.9s)
+✔ [317048/317074] Built AbelianERH.DirichletExp (7.2s)
+✔ [317050/317074] Built Artin.Interfaces (18s)
+✔ [317052/317074] Built Artin.Kummer.Degree (6.7s)
+✔ [317054/317074] Built Artin.Analytic.Interface (3.2s)
+✔ [317056/317074] Built Artin.Analytic.Continuation (3.2s)
+✔ [317058/317074] Built Artin.Analytic.Splitting (3.0s)
+✔ [317060/317074] Built Artin.Analytic.Core.VonMangoldt (3.8s)
+✔ [317062/317074] Built AbelianERH.Factorisation (3.5s)
+✔ [317064/317074] Built AbelianERH.Cyclotomic (3.2s)
+✔ [317066/317074] Built AbelianERH.Subfield (4.4s)
+✔ [317068/317074] Built AbelianERH (3.0s)
+✔ [317070/317074] Built Node86.Endpoint (827s)
+ℹ [317072/317074] Built Node86 (709s)
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Statement
+info: Proof/Node86.lean:34:0: NODE86_THEOREM ERH.ExtendedRiemannHypothesis._proof_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.DirichletExp
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.norm_logLCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_5 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.abscissaOfAbsConv_logLCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_2 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_4 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_7 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_6 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.LSeries_eq_exp_logLCoeff._simp_1_2 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.logMul_logLCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.logLCoeff.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.LSeries_eq_exp_logLCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_3 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldt_div_log_le_one [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM _private.AbelianERH.DirichletExp.0.AbelianERH.logMul_logLCoeff._simp_1_8 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldt_div_log_nonneg [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.LSeriesSummable_logLCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Factorisation
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.ramCoeff_support [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.ramCoeff.congr_simp [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_eq_zero [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.logZetaCoeff_eq [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.summable_indicator_powers [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow._proof_1_2 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow._proof_1_3 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.norm_ramCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_3 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Artin.Analytic.logDedekindZeta.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.dedekindZeta_eq_mul_prod [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.extendedRiemannHypothesis_of_coeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.LSeriesSummable_ramCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.vonMangoldtK_prime_pow._proof_1_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.differentiableAt_LSeries_ramCoeff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.abscissaOfAbsConv_ramCoeff_le [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_2 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.isPreconnected_halfPlane_diff_one._simp_1_4 [propext]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Cyclotomic
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.coeffIdentity_cyclotomic [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.inertiaDeg_cyclotomic [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.card_mul_orderOf_cyclotomic [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.cyclotomic_extendedRiemannHypothesis_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.cyclotomicERH_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH.Subfield
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf._proof_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.abelianERH_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf._proof_2 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.mem_unitsOf_iff [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.unitsOf.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.mem_charsOf [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.coeffIdentity_subfield [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.extendedRiemannHypothesis_of_algHom [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.pow_mem_iff_dvd [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.pow_mem_iff_dvd._simp_1_2 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.charsOf.congr_simp [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.subfield_extendedRiemannHypothesis_of_GRH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.sum_charsOf [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.extendedRiemannHypothesis_congr [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM NumberField.dedekindZeta.eq_1 [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.subfield_split [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.pow_mem_iff_dvd._simp_1_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.dedekindZeta_congr [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.card_charsOf [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_MODULE AbelianERH
+info: Proof/Node86.lean:34:0: NODE86_MODULE Node86.DirichletSpecification
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.DirichletZeroLocation._proof_1 [propext]
+info: Proof/Node86.lean:34:0: NODE86_MODULE Node86.Endpoint
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.kroneckerWeber [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.fourthCyclotomicSpecialization [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.instIsCyclotomicExtensionSingletonNatSetOfNatRatCyclotomicField_node86 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.instIsAbelianGaloisRatCyclotomicFieldOfNatNat_node86 [propext,
+ Classical.choice,
+ Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.cyclotomicERH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.witness [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.strip [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.dirichletInputType [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.fourthCyclotomicDegree [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM Node86Verification.dirichletInput [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_THEOREM AbelianERH.Unconditional.abelianERH [propext, Classical.choice, Quot.sound]
+info: Proof/Node86.lean:34:0: NODE86_AUDITED 78
+info: Proof/Node86.lean:36:0: -- Found 0 errors in 48 declarations (plus 30 automatically generated ones) in AbelianERH with 15 linters
+
+
+-- All linting checks passed!
+info: Proof/Node86.lean:37:0: -- Found 0 errors in 16 declarations (plus 5 automatically generated ones) in Node86 with 15 linters
+
+
+-- All linting checks passed!
+Build completed successfully (317074 jobs).

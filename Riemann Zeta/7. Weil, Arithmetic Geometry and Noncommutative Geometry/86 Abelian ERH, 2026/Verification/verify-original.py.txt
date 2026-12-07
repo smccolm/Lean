@@ -1,0 +1,96 @@
+"""Audit node 86 with its pinned RH checkout and an installed Lean 4.36.0.
+Usage: python3 Verification/verify.py /path/to/riemann-hypothesis
+Restore the RH build cache first with lake exe cache get in that checkout.
+"""
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+
+NODE = Path(__file__).resolve().parents[1]
+EXT = NODE / "Extension"
+RH_REV = "507a75d91d131d627b380df4e32f6e9fb21dd067"
+LEAN_REV = "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+SOURCE_MANIFEST_SHA256 = "088c4cbe6a887b465b1267efce9355773d9d953a9a3b6a6afc51fa3df7e5f80e"
+STANDARD = {"propext", "Classical.choice", "Quot.sound"}
+PUBLIC = ["kroneckerWeber", "abelianERH", "abelian_continuedDedekindZeta_zero",
+          "cyclotomicERH", "isDedekindZeta_continuedDedekindZeta",
+          "cyclotomic_continuedDedekindZeta_zero"]
+EXPECTED = {"AbelianERH.Unconditional." + name for name in PUBLIC} | {
+    "Node86Verification.strip", "Node86Verification.witness"}
+MODULES = ["Main", "GroundTheory.GlobalFields.TateThesis.DedekindZetaContinuation",
+           "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.ClassFieldRamification.KwHom"]
+
+def capture(cmd, cwd):
+    return subprocess.check_output(cmd, cwd=cwd, text=True, encoding="utf-8").strip()
+
+def main():
+    rh = Path(sys.argv[1]).resolve(strict=True)
+    os.environ.pop("LEAN_PATH", None)
+    os.environ["LEAN_ABORT_ON_PANIC"] = "1"
+    # Lake's historical manifest names a URL that now returns 404. Git serves
+    # the identical object from the author's consolidated repository.
+    slot = int(os.environ.get("GIT_CONFIG_COUNT", "0"))
+    os.environ.update({f"GIT_CONFIG_KEY_{slot}": "url.https://github.com/senamakel/conjectures-lean.git.insteadOf",
+                       f"GIT_CONFIG_VALUE_{slot}": "https://github.com/senamakel/artin-grh.git",
+                       "GIT_CONFIG_COUNT": str(slot + 1)})
+    if capture(["git", "rev-parse", "HEAD"], rh) != RH_REV:
+        sys.exit("RH revision mismatch")
+    if capture(["git", "status", "--porcelain", "--untracked-files=no"], rh):
+        sys.exit("Tracked RH source differs from the pin")
+    pins = json.loads((NODE / "Sources" / "source-files.json").read_text())
+    canonical = json.dumps(pins, sort_keys=True, separators=(",", ":")).encode()
+    if hashlib.sha256(canonical).hexdigest() != SOURCE_MANIFEST_SHA256:
+        sys.exit("Source manifest differs from the pinned upstream inventory")
+    for name, digest in pins["sha256"].items():
+        if hashlib.sha256((EXT / name).read_bytes()).hexdigest() != digest:
+            sys.exit(f"Source hash mismatch in {name}")
+    version = capture(["lean", "--version"], EXT)
+    print(version, flush=True)
+    if "version 4.36.0," not in version or LEAN_REV not in version:
+        sys.exit("Lean version mismatch")
+    print(f"Verified all {len(pins['sha256'])} source files at {pins['commit']}. "
+          f"RH checkout {RH_REV} is clean.", flush=True)
+    subprocess.run(["lake", "build", "--no-build", *MODULES], cwd=rh, check=True)
+    if not (EXT / ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean").is_file():
+        subprocess.run(["lake", "exe", "mathlib/cache", "get"], cwd=EXT, check=True)
+    subprocess.run(["lake", "build"], cwd=EXT, check=True)
+    for dep in json.loads((EXT / "lake-manifest.json").read_text())["packages"]:
+        package = EXT / ".lake/packages" / dep["name"]
+        if capture(["git", "rev-parse", "HEAD"], package) != dep["rev"]:
+            sys.exit(f"Dependency pin mismatch: {dep['name']}")
+        if capture(["git", "status", "--porcelain", "--untracked-files=no"], package):
+            sys.exit(f"Modified tracked dependency: {dep['name']}")
+        print(f"Verified {dep['name']} at {dep['rev']}.", flush=True)
+    # The RH environment goes first so identically named modules cannot be shadowed.
+    rh_path = capture(["lake", "env", "printenv", "LEAN_PATH"], rh).split(os.pathsep)
+    local_path = [EXT / ".lake/packages" / name / ".lake/build/lib/lean" for name in ("Erdos985", "Artin")]
+    paths = [str((rh / path).resolve()) for path in rh_path if path]
+    paths.extend(str(path) for path in local_path + [EXT / ".lake/build/lib/lean"])
+    env = dict(os.environ, LEAN_PATH=os.pathsep.join(paths))
+    entry = (EXT / "Unconditional/AbelianERHUnconditional.lean").read_bytes()
+    checks = (NODE / "Verification/EndpointAudit.lean.txt").read_bytes()
+    with tempfile.TemporaryDirectory() as tmp:
+        target = Path(tmp) / "EndpointAudit.lean"
+        target.write_bytes(entry + b"\n" + checks)
+        run = subprocess.run(["lean", str(target)], cwd=EXT, env=env,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             text=True, encoding="utf-8")
+    print(run.stdout, flush=True)
+    if run.returncode or re.search(r"\b(?:warning|error):", run.stdout, re.I):
+        sys.exit("Lean failed or emitted a diagnostic")
+    reports = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", run.stdout)
+    if len(reports) != len(EXPECTED) or {name for name, _ in reports} != EXPECTED:
+        sys.exit("Missing, extra, or duplicate axiom report")
+    for name, entries in reports:
+        if {a.strip() for a in entries.split(",")} != STANDARD:
+            sys.exit(f"Unexpected axiom set for {name}: {entries}")
+    print("PASS: six public declarations, explicit strip statement, concrete witness, "
+          "two negative controls, and eight transitive axiom audits.")
+
+if __name__ == "__main__":
+    main()

@@ -4,7 +4,7 @@ On November 20, 2026, Levent Alpöge released a Lean proof that every nontrivial
 
 ## Place on the RH map
 
-Corridor 7 groups work on RH through arithmetic geometry. Alpöge traces the argument to Stepanov's treatment of multiplicity over function fields and describes using chains of theta lifts to recover its effect over the integers. The dotted edge from the finite-field RH node records that analogy. The solid edge from node 84 to RH records the conclusion checked by independent proof kernels. Node 76, Alpöge–Furman, remains the earlier result on the proportion of critical-line zeros. [Author’s note](https://alpo.ge/remark.pdf) · [November RH map](../../The%20RH%20Map%20-%20Nov%2021,%202026%20-%20Mermaid%20Diagram.txt)
+Corridor 7 groups work on RH through arithmetic geometry. Alpöge traces the argument to Stepanov's treatment of multiplicity over function fields and describes using chains of theta lifts to recover its effect over the integers. The dotted edge from the finite-field RH node records that analogy. The solid edge from node 84 to RH records the conclusion checked by independent proof kernels. Node 76, Alpöge–Furman, remains the earlier result on the proportion of critical-line zeros. [Author’s note](https://alpo.ge/remark.pdf) · [December RH map](../../The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid%20Diagram.txt)
 
 ## Reading the Lean source
 
@@ -19,6 +19,8 @@ Start with `src/Main.lean` in the extracted project. It exports the five theorem
 | `LFunction_eq_zero_re_of_isPrimitive` | The same critical-strip conclusion for primitive characters. |
 
 ## Verification record
+
+- **Independent verification completed November 27, 2026.** Andrew Sutherland’s final report records a full sandboxed rebuild of the original release, a matching proof export, and successful comparisons of all five theorems against the independently specified challenge. The Dirichlet zero-location theorem is the input used at node 86. [MIT verification report](https://math.mit.edu/~drew/grh/)
 
 - **Adversarial tests, November 21, 2026.** A second local kernel, nanoda, accepted the full proof with only the three standard axioms allowed. A fresh export of the five statements from stock Mathlib matched the published challenge byte for byte. con-leche rejected a false strengthening at −2 and accepted all 69,217 records in an expanded challenge, including the continuations of the explicit series and the universal Robin and Lagarias inequalities. [Local stress-test report](Verification/2026-11-21-stress/report.md)
 - **Local kernel replay, November 21, 2026.** con-leche accepted all 1,468,418 declarations in the published proof export and justified all five challenge theorems. The conclusion of `riemannHypothesis` is Mathlib’s `RiemannHypothesis`. Checking the challenge alone stopped at the missing RH proof. The verified comparison exited 0 after 16 minutes 21 seconds on 12 Windows workers. The independent reports below document the source-to-export build. [Published exports](https://math.mit.edu/~drew/grh/) · [Local checker transcript](Verification/2026-11-21-con-leche.txt) · [Command, hashes and checker revision](Verification/2026-11-21-run.json)
@@ -48,3 +50,7 @@ tar -xzf Sources/lean.tar.gz -C .lake
 ## Bibliography addendum for November 21, 2026
 
 **[84]** Levent Alpöge (2026). Announcement of a proof of the Riemann hypothesis and Dirichlet GRH, developed with Claude. Four-page author’s note and accompanying 14-part Lean source archive, released November 20. [Original note and archive references](https://alpo.ge/remark.pdf)
+
+## Dedekind zeta functions of abelian fields
+
+[Node 86](../86%20Abelian%20ERH,%202026/README.md) combines the Dirichlet GRH export with Kronecker–Weber and an analytic continuation of the Dedekind zeta function. Its source and local audit use the Lean 4.36.0 community revision of this proof.

@@ -1,0 +1,115 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Verified all 14 source files at b0ef73ab394e7f831e14b5ed23bb09f5c61578f8. RH checkout 507a75d91d131d627b380df4e32f6e9fb21dd067 is clean.
+All targets up-to-date (317040 jobs).
+info: Artin: remote URL changed
+  old: https://github.com/senamakel/conjectures-lean.git
+  new: https://github.com/senamakel/artin-grh.git
+⚠ [18251/18277] Replayed AbelianERH.Statement
+warning: AbelianERH/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18277] Ran AbelianERH.Statement:irArts
+warning: AbelianERH/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18277] Replayed AbelianERH.DirichletExp
+warning: AbelianERH/DirichletExp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18277] Ran AbelianERH.DirichletExp:irArts
+warning: AbelianERH/DirichletExp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18277] Replayed Artin.Statement
+warning: Artin/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18277] Ran Artin.Statement:irArts
+warning: Artin/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18277] Replayed Artin.Analytic.Core.VonMangoldt
+warning: Artin/Analytic/Core/VonMangoldt.lean:71:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:79:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:96:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:96:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:97:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:97:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:106:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:122:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:47:29: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Artin/Analytic/Core/VonMangoldt.lean:184:56: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:209:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:224:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:224:61: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:271:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:279:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:575:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Artin/Analytic/Core/VonMangoldt.lean:575:61: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Build completed successfully (18277 jobs).
+Verified Artin at 5263600d910226549b32ed2146871ace6112f79b.
+Verified Erdos985 at 9538edb73dc72c8fdc04b4e0df076c8930ee2fba.
+Verified mathlib at fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+Verified plausible at 054b228ce0ac61d767c6e71ba73a24728f191b72.
+Verified LeanSearchClient at 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9.
+Verified importGraph at 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0.
+Verified proofwidgets at 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203.
+Verified aesop at 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a.
+Verified Qq at ff055a2fcc835935e0ae607339b455a5f5896b4b.
+Verified batteries at b4b25a3886a16daacaf6615c2eea7170a6e8f458.
+Verified Cli at 50810f72af7618bee62fe9800dc26e806c188703.
+'AbelianERH.Unconditional.kroneckerWeber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.abelianERH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.abelian_continuedDedekindZeta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.cyclotomicERH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianERH.Unconditional.isDedekindZeta_continuedDedekindZeta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbelianERH.Unconditional.cyclotomic_continuedDedekindZeta_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Node86Verification.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Node86Verification.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: six public declarations, explicit strip statement, concrete witness, two negative controls, and eight transitive axiom audits.

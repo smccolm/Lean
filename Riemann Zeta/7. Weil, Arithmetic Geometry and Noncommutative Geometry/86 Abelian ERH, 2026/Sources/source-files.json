@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/senamakel/abelian-erh",
+  "commit": "b0ef73ab394e7f831e14b5ed23bb09f5c61578f8",
+  "sha256": {
+    ".gitignore": "29e05d2dbce288e7af40bb6b245e3abbf100f89b1d4af140f6018fb081cbef65",
+    "AbelianERH.lean": "277bf781f52dceb33e64d85c1445312ec9b223f20d665bd5c93a6f5bea155aab",
+    "AbelianERH/Cyclotomic.lean": "7e75c8930cfa7b82e399d8f61d829cde692506b0dfa1760b50e3b434e3bec62f",
+    "AbelianERH/DirichletExp.lean": "bb62e2102cc1fa5156eeb514238df009add0f211bdf3b99405c83f9ab91a1a59",
+    "AbelianERH/Factorisation.lean": "347d7c31c09c1694d328dea1014f2cf38d8d2a461b4c75f97986e1c4d3497f09",
+    "AbelianERH/Statement.lean": "c85ec6e8572d0e329e55eda382b3394d47285402878654df489b3c46c2ccbff7",
+    "AbelianERH/Subfield.lean": "b9d928eee6a04edd4b16b92fec8f89f8951a30d18e6a7368dfd87a7040d2bef5",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "README.md": "0805f0f9e395b92749d034557ba638bdb7881e1fef3add8e3c66aabc6fb41bdd",
+    "Unconditional/AbelianERHUnconditional.lean": "62aa0c6728319da1fb693dab3b44f514de8be1186f3077b4af634ca6ca93432e",
+    "lake-manifest.json": "a0f38254e3155b61ac4933f0747fd1214c0e62d30914e5daefe90da031039124",
+    "lakefile.toml": "7fd092eae0ce464f797136b93954bc8b702f90177e299a3b8b39840a847b23eb",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "scripts/check-unconditional.sh": "83d1c362ae82ca396d059fa4b67a79a25d4896573336b3c139ef54fe9a41dec3"
+  }
+}

@@ -1,0 +1,2 @@
+analytic-inputs.ndjson axiom records: Classical.choice, Quot.sound, propext
+PASS: exactly three standard axioms in the exported dependency closure.
