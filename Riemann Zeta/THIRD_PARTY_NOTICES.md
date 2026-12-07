@@ -18,3 +18,7 @@ attribution is also retained in each adapted file.
 ## Node 86 · Abelian ERH
 
 [Steven Enamakel’s Lean project](https://github.com/senamakel/abelian-erh/tree/b0ef73ab394e7f831e14b5ed23bb09f5c61578f8) is reproduced in full under [Extension](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Extension/). The upstream [GPLv3 license](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Extension/LICENSE) and original source notices are included. The upstream README credits Formal Conjectures, the RH formalization, Artin and Tau Ceti. Separate dependencies are identified by revision in the manifest and the node’s verification instructions.
+
+## Google DeepMind Formal Papers
+
+The Lean translations at [Node 60](4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/README.md) and [Node 67](5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/README.md) are by Google DeepMind and distributed under Apache 2.0. Each package includes its upstream license, manifest, paper attribution and source notices. The authors retain copyright in the original papers, which the manifests identify as CC BY 4.0. [Node 60 license](4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/Extension/LICENSE) · [Node 67 license](5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/Extension/LICENSE)

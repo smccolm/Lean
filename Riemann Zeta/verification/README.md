@@ -45,3 +45,7 @@ foundation freeze and map-organized follow-on work.
 ## Node 86
 
 The separate Lean 4.36.0 abelian ERH project passed its Windows launcher with zero warnings. The default build includes the unconditional theorem, and local independent kernels replay the reduction, analytic inputs and exact Dirichlet GRH dependency. [Verification record](../7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Verification/Report.md) · [Windows instructions](../7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/README.md)
+
+## Nodes 60 and 67
+
+Both local builds passed on 7 December 2026 with Lean 4.36.0. Node 60 compiled 12 modules and its audit covered 1,165 declarations. Node 67 compiled 11 modules and its audit covered 891 declarations. Both reported only the three standard Lean axioms. Each record gives the source revision, module coverage, named theorem checks and package axiom audit. [Node 60 verification](../4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/Verification/Report.md) · [Node 67 verification](../5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/Verification/Report.md)

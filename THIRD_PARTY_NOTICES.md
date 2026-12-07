@@ -48,3 +48,7 @@ redistribution.
 ## Abelian ERH
 
 The [node 86 source](Riemann%20Zeta/7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Extension/LICENSE) carries the upstream GNU General Public License v3. Its provenance and dependency pins are listed in the [Riemann Zeta notices](Riemann%20Zeta/THIRD_PARTY_NOTICES.md).
+
+## Google DeepMind Formal Papers
+
+The Lean translations at [Node 60](Riemann%20Zeta/4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/README.md) and [Node 67](Riemann%20Zeta/5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/README.md) are by Google DeepMind and distributed under Apache 2.0. Each package includes its upstream license, manifest, paper attribution and source notices. The authors retain copyright in the original papers, which the manifests identify as CC BY 4.0. [Node 60 license](Riemann%20Zeta/4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/Extension/LICENSE) · [Node 67 license](Riemann%20Zeta/5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/Extension/LICENSE)

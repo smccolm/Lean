@@ -16,6 +16,11 @@ Each corridor contains numbered node directories matching the map. These are sta
 
 ## Current formalizations and groundwork
 
+The December roadmap includes two Lean 4.36.0 packages published by Google DeepMind.
+
+- [Node 60](4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/README.md) · *Character sums and the Riemann Hypothesis*. Nonnegativity of Conrey’s Liouville sine series on [0, ¼] implies RH. His character-sum positivity conjecture also implies RH and remains an explicit hypothesis.
+- [Node 67](5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/README.md) · *Short mollifiers of the Riemann zeta-function*. For every sufficiently small positive mollifier length θ, an admissible weight gives κ > 2θ/3. Conrey’s 1989 theorem [28] supplies the arithmetic link to the proportion of critical-line zeros.
+
 - [86 Abelian ERH, 2026](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/README.md) derives ERH for abelian number fields from node 84. The [verification record](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/86%20Abelian%20ERH,%202026/Verification/Report.md) distinguishes the theorem, its inputs and its local checks.
 
 - [85 Masullo, 2026](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/85%20Masullo,%202026/README.md) was added to Corridor 7 after the November 21 map. It holds the original manuscript of *The Music of the Primes* and the community Lean formalization of its proposed adelic trace formula argument for Hecke L-functions. The main proof remains open in the archived revision.

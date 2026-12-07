@@ -14,6 +14,11 @@ Project 83 has an [active Dubon 2026 goal](9.%20Zero%20Density,%20Large%20Values
 
 ## Research Map Layout
 
+The December roadmap includes two Lean 4.36.0 packages published by Google DeepMind. Both passed local builds and whole-package axiom audits on 7 December 2026.
+
+- [Node 60](4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/README.md) · *Character sums and the Riemann Hypothesis*. Nonnegativity of Conrey’s Liouville sine series on [0, ¼] implies RH. His character-sum positivity conjecture also implies RH and remains an explicit hypothesis.
+- [Node 67](5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/README.md) · *Short mollifiers of the Riemann zeta-function*. For every sufficiently small positive mollifier length θ, an admissible weight gives κ > 2θ/3. Conrey’s 1989 theorem [28] supplies the arithmetic link to the proportion of critical-line zeros.
+
 The [December 1, 2026 research map](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid%20Diagram.txt) covers nine corridors. [Research Organization](Research%20Organization.md) indexes the numbered sources and cross-node investigations.
 
 [Node 84, Alpöge with Claude](7.%20Weil,%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/84%20Alpoge,%202026/README.md), records the November 20 Lean proof of classical RH and GRH for Dirichlet L-functions. The node contains instructions for restoring the original source and records the independent kernel checks. The release uses its own Lean 4.33.1 toolchain.

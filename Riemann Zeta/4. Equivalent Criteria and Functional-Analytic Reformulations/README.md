@@ -12,4 +12,4 @@ This directory mirrors the corresponding corridor in the [December 2026 RH map](
 - `40 Lagarias, 2002/`
 - `42 Baez-Duarte, 2003/`
 - `44 Burnol, 2004/`
-- `60 Conrey, 2024/`
+- [60 Conrey, 2024](60%20Conrey,%202024/README.md). Nonnegativity of Conrey’s Liouville sine series on [0, ¼] implies RH. His character-sum positivity conjecture also implies RH and remains an explicit hypothesis.

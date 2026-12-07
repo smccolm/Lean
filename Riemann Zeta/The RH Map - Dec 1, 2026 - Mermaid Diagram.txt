@@ -1,6 +1,7 @@
 %% The RH Map - Dec 1, 2026 - Mermaid Diagram
 %% Nodes 84–86 record the Alpöge release, the Masullo project and the abelian ERH deduction.
 
+%% 7 December 2026: DeepMind packages added at nodes 60 and 67.
 flowchart LR
 
     RH(("RIEMANN HYPOTHESIS"))
@@ -35,7 +36,7 @@ flowchart LR
         N46["46 Bui-Conrey-Young, 2011"]
         N47["47 Feng, 2012"]
         N54["54 Pratt et al., 2020"]
-        N67["67 Conrey et al., 2025"]
+        N67["67 Conrey et al., 2025 · DeepMind Lean<br/>Optimized bound κ &gt; 2θ/3"]
         N81["81 Pearce-Crump, 2026"]
     end
 
@@ -88,7 +89,7 @@ flowchart LR
         N40["40 Lagarias, 2002"]
         N42["42 Baez-Duarte, 2003"]
         N44["44 Burnol, 2004"]
-        N60["60 Conrey, 2024"]
+        N60["60 Conrey, 2024 · DeepMind Lean<br/>Positivity on [0, ¼] implies RH"]
     end
 
     subgraph HEAT["de Bruijn-Newman heat-flow route"]
@@ -150,9 +151,9 @@ flowchart LR
     N46 --> N54
     N47 --> N54
     N17 --> N67
-    N28 --> N67
+    N28 -->|arithmetic input| N67
     N54 --> LINE
-    N67 --> LINE
+    N67 -->|apply the zero-proportion bound from 28| LINE
     N08 --> N81
     N81 --> LINE
     LINE -.-> RH
@@ -251,7 +252,7 @@ flowchart LR
     N15 -.-> N44
     N44 -.-> HP
 
-    N60 ==>|specific character-sum inequality implies| RH
+    N60 ==>|assuming Conrey’s character-sum positivity conjecture| RH
 
     %% de Bruijn-Newman
     N12 --> N20

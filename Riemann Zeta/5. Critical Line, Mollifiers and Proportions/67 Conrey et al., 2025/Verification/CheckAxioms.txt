@@ -1,0 +1,5 @@
+import Papers.arxiv_2508_11108.Umbrella
+#print axioms Papers.arxiv_2508_11108.thm_precimain
+#print axioms Papers.arxiv_2508_11108.exists_polynomial_admissibleQ_kappa_gt
+#print axioms Papers.arxiv_2508_11108.prop_appSige
+#print axioms Papers.arxiv_2508_11108.SOpt_unique_minimizer

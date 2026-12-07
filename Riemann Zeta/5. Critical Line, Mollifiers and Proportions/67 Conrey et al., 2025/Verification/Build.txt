@@ -1,0 +1,12 @@
+✔ [6198/6220] Built Papers.arxiv_2508_11108.Defs (1.8s)
+✔ [6200/6220] Built Papers.arxiv_2508_11108.PolynomialApprox (2.2s)
+✔ [6202/6220] Built Papers.arxiv_2508_11108.Variational (2.6s)
+✔ [6204/6220] Built Papers.arxiv_2508_11108.Generalization (10s)
+✔ [6206/6220] Built Papers.arxiv_2508_11108.HypergeometricODE (12s)
+✔ [6208/6220] Built Papers.arxiv_2508_11108.OptimalProfile (1.7s)
+✔ [6210/6220] Built Papers.arxiv_2508_11108.GeneralHypergeometric (4.0s)
+✔ [6212/6220] Built Papers.arxiv_2508_11108.Asymptotics (2.9s)
+✔ [6214/6220] Built Papers.arxiv_2508_11108.Errata (2.0s)
+✔ [6216/6220] Built Papers.arxiv_2508_11108.MainTheorem (5.5s)
+✔ [6218/6220] Built Papers.arxiv_2508_11108.Umbrella (986ms)
+Build completed successfully (6220 jobs).

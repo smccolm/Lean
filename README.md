@@ -25,6 +25,13 @@ The [December RH map](Riemann%20Zeta/The%20RH%20Map%20-%20Dec%201,%202026%20-%20
 
 ## Principal formal projects
 
+### DeepMind formalizations on the RH map
+
+Both packages passed local Lean 4.36.0 builds and whole-package axiom audits on 7 December 2026.
+
+- [Node 60](Riemann%20Zeta/4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/README.md) · *Character sums and the Riemann Hypothesis*. Nonnegativity of Conrey’s Liouville sine series on [0, ¼] implies RH. His character-sum positivity conjecture also implies RH and remains an explicit hypothesis.
+- [Node 67](Riemann%20Zeta/5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/README.md) · *Short mollifiers of the Riemann zeta-function*. For every sufficiently small positive mollifier length θ, an admissible weight gives κ > 2θ/3. Conrey’s 1989 theorem [28] supplies the arithmetic link to the proportion of critical-line zeros.
+
 ### Guth--Maynard foundation
 
 The frozen foundation source and its colocated control documents are under
