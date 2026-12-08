@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "arxiv-2106.11743"
+  description: "Lean 4 formalization of \"On the moments of characteristic polynomials\" (arXiv:2106.11743)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "On the moments of characteristic polynomials"
+    authors:
+      - "Bhargavi Jonnadula"
+      - "Jonathan P. Keating"
+      - "Francesco Mezzadri"
+    id: "https://arxiv.org/abs/2106.11743"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2021
+    url: "https://arxiv.org/abs/2106.11743"
+    source_category: "arxiv"
+    arxiv: "2106.11743"
+    arxiv_version: "v1"
+    updated_date: "2025-04-18"
+    doi: "10.1017/S0017089522000258"
+    note: "source_tarball_sha256=b9888f6bf08477533f553938156200dd4c8377a1576d83304c10c386ae2d3d94"
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+  notes: "AI-authored Lean 4 formalization verified by the Lean 4 kernel and automated lint and axiom-hygiene checks."
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"
+  notes: "Verified by the Lean 4 kernel under standard Lean axioms and allowlisted megatheorems."

@@ -1,0 +1,26 @@
+name = "dbn"
+version = "1.2.0"
+keywords = ["math"]
+defaultTargets = ["Dbn"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Dbn"
+
+# Subset of PrimeNumberTheoremAnd (Hadamard factorization), commit e9906138, with the small
+# changes listed in vendor/README.md.
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+srcDir = "vendor"
+leanOptions = { autoImplicit = false }

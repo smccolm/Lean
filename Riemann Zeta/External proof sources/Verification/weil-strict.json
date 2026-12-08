@@ -1,0 +1,8 @@
+{
+  "gate": "zero diagnostics",
+  "status": "failed",
+  "source": "weil",
+  "warnings_seen": 30,
+  "first_relevant_diagnostic": "warning: Weil/Defs/CategoryTheory/ObjectProperty/FullSubcategory.lean:1:1: * '-/':",
+  "decision": "Ended this build after the strict warning gate failed."
+}

@@ -1,0 +1,8 @@
+{
+  "gate": "zero diagnostics",
+  "status": "failed",
+  "source": "varlamov-focus",
+  "warnings_seen": 42,
+  "first_relevant_diagnostic": "warning: LeanCert/Core/Interval.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+  "decision": "Ended this build after the strict warning gate failed."
+}

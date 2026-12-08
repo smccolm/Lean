@@ -1,0 +1,8 @@
+RUN lake build
+Build completed successfully (8742 jobs).
+RUN python3 /work/roadmap-20261207/check.py li /work/roadmap-20261207/installed-li
+Build completed successfully (8741 jobs).
+'li_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'li_coefficients_eq_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS li
+INSTALLED PASS li

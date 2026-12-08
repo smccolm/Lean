@@ -1,0 +1,11 @@
+{
+  "source": "ramanujan",
+  "command": [
+    "lake",
+    "build",
+    "RamanujanPetersson.Gamma0.Statement"
+  ],
+  "first_diagnostic": "warning: RamanujanPetersson/CuspFormCoeff.lean:52:100: This line exceeds the 100 character limit, please shorten it!",
+  "exit": -15,
+  "gate": "failed"
+}

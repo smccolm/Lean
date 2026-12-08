@@ -1,0 +1,65 @@
+{
+  "track": "simple-zeros",
+  "submission": "typh-rh-ivstva16-feng13-simple-7149535",
+  "score": {
+    "numerator": "7149535436",
+    "denominator": "10000000000"
+  },
+  "pinned_rh_foundation": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "pinned_zeta23": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "checked_statements": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "scope": "Historical reference and candidate elaboration, exact export hashes, official statement/axiom matcher and both kernels.",
+  "candidate_source_sha256": "4a0a02da82f33129602cf3b11ff75cdbf8a1c4a23441f146e10542c7cb3e8b2c",
+  "official_check_export_script_sha256": "04414669a3496eefa4b9e2799e70f903c1ce6f2d24a2e46a08ddfabcc92d2fbd",
+  "reference_digest_matches": true,
+  "solution_digest_matches": true,
+  "elaboration_and_export_exit": 0,
+  "reference_sha256": "feaf893d253721db8a1b80a57fe0119177ab30b83da2df0e69f53b99962e4980",
+  "solution_sha256": "61ceb142e127fa5419e83c164014ed6ddbfbc25949f6d02c26737f248beba78c",
+  "official_kernel_checker_exit": 0,
+  "nanoda": {
+    "version": "0.4.32",
+    "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+  },
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "candidate_warning_lines": 1443,
+  "warning_examples": [
+    "Solution/Candidate.lean:6:0: warning: ",
+    "Solution/Candidate.lean (chunk 14):866:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead",
+    "Solution/Candidate.lean (chunk 14):875:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead",
+    "Solution/Candidate.lean (chunk 14):2170:26: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof."
+  ],
+  "elaboration_transcript": "contest-simple-elaboration.txt",
+  "tactic_suggestion_lines": 5,
+  "source_gate": "failed",
+  "nanoda_declarations_checked": 225493,
+  "default_kernel_accepted": true,
+  "verification_status": "both kernels passed",
+  "kernel_output": [
+    "Matched target declarations and checked axiom dependencies: #[riemannHypothesis, candidate_strict_improvement, candidate_critical_line_bound, candidate_critical_line_bound_cumulative]; allowlist: #[propext, Classical.choice, Quot.sound]",
+    "nanoda_bin 0.4.32 (upstream 0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929)",
+    "axiom propext {a b : Prop} : Iff a b → Eq a b",
+    "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α",
+    "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)",
+    "Checked 225493 declarations with no errors",
+    "Lean default kernel accepts the solution"
+  ],
+  "transcripts": [
+    {
+      "name": "contest-simple.txt",
+      "sha256": "3e7002067892e6e4769314d7fa850713d62ea8894e3709428862be2ed243f3ff"
+    },
+    {
+      "name": "contest-simple-elaboration.txt",
+      "sha256": "cf31ebe7b57feee26bfdde2573fe89e40cd6f95fcacef5709938768df0de78be"
+    }
+  ]
+}

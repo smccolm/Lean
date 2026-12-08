@@ -1,0 +1,12 @@
+{
+  "source": "robin",
+  "command": [
+    "lake",
+    "build",
+    "Robin1984.Equivalence.Equivalence",
+    "Robin1984.Lagarias.Theorem"
+  ],
+  "first_diagnostic": "warning: Robin1984/NicolasLandau/RobinWeightedIntegral.lean:606:15: Variable name `hn` is not explicitly referenced.",
+  "exit": -15,
+  "gate": "failed"
+}

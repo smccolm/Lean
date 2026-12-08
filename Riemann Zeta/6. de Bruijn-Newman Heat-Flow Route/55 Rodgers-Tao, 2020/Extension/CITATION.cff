@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "The de Bruijn–Newman constant in Lean 4"
+version: 1.2.0
+doi: 10.5281/zenodo.24877802
+repository-code: "https://github.com/sebastiaoabreu/debruijn-newman-lean"
+license: Apache-2.0
+authors:
+  - family-names: "Cavalcante"
+    given-names: "Sebastião de Abreu"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0005-1879-7016"
+abstract: >-
+  A formalization in Lean 4 and Mathlib of the equivalence between the Riemann hypothesis and
+  the inequality Λ ≤ 0 for the de Bruijn–Newman constant (Riemann, Pólya, de Bruijn), and of
+  Newman's conjecture Λ ≥ 0 (Rodgers–Tao), following Dobner's proof. Together they give Λ = 0
+  under Mathlib's RiemannHypothesis. The development contains no sorry and uses only the
+  standard axioms of Lean. Combined with the proof of RiemannHypothesis in Lean Pool
+  (extras/unconditional, compiled on December 6, 2026), it gives Λ = 0 without hypotheses.
+keywords:
+  - de Bruijn–Newman constant
+  - Newman's conjecture
+  - Riemann hypothesis
+  - Lean
+  - Mathlib
+  - formal verification

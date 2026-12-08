@@ -1,0 +1,5 @@
+Working directory: node 83, Extension
+Toolchain: Lean 4.30.0
+Command: lake env lean ../DubonGoodPrime.lean
+'Dubon2026.primitiveCuspForm_goodPrime_fourierIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

@@ -1,0 +1,772 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{orcidlink}
+
+\hypersetup{
+  pdftitle={The de Bruijn–Newman constant in Lean: a formal proof of Newman's conjecture and
+    of Λ = 0 under the Riemann hypothesis},
+  pdfauthor={Sebastião de Abreu Cavalcante},
+    pdfsubject={Number theory; formal verification (MSC 2020: 11M26; 03B35, 68V20)},
+  pdfkeywords={de Bruijn-Newman constant, Newman's conjecture, Riemann hypothesis, Lean, Mathlib,
+    formal verification}
+}
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=-1\fi
+
+
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+\hyphenation{Prime-Number-Theorem-And}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\Real}{\operatorname{Re}}
+\newcommand{\Imag}{\operatorname{Im}}
+\newcommand{\RH}{\mathrm{RH}}
+\newcommand{\lean}[1]{\texttt{#1}}
+
+% ---------------------------------------------------------------- Lean listings
+% Unicode characters that occur in the Lean listings.
+\DeclareUnicodeCharacter{211D}{\ensuremath{\mathbb{R}}}
+\DeclareUnicodeCharacter{2102}{\ensuremath{\mathbb{C}}}
+\DeclareUnicodeCharacter{2115}{\ensuremath{\mathbb{N}}}
+\DeclareUnicodeCharacter{03A6}{\ensuremath{\Phi}}
+\DeclareUnicodeCharacter{2211}{\ensuremath{\Sigma}}
+\DeclareUnicodeCharacter{222B}{\ensuremath{\int}}
+\DeclareUnicodeCharacter{2194}{\ensuremath{\leftrightarrow}}
+\DeclareUnicodeCharacter{2200}{\ensuremath{\forall}}
+\DeclareUnicodeCharacter{2203}{\ensuremath{\exists}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\to}}
+\DeclareUnicodeCharacter{00AC}{\ensuremath{\neg}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2260}{\ensuremath{\ne}}
+\DeclareUnicodeCharacter{2227}{\ensuremath{\wedge}}
+
+\lstdefinelanguage{lean}{
+  morekeywords={def,theorem,lemma,fun,by,Prop,in,have,show,exact,noncomputable,namespace,end,open},
+  sensitive=true,
+  morecomment=[l]{--},
+  morecomment=[s]{/-}{-/},
+}
+\lstset{
+  language=lean,
+  basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\bfseries,
+  commentstyle=\itshape\color{black!60},
+  columns=fullflexible,
+  keepspaces=true,
+  extendedchars=true,
+  xleftmargin=1.5em,
+  aboveskip=0.6\baselineskip,
+  belowskip=0.6\baselineskip,
+  literate=
+    {ℝ}{{\ensuremath{\mathbb{R}}}}1
+    {ℂ}{{\ensuremath{\mathbb{C}}}}1
+    {ℕ}{{\ensuremath{\mathbb{N}}}}1
+    {Φ}{{\ensuremath{\Phi}}}1
+    {∑}{{\ensuremath{\Sigma}}}1
+    {∫}{{\ensuremath{\int}}}1
+    {↔}{{\ensuremath{\leftrightarrow}}}1
+    {∀}{{\ensuremath{\forall}}}1
+    {∃}{{\ensuremath{\exists}}}1
+    {→}{{\ensuremath{\to}}}1
+    {¬}{{\ensuremath{\neg}}}1
+    {≤}{{\ensuremath{\le}}}1
+    {≠}{{\ensuremath{\ne}}}1
+    {∧}{{\ensuremath{\wedge}}}1,
+}
+
+\title{The de Bruijn--Newman constant in Lean:\\
+a formal proof of Newman's conjecture\\
+and of $\Lambda = 0$ under the Riemann hypothesis}
+
+\author{Sebastião de Abreu Cavalcante\,\orcidlink{0009-0005-1879-7016}\\[3pt]
+\normalsize Independent Researcher\\
+\normalsize ORCID: \href{https://orcid.org/0009-0005-1879-7016}{0009-0005-1879-7016}}
+
+\date{December 2026 (version 1.2.0)}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+The de Bruijn--Newman constant $\Lambda$ is the infimum of the real numbers $t$ for which the
+function $H_t$, obtained from the Riemann $\xi$-function by a backward heat flow, has only real
+zeros. We present a formalization, in the Lean~4 proof assistant with the Mathlib library, of
+the two results that determine $\Lambda$: the classical equivalence between the Riemann
+hypothesis and the inequality $\Lambda \le 0$, due to Riemann, P\'olya and de~Bruijn, and
+Newman's conjecture $\Lambda \ge 0$, proved by Rodgers and Tao, which we formalize following
+Dobner's proof, in the form that $H_t$ has infinitely many nonreal zeros for every $t < 0$. As a
+consequence, Mathlib's statement of the Riemann hypothesis implies, in Lean,
+that $H_t$ has only real zeros if and only if $t \ge 0$; in particular $\Lambda = 0$. The
+development consists of about 5{,}800 lines of new code, has no unproved steps, and uses only the
+standard axioms of Lean. In formalizing Dobner's argument we avoid the saddle-point analysis: on
+the line $\Real z = 2$ we replace the gamma factor by its first-order approximation, which
+turns the main term into an exact Gaussian integral. Since our hypothesis is the statement
+proved in Alpöge's recently verified Lean library, the two developments combine to give a
+formal proof of $\Lambda = 0$; we have compiled this combination with a compact edition of that
+proof.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords.} de Bruijn--Newman constant, Newman's conjecture, Riemann hypothesis,
+formal verification, Lean, Mathlib.
+
+\noindent\textbf{MSC 2020.} 11M26; 03B35, 68V20.
+
+% =====================================================================================
+\section{Introduction}\label{sec:intro}
+
+For real $t$ and complex $z$ let
+\begin{equation}\label{eq:H}
+  H_t(z) = \int_0^\infty e^{tu^2}\,\Phi(u)\cos(zu)\,du,
+  \qquad
+  \Phi(u) = \sum_{n=1}^\infty \bigl(2\pi^2 n^4 e^{9u} - 3\pi n^2 e^{5u}\bigr)
+  \exp\bigl(-\pi n^2 e^{4u}\bigr).
+\end{equation}
+The kernel $\Phi$ decays like $\exp(-\pi e^{4u})$, so $H_t$ is an entire function of $z$ for
+every $t$. For $t = 0$ it is a rescaled form of the Riemann $\xi$-function:
+\begin{equation}\label{eq:riemann}
+  H_0(z) = \tfrac18\,\xi\bigl(\tfrac{1+iz}{2}\bigr),
+  \qquad
+  \xi(s) = \tfrac12\, s(s-1)\,\pi^{-s/2}\,\Gamma(s/2)\,\zeta(s),
+\end{equation}
+an identity that goes back to Riemann~\cite{Rie59}. The Riemann hypothesis (RH) is therefore
+equivalent to the statement that $H_0$ has only real zeros. The family $H_t$ solves the backward
+heat equation $\partial_t H_t = -\partial_z^2 H_t$, and the behavior of its zeros under this flow
+was studied by P\'olya~\cite{Pol27} and de~Bruijn~\cite{dB50}. De~Bruijn proved that if
+$H_{t_0}$ has only real zeros, then so does $H_t$ for every $t \ge t_0$, and that $H_t$ has only
+real zeros for $t \ge 1/2$. Newman~\cite{New76} proved that $H_t$ has nonreal zeros for some~$t$.
+Consequently the \emph{de Bruijn--Newman constant}
+\begin{equation}\label{eq:Lambda}
+  \Lambda = \inf\{t \in \RR : H_t \text{ has only real zeros}\}
+\end{equation}
+is a real number, $H_t$ has only real zeros exactly when $t \ge \Lambda$, and RH is equivalent
+to $\Lambda \le 0$. Newman conjectured that $\Lambda \ge 0$. After a long series of lower bounds
+(see the introduction of~\cite{RT20} for the history), Rodgers and Tao~\cite{RT20} proved this
+conjecture, and Dobner~\cite{Dob21} later gave a shorter proof, which extends to the extended
+Selberg class and requires no information about the zeros of the zeta function. In the other
+direction, Ki, Kim and Lee~\cite{KKL09} proved $\Lambda < 1/2$, the
+Polymath project~\cite{Polymath19} proved $\Lambda \le 0.22$, and Platt and
+Trudgian~\cite{PT21} proved $\Lambda \le 0.2$.
+
+On November~20, 2026, Alpöge~\cite{Alp26} released a proof of RH in the form of a Lean library,
+and on the following day the Lean FRO and the Mathlib Initiative reported that both the formal
+statement, which is Mathlib's \lean{RiemannHypothesis}, and the proof had been
+checked~\cite{LFM26}. Together with the theorem of Rodgers and Tao, this gives $\Lambda = 0$.
+
+This note describes a formalization of both inequalities in the Lean~4 proof
+assistant~\cite{dMU21}, using the Mathlib library~\cite{Mathlib20}. The results are the
+following.
+
+\begin{theorem}\label{thm:main}
+Let $\RH$ denote Mathlib's statement \lean{RiemannHypothesis}. The following assertions are
+proved in Lean~4 with Mathlib, without unproved steps and with no axioms other than the three
+standard ones (propositional extensionality, the axiom of choice, and the soundness of
+quotients).
+\begin{enumerate}[label=\textup{(\alph*)}]
+  \item $\RH$ holds if and only if $H_t$ has only real zeros for every $t > 0$.
+  \item For every $t < 0$, the function $H_t$ has infinitely many zeros that are not real.
+  \item If $\RH$ holds, then for every real $t$ the function $H_t$ has only real zeros if and
+  only if $t \ge 0$. In particular, $\Lambda = 0$.
+\end{enumerate}
+\end{theorem}
+
+Part~(a) is the classical equivalence between RH and $\Lambda \le 0$, and part~(b) implies
+Newman's conjecture $\Lambda \ge 0$. Neither of them refers to the infimum
+in~\eqref{eq:Lambda}. Part~(c) follows from~(a), (b) and de~Bruijn's theorem. Since the hypothesis of~(c) is the statement
+proved in~\cite{Alp26}, the two developments combine, by a proof of one line, into an
+unconditional formal proof of $\Lambda = 0$ (Section~\ref{sec:discussion}).
+
+Newman's conjecture had already been formalized, along Dobner's proof, by Murphy~\cite{Mur26},
+in the Arda project, where, according to~\cite{Mur26}, de~Bruijn's theorem had been formalized in
+September 2026. We learned of that work after releasing version~1.0.0 of this note; the two
+developments are independent. Ours builds only on Mathlib and the PrimeNumberTheoremAnd project,
+and its hypothesis is Mathlib's \lean{RiemannHypothesis}, the statement proved in~\cite{Alp26}. Much
+of the analytic number theory involved is already in Mathlib: the Riemann zeta function, the
+completed zeta function and its functional equation,
+the Jacobi theta function, and Mellin transforms~\cite{LS25}. The one substantial ingredient
+taken from outside Mathlib is the Hadamard factorization of entire functions of finite order,
+which we import from the PrimeNumberTheoremAnd project~\cite{PNT}.
+
+For part~(b) we follow Dobner's argument with one simplification. Dobner's main theorem approximates
+the heat-flow deformation $\Xi_\kappa$ of $\xi$ ($\kappa = -t > 0$), evaluated at $J(s)$ for a
+suitable holomorphic change of variables $J$, by a gamma factor times a deformed Dirichlet series
+$F_\kappa(s)$; he proves it by a saddle-point analysis. The proof of Newman's conjecture only uses
+the qualitative form of this approximation, and for that it suffices to integrate along the line
+$\Real z = 2$, where $\zeta$ is an absolutely convergent Dirichlet series, and to replace the gamma
+factor by its first-order approximation at~$s$. The main term then becomes an exact Gaussian
+integral, and the error is controlled termwise by $\zeta(2)$ (Section~\ref{sec:partB}).
+
+Section~\ref{sec:statements} gives the formal definitions and statements,
+Sections~\ref{sec:partA} and~\ref{sec:partB} outline the proofs of~(a) and~(b),
+Section~\ref{sec:formalization} describes the formalization, and Section~\ref{sec:discussion}
+discusses the combination with~\cite{Alp26} and the limitations of this work.
+
+% =====================================================================================
+\section{Definitions and formal statements}\label{sec:statements}
+
+The definitions below are in the namespace \lean{DBN} (file \lean{Dbn/Defs.lean}); they are
+displayed exactly as in the source.
+\begin{lstlisting}
+def Φ (u : ℝ) : ℝ :=
+  ∑' n : ℕ, (2 * Real.pi ^ 2 * ((n : ℝ) + 1) ^ 4 * Real.exp (9 * u)
+      - 3 * Real.pi * ((n : ℝ) + 1) ^ 2 * Real.exp (5 * u))
+    * Real.exp (-Real.pi * ((n : ℝ) + 1) ^ 2 * Real.exp (4 * u))
+
+def H (t : ℝ) (z : ℂ) : ℂ :=
+  ∫ u in Ioi (0 : ℝ), ((Real.exp (t * u ^ 2) * Φ u : ℝ) : ℂ) * Complex.cos (z * u)
+
+def OnlyRealZeros (f : ℂ → ℂ) : Prop :=
+  ∀ z : ℂ, f z = 0 → z.im = 0
+
+def deBruijnNewmanConstant : ℝ :=
+  sInf {t : ℝ | OnlyRealZeros (H t)}
+\end{lstlisting}
+Here \lean{Ioi 0} is the interval $(0,\infty)$, and the integral is the Bochner integral with
+respect to Lebesgue measure. The statement of RH in Mathlib is
+\begin{lstlisting}
+def RiemannHypothesis : Prop :=
+  ∀ (s : ℂ) (_ : riemannZeta s = 0) (_ : ¬∃ n : ℕ, s = -2 * (n + 1)) (_ : s ≠ 1), s.re = 1 / 2
+\end{lstlisting}
+The condition $s \ne 1$ excludes the pole of $\zeta$, where Mathlib assigns $\zeta$ a conventional
+value.
+
+Three conventions of Mathlib deserve attention, since each of them could make a statement true
+for the wrong reason. The sum \lean{∑'} of a family that is not summable is~$0$; the Bochner
+integral of a function that is not integrable is~$0$; and \lean{sInf} of a set of reals that is
+empty or not bounded below is~$0$. Accordingly, the development proves that the series defining
+$\Phi$ converges absolutely for every~$u$ (theorem \lean{summable\_Φ\_series}) and that the
+integrand in the definition of $H$ is integrable for every $t$ and~$z$ (theorem
+\lean{integrableOn\_H\_integrand}); both are stated with the expressions of the definitions. The
+main results are stated as properties of each individual
+$H_t$, so the value of \lean{sInf} on degenerate sets plays no role; the statement
+$\Lambda = 0$ is derived from the exact description of the set
+$\{t : H_t \text{ has only real zeros}\}$.
+
+The main theorems are:
+\begin{lstlisting}
+theorem riemannHypothesis_iff :
+    RiemannHypothesis ↔ ∀ t : ℝ, 0 < t → OnlyRealZeros (H t)
+
+theorem newman_conjecture_infinite {t : ℝ} (ht : t < 0) :
+    {z : ℂ | H t z = 0 ∧ z.im ≠ 0}.Infinite
+
+theorem newman_conjecture {t : ℝ} (ht : t < 0) : ¬ OnlyRealZeros (H t)
+
+theorem onlyRealZeros_H_iff (hRH : RiemannHypothesis) (t : ℝ) :
+    OnlyRealZeros (H t) ↔ 0 ≤ t
+
+theorem deBruijnNewmanConstant_eq_zero (hRH : RiemannHypothesis) :
+    deBruijnNewmanConstant = 0
+\end{lstlisting}
+The file \lean{Verify.lean} prints these statements, the definitions above, the two theorems on
+convergence and integrability, and the axioms on which each proof depends. For each of these
+seven theorems the axioms listed are exactly \lean{propext}, \lean{Classical.choice}, and
+\lean{Quot.sound}.
+
+% =====================================================================================
+\section{Part A: the Riemann hypothesis and \texorpdfstring{$\Lambda \le 0$}{Lambda <= 0}}
+\label{sec:partA}
+
+Part~A follows the classical route. We recall it in the order of the formal proof.
+
+\subsection*{Admissible kernels}
+Call $K \colon \RR \to \RR$ \emph{admissible} if it is measurable and $u \mapsto |K(u)|e^{Ru}$ is
+integrable on $(0,\infty)$ for every $R \in \RR$. For admissible $K$ the cosine transform
+$(\mathcal{C}K)(z) = \int_0^\infty K(u)\cos(zu)\,du$ is entire, can be differentiated under the
+integral sign, and satisfies $(\mathcal{C}K)'' = -\mathcal{C}(u^2K)$. In particular, with
+$D = d/dz$,
+\begin{equation}\label{eq:polya-step}
+  \mathcal{C}\bigl((1 + au^2)K\bigr) = (1 - aD^2)\,\mathcal{C}K .
+\end{equation}
+A direct estimate gives $0 < \Phi(u) \le C e^{9u}\exp(-\pi e^{4u})$ for $u \ge 0$, so every
+kernel $e^{bu^2}\Phi(u)$ is admissible. Hence $H_t$ is entire, and $H_t(0) > 0$.
+
+\subsection*{Riemann's identity}
+Let $\theta_0(x) = \sum_{n \ge 1} e^{-\pi n^2 x}$ and $q(u) = e^u\theta_0(e^{4u})$. Termwise
+differentiation gives $q'' - q = 8\Phi$, the functional equation of the theta function gives
+$q(-u) = q(u) + \sinh u$, and $q'(0) = -1/2$. Two integrations by parts then give
+\[
+  8H_0(z) = \mathcal{C}(q'' - q)(z) = \tfrac12 - (1 + z^2)\,\mathcal{C}q(z).
+\]
+On the other hand, Mathlib writes the completed zeta function $\widehat\zeta(s) =
+\pi^{-s/2}\Gamma(s/2)\zeta(s)$ as $\widehat\zeta(s) = \widehat\zeta_0(s) - 1/s - 1/(1-s)$ with
+$\widehat\zeta_0$ entire, and represents $\widehat\zeta_0$ as the Mellin transform of a modified
+theta function. Splitting the Mellin integral at $1$, inverting $x \mapsto 1/x$ on $(0,1)$, and
+substituting $x = e^{4u}$, we obtain $\widehat\zeta_0\bigl(\frac{1+iz}{2}\bigr) =
+8\,\mathcal{C}q(z)$. In the formalization $\xi$ is \emph{defined} as $\xi(s) = \frac12
+s(s-1)\widehat\zeta_0(s) + \frac12$, which agrees with \eqref{eq:riemann} and is entire by
+construction. Since $\frac12 s(s-1) = -(1+z^2)/8$ for $s = (1+iz)/2$, the two computations
+give~\eqref{eq:riemann}.
+
+\subsection*{Zeros of $\xi$ and of $\zeta$}
+Every zero of $\xi$ is a zero of $\zeta$ that is neither $1$ nor a trivial zero $-2(n+1)$, which is
+the form of the hypothesis in \lean{RiemannHypothesis}. Conversely, every such zero of $\zeta$ is a
+zero of $\xi$. Trivial zeros are excluded by the functional equation, which gives
+$\widehat\zeta(-2(n+1)) = \widehat\zeta(2n+3) \ne 0$. Consequently, RH holds if and only if $H_0$
+has only real zeros.
+
+\subsection*{Hurwitz's theorem}
+If entire functions with only real zeros converge locally uniformly to a function $f$ that is
+not identically zero, then $f$ has only real zeros. The proof is the usual one: a nonreal zero
+$z_0$ of $f$ is isolated; on a small disk around $z_0$ that does not meet the real axis the approximating
+functions have no zeros, and the maximum modulus principle applied to their reciprocals
+contradicts their convergence to $f(z_0) = 0$.
+
+\subsection*{RH implies $\Lambda \le 0$}
+Assume RH. Since $H_0$ is even, $H_0(z) = G(z^2)$ with $G(w) = H_0(\sqrt{w})$, and $G$ is entire
+(the singularity at $0$ is removable). The bound
+$|H_0(z)| \le C\exp\bigl(\frac14(10 + |\Imag z|)\log(10 + |\Imag z|)\bigr)$ shows that $G$ has
+order at most $1/2$, and $G(0) \ne 0$. Under RH every zero of $G$ is real and positive. By the
+Hadamard factorization in genus zero~\cite{PNT}, $G(w) = e^{c}\prod_p (1 - w/a_p)$, where the
+product converges locally uniformly and its partial products are polynomials with positive
+zeros. Substituting $w = z^2$, we find that $H_0$ is a locally uniform limit of polynomials with
+only real zeros. Let $\mathcal{L}$ be the class of such limits.
+
+By Laguerre's theorem, the map $p \mapsto p - ap''$ with $a \ge 0$ preserves polynomials with
+only real zeros: one writes $p - ap'' = (1 + bD)(1 - bD)p$ with $b = \sqrt{a}$, and each factor
+$1 + cD$ with $c$ real preserves real zeros because, if all zeros $x_k$ of $p$ are real,
+$\Imag (p'/p)(w) = -\Imag w \sum_k |w - x_k|^{-2} \ne 0$ off the real axis. Since derivatives of
+locally uniformly convergent sequences of entire functions converge locally uniformly, the
+class $\mathcal{L}$ is closed under $1 - aD^2$. For $t \ge 0$, the factors
+$(1 + tu^2/(n+1))^{n+1}$ increase to $e^{tu^2}$, so~\eqref{eq:polya-step} and dominated
+convergence give
+\[
+  H_t = \lim_{n\to\infty} \Bigl(1 - \frac{t}{n+1}D^2\Bigr)^{n+1} H_0
+\]
+locally uniformly. The functions on the right belong to $\mathcal{L}$ and are positive at $0$,
+being cosine transforms of positive kernels, so they have only real zeros by Hurwitz's theorem;
+a second application of Hurwitz's theorem shows that $H_t$ has only real zeros. This is
+P\'olya's method of universal factors, in the form used by de~Bruijn.
+
+\subsection*{$\Lambda \le 0$ implies RH}
+The functions $H_{1/(n+1)}$ converge to $H_0$ locally uniformly, by dominated convergence. If
+they all have only real zeros, then so does $H_0$, by Hurwitz's theorem, and RH follows.
+
+% =====================================================================================
+\section{Part B: Newman's conjecture}\label{sec:partB}
+
+Fix $t < 0$ and put $\kappa = -t > 0$. We use Dobner's normalization
+\[
+  \Xi_\kappa(s) = 8\,H_{-\kappa}\bigl(-i(2s-1)\bigr),
+  \qquad\text{so that}\qquad
+  \Xi_\kappa\bigl(\tfrac{1+iz}{2}\bigr) = 8H_{-\kappa}(z).
+\]
+A zero $\rho$ of $\Xi_\kappa$ gives the zero $z = -i(2\rho - 1)$ of $H_t$, with
+$\Imag z = 1 - 2\Real\rho$; it is nonreal when $\Real\rho \ne 1/2$. Let
+$\gamma(s) = \frac12 s(s-1)\pi^{-s/2}\Gamma(s/2)$ be the gamma factor of $\xi$, so that $\xi = \gamma\zeta$, and put
+\[
+  L = \frac{\gamma'}{\gamma}, \qquad
+  J(s) = s + \frac{\kappa}{2}L(s), \qquad
+  \gamma_\kappa(s) = \gamma(s)\exp\Bigl(\frac{(s - J(s))^2}{\kappa}\Bigr), \qquad
+  F_\kappa(s) = \sum_{n=1}^\infty e^{-\frac{\kappa}{4}\log^2 n}\, n^{-s}.
+\]
+The function $\gamma$ is holomorphic and zero-free on the upper half-plane, so $L$, $J$ and
+$\gamma_\kappa$ are holomorphic there. Because the coefficients decay faster than any power of
+$n$, the series $F_\kappa$ converges absolutely for every $s$ and defines an entire function.
+
+\subsection*{A Gaussian representation}
+The heat flow becomes a Gaussian average of $\xi$ along a vertical line.
+
+\begin{proposition}\label{prop:gauss}
+For $\kappa > 0$ and $w \in \CC$,
+\[
+  \sqrt{\pi\kappa}\;\Xi_\kappa(w) = \int_{-\infty}^{\infty} \xi(2 + iv)\,
+  \exp\Bigl(\frac{(w - 2 - iv)^2}{\kappa}\Bigr)\,dv .
+\]
+\end{proposition}
+
+\begin{proof}[Sketch]
+Since $\xi(2 + iv) = 8H_0(2v - 3i) = 8\int_0^\infty \Phi(u)\cos\bigl((2v - 3i)u\bigr)\,du$, the
+right-hand side is a double integral, which converges absolutely because of the decay of
+$\Phi$ and of the Gaussian factor. By Fubini's theorem it equals
+$8\int_0^\infty \Phi(u)\,I(u)\,du$, where
+\[
+  I(u) = \int_{-\infty}^{\infty} \cos\bigl((2v - 3i)u\bigr)\,
+  e^{(w - 2 - iv)^2/\kappa}\,dv = \sqrt{\pi\kappa}\;e^{-\kappa u^2}\cosh\bigl((2w - 1)u\bigr)
+\]
+by the Gaussian integral with complex coefficients. As
+$\cosh((2w-1)u) = \cos(-i(2w-1)u)$, the result is $\sqrt{\pi\kappa}\cdot
+8H_{-\kappa}(-i(2w-1))$.
+\end{proof}
+
+No contour is moved, so the formal proof needs no estimates on $\xi$ in the critical strip.
+
+\subsection*{The main estimate}
+
+\begin{proposition}[qualitative form of Dobner's main theorem]\label{prop:dobner}
+Let $\kappa > 0$, $a \le b$ and $\varepsilon > 0$. There is $Y$ such that for every $s$ with
+$a \le \Real s \le b$ and $\Imag s \ge Y$ we have $\gamma_\kappa(s) \ne 0$ and
+\[
+  \biggl|\frac{\Xi_\kappa(J(s))}{\gamma_\kappa(s)} - F_\kappa(s)\biggr| \le \varepsilon .
+\]
+\end{proposition}
+
+\begin{proof}[Sketch]
+Write $z = 2 + iv$ and apply Proposition~\ref{prop:gauss} with $w = J(s)$. On the line
+$\Real z = 2$ we have $\xi(z) = \gamma(z)\zeta(z)$ and $\zeta(z) = \sum_n n^{-z}$, with
+$|n^{-z}| = n^{-2}$. We compare $\gamma(z)$ with
+\[
+  \widehat{\gamma}(z) = \gamma(s)\,e^{L(s)(z - s)} .
+\]
+The choice of $J$ is made so that the linear terms cancel:
+\[
+  \widehat{\gamma}(z)\,e^{(J(s) - z)^2/\kappa} = \gamma_\kappa(s)\,e^{(z - s)^2/\kappa}.
+\]
+\emph{Main term.} For each $n$, $\int e^{(z-s)^2/\kappa}\,n^{-z}\,dv$ is a Gaussian integral
+equal to $\sqrt{\pi\kappa}\,e^{-\frac{\kappa}{4}\log^2 n}\,n^{-s}$. Summing over $n$, which is
+allowed because the integrals of the absolute values are summable, gives
+\[
+  \int_{-\infty}^{\infty} \widehat{\gamma}(z)\,\zeta(z)\,e^{(J(s)-z)^2/\kappa}\,dv
+  = \sqrt{\pi\kappa}\;\gamma_\kappa(s)\,F_\kappa(s).
+\]
+\emph{Error term.} It remains to show that
+$\int |\gamma(z) - \widehat\gamma(z)|\,|\zeta(z)|\,|e^{(J(s)-z)^2/\kappa}|\,dv
+= o(|\gamma_\kappa(s)|)$ as $y = \Imag s \to \infty$, uniformly for $a \le \Real s \le b$.
+Since $|\zeta(z)| \le \zeta(2)$, it suffices to bound the remaining factor pointwise. Put
+$u = v - y$. We show
+\[
+  \frac{|\gamma(z) - \widehat\gamma(z)|\,\bigl|e^{(J(s)-z)^2/\kappa}\bigr|}{|\gamma_\kappa(s)|}
+  \le \eta(y)\,C\,e^{c|u| - u^2/(2\kappa)},
+\]
+with $C$ and $c$ depending only on $\kappa$, $a$, $b$, and $\eta(y) \to 0$; integrating in $u$
+then gives the claim. There are two regions.
+
+\emph{Region I: $\Imag z \ge y/2$.} The segment $[s, z]$ lies in the upper half-plane, so
+$\gamma(z)/\widehat\gamma(z) = e^{R}$ with $R = \int_s^z \bigl(L(\omega) - L(s)\bigr)\,d\omega$.
+The series $\psi(w) = -\gamma_E + \sum_{n \ge 0}\bigl(\frac{1}{n+1} - \frac{1}{n+w}\bigr)$ for
+the digamma function gives
+$L(s) = \frac1s + \frac{1}{s-1} - \frac12\log\pi + \frac12\psi(s/2)$, and from it
+$|L(\omega) - L(s)| \le \delta(y)\,|\omega - s|$ on this region, with $\delta(y) \to 0$. Hence
+$|R| \le \delta(y)|z - s|^2 = \delta(y)(d^2 + u^2)$, where $d = 2 - \Real s$ is bounded on the
+strip. For $y$ large we have $\delta(y) \le 1/(2\kappa)$, and then $|e^R - 1| \le |R|e^{|R|}$
+and $|e^{(z-s)^2/\kappa}| = e^{(d^2 - u^2)/\kappa}$ give
+\[
+  |e^R - 1|\,\bigl|e^{(z-s)^2/\kappa}\bigr|
+  \le \delta(y)\,(d^2 + u^2)\,e^{3d^2/(2\kappa)}\,e^{-u^2/(2\kappa)},
+\]
+which is the bound, since $d^2 + u^2 \le (1 + |d|)^2 e^{2|u|}$.
+
+\emph{Region II: $\Imag z < y/2$.} Here $|u| > y/2$, and crude bounds suffice: $|\gamma(2 + iv)|
+\le (2 + |v|)^2$, which follows from $|\Gamma(w)| \le \Gamma(\Real w)$; the lower bound
+$|\gamma(s)| \ge e^{-C_1 - Ky}$, which follows from $|\gamma(2 + iy)| \ge e^{-y}$ for $y \ge 3$ (a
+consequence of $|\Gamma(1+it)|^2 = \pi t/\sinh(\pi t)$) and from integrating $L$ along a
+horizontal segment; and $|L(s)| \le y/(16\kappa)$ for large~$y$. The Gaussian factor
+$e^{-u^2/\kappa}$ dominates these exponentials, and since $|u| > y/2$ the excess decay provides
+the factor $\eta(y) = e^{-3y^2/(32\kappa)}$.
+\end{proof}
+
+Dobner's argument moves the line of integration through a saddle point and treats several
+ranges of $n$ separately. The argument above gives no rate of convergence, which the proof of
+Newman's conjecture does not need, and it is considerably shorter to formalize: the
+corresponding files \lean{DobnerAux} and \lean{Dobner} have about 1{,}300 lines together.
+
+\subsection*{The zeros of $F_\kappa$ and the conclusion}
+
+\begin{lemma}\label{lem:Fzero}
+For $\kappa > 0$ the entire function $F_\kappa$ has a zero.
+\end{lemma}
+
+\begin{proof}
+For real $\sigma$ the coefficients satisfy
+$e^{-\frac\kappa4\log^2 n}\,n^{-\sigma} \le e^{(2-\sigma)^2/\kappa}\,n^{-2}$, so
+$|F_\kappa(s)| \le \zeta(2)\,e^{(2-\Real s)^2/\kappa}$ and $F_\kappa$ has order at most~$2$. If
+$F_\kappa$ had no zeros, the Hadamard factorization would give $F_\kappa = e^P$ with $P$ a
+polynomial of degree at most~$2$. On the real axis $F_\kappa$ is real, and
+$1 \le F_\kappa(\sigma) \le F_\kappa(0)$ for $\sigma \ge 0$. Then $\Real P(\sigma) =
+\log F_\kappa(\sigma)$ is a real polynomial of degree at most~$2$ that is bounded on
+$[0,\infty)$, hence constant, which contradicts $F_\kappa(1) < F_\kappa(0)$.
+\end{proof}
+
+\begin{lemma}[Bohr]\label{lem:bohr}
+Let $\kappa > 0$, $a \in \RR$, $\varepsilon > 0$ and $T \in \RR$. There is $\tau \ge T$ such that
+$|F_\kappa(s + i\tau) - F_\kappa(s)| \le \varepsilon$ for every $s$ with $\Real s \ge a$.
+\end{lemma}
+
+\begin{proof}
+Choose $N$ such that the tail $\sum_{n > N}$ of the series for $F_\kappa(a)$, which has positive
+terms, is less than $\varepsilon/4$. By Dirichlet's simultaneous approximation theorem, proved
+here by the pigeonhole principle, there is a positive integer multiple $\tau$ of $\max(T, 1)$
+such that $\tau\log n/(2\pi)$ lies within $1/M$ of an integer for every $n \le N$. Then
+$|n^{-i\tau} - 1| \le 2\pi/M$ for these $n$, and $M$ large gives the claim.
+\end{proof}
+
+\begin{theorem}\label{thm:newman}
+For every $\kappa > 0$ and every real $M$, the function $\Xi_\kappa$ has a zero $\rho$ with
+$\Real\rho > M$. Consequently, $H_t$ has infinitely many nonreal zeros for every $t < 0$.
+\end{theorem}
+
+\begin{proof}
+Let $s_0$ be a zero of $F_\kappa$ (Lemma~\ref{lem:Fzero}). Since $F_\kappa$ is not identically
+zero, there is $r > 0$ such that $F_\kappa$ does not vanish on the circle $|s - s_0| = r$; let
+$\delta > 0$ be the minimum of $|F_\kappa|$ there and put $\varepsilon = \delta/5$. Let
+$h(s) = \Xi_\kappa(J(s))/\gamma_\kappa(s)$, which is holomorphic on the upper half-plane. By
+Proposition~\ref{prop:dobner} on the strip $|\Real s - \Real s_0| \le r$ and by
+Lemma~\ref{lem:bohr}, there are arbitrarily large $\tau$ such that
+$|h(s + i\tau) - F_\kappa(s)| \le 2\varepsilon$ on the closed disk $|s - s_0| \le r$. If
+$s \mapsto h(s + i\tau)$ had no zero on this disk, the minimum modulus principle would give
+\[
+  2\varepsilon \ge |h(s_0 + i\tau)| \ge \min_{|s - s_0| = r} |h(s + i\tau)| \ge \delta - 2\varepsilon
+  = 3\varepsilon,
+\]
+which is absurd. Hence $h(s_1) = 0$ for some $s_1$ with $|s_1 - s_0 - i\tau| \le r$, that is,
+$\Xi_\kappa(J(s_1)) = 0$. Finally, $\Real J(s) \to \infty$ as $\Imag s \to \infty$, uniformly in
+vertical strips, because $\Real \psi(w) \to \infty$ as $\Imag w \to \infty$ in such strips. For
+$\tau$ large we therefore have $\Real J(s_1) > M$, and $\rho = J(s_1)$ is the required zero.
+The corresponding zeros $z$ of $H_{-\kappa}$ satisfy $\Imag z = 1 - 2\Real\rho < 1 - 2M$; since
+$M$ is arbitrary, the imaginary parts of the nonreal zeros of $H_{-\kappa}$ are not bounded
+below, and there are infinitely many such zeros.
+\end{proof}
+
+% =====================================================================================
+\section{The formalization}\label{sec:formalization}
+
+Version 1.2.0 of the development uses Lean~4.36.0, Mathlib~v4.36.0, and the module system of
+Lean, as does version 1.1.0; these are the versions used by the archive Lean Pool~\cite{Ili26} in
+December 2026. Versions 1.0.0 and 1.0.1 used Lean~4.33.1 and Mathlib \lean{0df444a3}, the
+revision of~\cite{Alp26}, with the same definitions. Version 1.2.0 consists of 27 files with
+about 5{,}800 lines (4{,}600 without comments and blank lines) and 318 theorems and lemmas,
+organized as in Table~\ref{tab:files}, and a directory \lean{vendor/} with 35 files (about
+9{,}800 lines) from the PrimeNumberTheoremAnd project~\cite{PNT}. With a precompiled Mathlib, it
+builds in about two minutes on a machine with two cores.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Part & Content & Files \\
+\midrule
+Definitions & $\Phi$, $H_t$, $\Lambda$, $\xi$; the objects of Part B & \lean{Defs}, \lean{BDefs} \\
+\addlinespace
+A & $\Phi > 0$; decay of $\Phi$; admissible kernels; $H_t$ entire
+  & \lean{Basic}, \lean{PhiDecay}, \lean{Kernel} \\
+  & Riemann's identity~\eqref{eq:riemann} & \lean{Riemann}, \lean{KernelIBP}, \lean{RiemannMellin} \\
+  & zeros of $\xi$ and of $\zeta$ & \lean{Xi} \\
+  & Hurwitz, Laguerre, de~Bruijn & \lean{Hurwitz}, \lean{Laguerre}, \\
+  & & \lean{RealRootedLimit}, \lean{DeBruijn} \\
+  & $G(w) = H_0(\sqrt w)$, growth, Hadamard in genus zero
+  & \lean{EvenSqrt}, \lean{Growth}, \lean{Hadamard} \\
+  & assembly of part~(a) of Theorem~\ref{thm:main} & \lean{PartA} \\
+\addlinespace
+B & Proposition~\ref{prop:gauss} & \lean{XiGauss} \\
+  & digamma series; $L$, $J$, $\gamma_\kappa$ on the upper half-plane
+  & \lean{Digamma}, \lean{GammaFactor} \\
+  & Proposition~\ref{prop:dobner} & \lean{DobnerAux}, \lean{Dobner} \\
+  & $F_\kappa$: Lemmas~\ref{lem:Fzero} and~\ref{lem:bohr} & \lean{Ft}, \lean{FtZero}, \lean{Bohr} \\
+  & Theorem~\ref{thm:newman} & \lean{PartB} \\
+\addlinespace
+Main & parts~(c) and $\Lambda = 0$ & \lean{MainTheorem} \\
+\bottomrule
+\end{tabular}
+\caption{Organization of the library \lean{Dbn}.}\label{tab:files}
+\end{table}
+
+\subsection*{Dependencies}
+Besides the Hadamard factorization, every result used comes from Mathlib: the Gamma function and the
+Bohr--Mollerup theorem, the completed zeta function, its Mellin representation and its functional
+equation, the functional equation of the Jacobi theta function, the Bochner integral with Fubini's
+theorem and dominated convergence, and the basic theory of holomorphic functions (locally uniform
+limits and their derivatives, the maximum modulus principle, removable singularities, and the
+identity theorem). Mathlib defines the digamma function as $\Gamma'/\Gamma$ but, at the revision
+used, does not contain its series expansion. We prove it on the slit plane: on the positive real
+axis it follows from the Bohr--Mollerup theorem, because the derivatives of the approximating
+functions converge locally uniformly, and the identity theorem extends it. The identity
+$|\Gamma(1+it)|^2 = \pi t/\sinh(\pi t)$ is derived from the reflection formula.
+
+The 35 files from~\cite{PNT} form the import closure of its Hadamard factorization theorem and
+use the same versions of Lean and Mathlib as our development. Small changes, documented in the
+repository, make them pass Mathlib's linters and the code checks of Lean Pool.
+
+\subsection*{Trusted base}
+The correctness of Theorem~\ref{thm:main} rests on the Lean kernel and on the agreement between
+the formal definitions and their intended meaning. The relevant definitions are the four
+displayed in Section~\ref{sec:statements}, Mathlib's \lean{RiemannHypothesis}, and the Mathlib
+definitions on which these depend (the zeta function, the exponential, the cosine, the Bochner
+integral). The definitions of $\Xi_\kappa$, $\gamma$, $L$, $J$, $\gamma_\kappa$ and $F_\kappa$
+in \lean{Dbn/BDefs.lean} are auxiliary: they occur in intermediate results but not in the
+statements of Theorem~\ref{thm:main}, so an error in them could only make a proof fail, not
+change what is proved.
+
+% =====================================================================================
+\section{Discussion}\label{sec:discussion}
+
+\subsection*{The unconditional statement}
+The hypothesis \lean{hRH : RiemannHypothesis} in part~(c) of Theorem~\ref{thm:main} is the
+declaration proved in~\cite{Alp26}; given a proof of it on the same Mathlib version, the
+combination is the one-line proof
+\begin{lstlisting}
+example (h : RiemannHypothesis) : DBN.deBruijnNewmanConstant = 0 :=
+  DBN.deBruijnNewmanConstant_eq_zero h
+\end{lstlisting}
+and in the same way \lean{DBN.onlyRealZeros\_H\_iff} shows that $H_t$ has only real zeros exactly
+for $t \ge 0$. In versions 1.0.0 and 1.0.1, which use the Mathlib revision of~\cite{Alp26},
+\lean{h} can be Alpöge's theorem. Versions 1.1.0 and 1.2.0 use the Mathlib version of Lean
+Pool~\cite{Ili26}, whose project \lean{generalized-riemann-hypothesis} contains the compact
+edition of that proof (about 76{,}000 lines) published by Sernau~\cite{Ser26}, with the theorem
+\lean{GRH.riemannHypothesis}. We compiled this combination (with the 802 files of that project
+at Lean Pool commit \lean{8ba47778}, in about three and a half hours on two cores): the resulting
+proofs of $\Lambda = 0$ and of part~(c) without hypothesis depend only on the three standard
+axioms. We did not compile Alpöge's original library (about 17~million lines of Lean).
+
+\subsection*{Limitations}
+The formal proofs are qualitative: Proposition~\ref{prop:dobner} gives no rate of convergence.
+Upper bounds for $\Lambda$ of the kind obtained in
+\cite{Polymath19, PT21}, which rest on large numerical computations, are not formalized here; under
+RH they are superseded as statements about $\Lambda$. The Hadamard factorization enters as a
+modified copy of 35 files of~\cite{PNT}, not as a dependency; we intend to replace the copy by an
+import once the factorization is available in the versions of the libraries that Lean Pool uses.
+Finally, the work has not yet
+been reviewed by others; we hope that the explicit statements in Section~\ref{sec:statements}
+make it easy to check what has been proved.
+
+\subsection*{Possible contributions to Mathlib}
+Several intermediate results are of independent interest and could be contributed to Mathlib:
+the series expansion of the digamma function on the slit plane, the identity
+$|\Gamma(1+it)|^2 = \pi t/\sinh(\pi t)$, the representation $f(z) = f(s)\exp\int_s^z f'/f$
+for zero-free holomorphic functions on convex open sets, Laguerre's theorem, and Hurwitz's
+theorem in the form used here.
+
+\section*{Data availability}
+The Lean source code (version 1.2.0) is distributed with this note in the same Zenodo record, as
+the archive \lean{debruijn-newman-lean-v1.2.0.tar.gz}, under the Apache License 2.0, and at
+\url{https://github.com/sebastiaoabreu/debruijn-newman-lean}. With the Lean version manager
+\lean{elan} installed, the commands
+\begin{lstlisting}
+lake exe cache get
+lake build
+lake env lean Verify.lean
+\end{lstlisting}
+download the precompiled Mathlib, build the library, and print the statements of the main
+theorems together with the axioms on which they depend. Version 1.1.0 ported the code to
+Lean~4.36.0; version 1.2.0 strengthens part~(b) of Theorem~\ref{thm:main} from one nonreal zero
+to infinitely many and adds the two theorems on convergence and integrability of
+Section~\ref{sec:statements}; the definitions and the other statements are unchanged since
+version~1.0.0. The code of earlier versions remains available in the earlier versions of this
+record, under the concept DOI
+\href{https://doi.org/10.5281/zenodo.24877802}{10.5281/zenodo.24877802}. The folder
+\lean{extras/unconditional} contains the combination of Section~\ref{sec:discussion}.
+Version 1.0.1 of this note corrected the paragraph on earlier formalizations in
+Section~\ref{sec:intro}.
+
+\section*{Use of AI tools}
+The author used Claude (Anthropic), a generative AI system, as a tool in this work: to write and
+debug the Lean code, to port it to Lean~4.36.0, and to draft and revise the text of this note,
+under the author's direction.
+In accordance with the position of the Committee on Publication Ethics on authorship and AI
+tools~\cite{COPE23}, the AI system is not an author. The author proposed and directed the
+project and is solely responsible for its content. The correctness of the results does not
+depend on the tool that produced the code: every proof is checked by the Lean kernel, and the
+definitions and statements are reproduced in Section~\ref{sec:statements} so that readers can
+compare them with the literature. This note has not been peer reviewed.
+
+\section*{Acknowledgments}
+The author thanks the developers of Lean and Mathlib and the contributors to the
+PrimeNumberTheoremAnd project, whose work made this formalization possible.
+
+% =====================================================================================
+\begin{thebibliography}{99}
+\small
+
+\bibitem{Alp26}
+L.~Alpöge, \emph{Remark}, note accompanying a Lean proof of the Riemann hypothesis, November 20,
+2026. \url{https://alpo.ge/remark.pdf}.
+
+\bibitem{COPE23}
+Committee on Publication Ethics (COPE), \emph{Authorship and AI tools}, position statement,
+February 2023. \url{https://publicationethics.org/cope-position-statements/ai-author}.
+
+\bibitem{dB50}
+N.~G. de~Bruijn, \emph{The roots of trigonometric integrals}, Duke Math. J. \textbf{17} (1950),
+197--226.
+
+\bibitem{dMU21}
+L.~de~Moura and S.~Ullrich, \emph{The Lean~4 theorem prover and programming language}, in:
+Automated Deduction -- CADE~28, Lecture Notes in Comput. Sci., vol.~12699, Springer, 2021,
+pp.~625--635.
+
+\bibitem{Dob21}
+A.~Dobner, \emph{A proof of Newman's conjecture for the extended Selberg class}, Acta Arith.
+\textbf{201} (2021), 29--62. arXiv:2005.05142.
+
+\bibitem{Ili26}
+V.~Ilin, \emph{Lean Pool: an AI-maintained archive of formalized mathematics}, arXiv:2609.25199,
+2026.
+
+\bibitem{KKL09}
+H.~Ki, Y.-O. Kim, and J.~Lee, \emph{On the de~Bruijn--Newman constant}, Adv. Math. \textbf{222}
+(2009), 281--306.
+
+\bibitem{LFM26}
+Lean FRO and Mathlib Initiative, \emph{Lean verification of the Riemann Hypothesis}, joint
+statement, November 21, 2026.
+\url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
+
+\bibitem{LS25}
+D.~Loeffler and M.~Stoll, \emph{Formalizing zeta and {$L$}-functions in Lean}, Ann. Formaliz.
+Math. \textbf{1} (2025), doi:10.46298/afm.15328.
+
+\bibitem{Mathlib20}
+The mathlib Community, \emph{The Lean mathematical library}, in: Proceedings of the 9th ACM
+SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), ACM, 2020,
+pp.~367--381.
+
+\bibitem{Mur26}
+P.~W. Murphy, \emph{Newman's conjecture, kernel-checked: $\Lambda \ge 0$ for the de~Bruijn--Newman
+constant in Lean~4 along Dobner's proof}, Zenodo, October 2026, doi:10.5281/zenodo.23287832.
+
+\bibitem{New76}
+C.~M. Newman, \emph{Fourier transforms with only real zeros}, Proc. Amer. Math. Soc. \textbf{61}
+(1976), 245--251.
+
+\bibitem{PT21}
+D.~Platt and T.~Trudgian, \emph{The Riemann hypothesis is true up to $3\cdot 10^{12}$}, Bull.
+Lond. Math. Soc. \textbf{53} (2021), 792--797.
+
+\bibitem{Pol27}
+G.~P\'olya, \emph{Über trigonometrische Integrale mit nur reellen Nullstellen}, J. Reine Angew.
+Math. \textbf{158} (1927), 6--18.
+
+\bibitem{Polymath19}
+D.~H.~J. Polymath, \emph{Effective approximation of heat flow evolution of the Riemann
+$\xi$ function, and a new upper bound for the de~Bruijn--Newman constant}, Res. Math. Sci.
+\textbf{6} (2019), no.~3, doi:10.1007/s40687-019-0193-1.
+
+\bibitem{PNT}
+PrimeNumberTheoremAnd project, Lean formalization, commit \lean{e9906138}, November 24, 2026.
+\url{https://github.com/AlexKontorovich/PrimeNumberTheoremAnd}.
+
+\bibitem{Rie59}
+B.~Riemann, \emph{Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse}, Monatsber.
+Königl. Preuss. Akad. Wiss. Berlin (1859), 671--680.
+
+\bibitem{RT20}
+B.~Rodgers and T.~Tao, \emph{The de~Bruijn--Newman constant is non-negative}, Forum Math. Pi
+\textbf{8} (2020), e6.
+
+\bibitem{Ser26}
+L.~Sernau, \emph{grh-lean}, November 25, 2026. \url{https://github.com/lsernau/grh-lean}.
+
+\end{thebibliography}
+
+\end{document}

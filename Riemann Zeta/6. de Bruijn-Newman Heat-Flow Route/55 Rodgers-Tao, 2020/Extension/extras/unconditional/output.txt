@@ -1,0 +1,6 @@
+DBN.deBruijnNewmanConstant_eq_zero_unconditional : DBN.deBruijnNewmanConstant = 0
+DBN.onlyRealZeros_H_iff_unconditional : ∀ (t : ℝ), DBN.OnlyRealZeros (DBN.H t) ↔ 0 ≤ t
+GRH.riemannHypothesis : RiemannHypothesis
+'DBN.deBruijnNewmanConstant_eq_zero_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.onlyRealZeros_H_iff_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GRH.riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]

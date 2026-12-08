@@ -1,0 +1,36 @@
+{
+  "source": "zeta23",
+  "completed_build_in_log": false,
+  "warning_lines": 113,
+  "examples": [
+    "warning: Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+    "warning: Zeta23/ZetaReflect.lean:91:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+    "warning: Zeta23/Statement/Seam.lean:59:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead",
+    "warning: Zeta23/ZeroSide.lean:701:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+    "warning: Zeta23/ZeroSide.lean:706:66: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+    "warning: Zeta23/ZeroSide.lean:712:52: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+    "warning: Zeta23/ZeroSide.lean:755:53: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+    "warning: Zeta23/Assembly.lean:885:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead"
+  ],
+  "checked_output": [
+    "RUN lake build"
+  ],
+  "runner_record": {
+    "project": "zeta23",
+    "lean": "4.33.0-rc2",
+    "dependencies": {
+      "plausible": "123d15766ba49356c02ebad2a4462dfe12d79899",
+      "LeanSearchClient": "f5c090429dff3cf66cb65562526c9ea6e8edfbcb",
+      "importGraph": "bb3469a87774349fe01898d8bf2fc6a1ce6411ca",
+      "proofwidgets": "222c58dad7706a6e7cae46c0edd65ea881d3ee27",
+      "aesop": "7db8190085343afde2f5d2cdcc9bac719b6ec02c",
+      "Qq": "ef42f8944eaf5b6cbfbe75d1917d824c7dd6cf33",
+      "batteries": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+      "Cli": "1319485273bf87833fa472afbcefdedecb16b45f",
+      "mathlib": "51e6992efd06126df61a496bebf8f49482a4e129"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' died with <Signals.SIGTERM: 15>."
+  }
+}

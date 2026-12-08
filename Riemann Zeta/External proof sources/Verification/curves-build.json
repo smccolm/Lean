@@ -1,0 +1,35 @@
+{
+  "source": "curves",
+  "completed_build_in_log": true,
+  "warning_lines": 0,
+  "examples": [],
+  "checked_output": [
+    "RUN lake build",
+    "info: RiemannHypothesisCurves/RiemannHypothesisHEC.lean:641:0: 'riemann_hypothesis_hec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Build completed successfully (7598 jobs)."
+  ],
+  "runner_record": {
+    "project": "curves",
+    "lean": "4.26.0-rc2",
+    "dependencies": {
+      "doc-gen4": "2679356b3372d52f76d6d984eef16cade7956e0c",
+      "checkdecls": "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+      "mathlib": "d5c9558e75342a10d6321e6a8c798a14f68ae23c",
+      "Cli": "7e1ced9e049a4fab2508980ec4877ca9c46dffc9",
+      "UnicodeBasic": "106abeac8ee53a047b238976281b0e5017bded8a",
+      "BibtexQuery": "3ab4379b2b92448717de66b7d3e254ac1487aede",
+      "MD4Lean": "38ac5945d744903ffcc473ce1030223991b11cf6",
+      "plausible": "74835c84b38e4070b8240a063c6417c767e551ae",
+      "LeanSearchClient": "2ed4ba69b6127de8f5c2af83cccacd3c988b06bf",
+      "importGraph": "6e3bb4bf31f731ab28891fe229eb347ec7d5dad3",
+      "proofwidgets": "2aaad968dd10a168b644b6a5afd4b92496af4710",
+      "aesop": "9c70abdd9215b76019340fad65138e2e8d21843e",
+      "Qq": "a31845b5557fd5e47d52b9e2977a1b0eff3c38c3",
+      "batteries": "afe9302d9243cee630b0be95322b38b90342ddbf"
+    },
+    "result": "commands exited zero"
+  },
+  "endpoint_output": [
+    "'riemann_hypothesis_hec' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

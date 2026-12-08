@@ -1,0 +1,40 @@
+{
+  "source": "murphy",
+  "completed_build_in_log": false,
+  "warning_lines": 0,
+  "examples": [],
+  "checked_output": [
+    "error: AxiomGuardDBN.lean: bad import 'DBNTheorem4Effective'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergData'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergGauss'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergSaddleAlg'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergSaddleBounds'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergFtZero'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergSaddleSum'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergNewman'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergZeta'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergSharp'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergSharpXi'",
+    "error: AxiomGuardDBN.lean: bad import 'DBNSelbergSharpStrip'",
+    "error: build failed"
+  ],
+  "runner_record": {
+    "project": "murphy",
+    "lean": "4.34.0-rc1",
+    "dependencies": {
+      "LiCriterion": "35df682f3b709ffe5fbcfdd452dfa964bd622b87",
+      "mathlib": "de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11",
+      "plausible": "38e9c3ce15cbb63c92e90bb9a92e4eb82131f669",
+      "LeanSearchClient": "2bc7cf064315b26bc38dac2e9612fb581be9b75f",
+      "importGraph": "978b7ec9fbbf9a535114f1de8fe5b3778b358870",
+      "proofwidgets": "99e8adeea3c3cd86b6b79ba01a1383bf2d31d055",
+      "aesop": "c1c4362a130f12e632d252180a6c2a31d8fd4726",
+      "Qq": "3b55e9d00c6b0018e5d984eb011b6f93c09bd163",
+      "batteries": "01bc479e7432594821ba3fb0ca465211941de86d",
+      "Cli": "af8bc067a4cc6c6df472a68909a3f40b1c76c43e"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' returned non-zero exit status 1."
+  }
+}

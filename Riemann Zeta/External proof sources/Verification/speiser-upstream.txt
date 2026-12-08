@@ -1,0 +1,10 @@
+'Speiser.speiser_of_RH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Speiser.Band.coverOK_lower._native.native_decide.ax_1_1,
+ Speiser.Band.coverOK_upper._native.native_decide.ax_1_1]
+'Speiser.Band.speiserBand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Speiser.Band.coverOK_lower._native.native_decide.ax_1_1,
+ Speiser.Band.coverOK_upper._native.native_decide.ax_1_1]

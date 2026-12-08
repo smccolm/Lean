@@ -1,0 +1,8 @@
+{
+  "source_file": "RiemannMasullo/Ch12_TraceGeometric/Sec5.lean",
+  "theorem": "traceFormula_exteriorZeros",
+  "declaration_line": 98,
+  "placeholder_line": 100,
+  "source_gate": "rejected",
+  "reason": "The positive-width exterior-zero cancellation ends in a sorry."
+}

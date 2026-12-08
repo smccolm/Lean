@@ -1,0 +1,18 @@
+RUN lake build
+✔ [2815/2836] Built Architect.Command (2.6s)
+✔ [2895/2938] Built Architect.Basic (2.9s)
+✔ [2928/2938] Built Architect.CollectUsed (924ms)
+✔ [2929/2951] Built Architect.Tactic (1.2s)
+✔ [3178/3225] Built Architect.Content (964ms)
+✔ [3209/3250] Built Architect.Attribute (1.4s)
+✔ [3242/3290] Built Architect.Output (1.6s)
+✔ [3553/3595] Built Architect.Load (777ms)
+✔ [3873/3941] Built Architect (778ms)
+Build completed successfully (4030 jobs).
+RUN python3 /work/roadmap-20261207/check.py lamzouri /work/roadmap-20261207/installed-lamzouri
+Build completed successfully (4029 jobs).
+'ZetaZeros.Challenge.thm_simple_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaZeros.Challenge.thm_distinct_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaZeros.pairCorrelationFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS lamzouri
+INSTALLED PASS lamzouri

@@ -1,0 +1,9 @@
+✔ [8725/8731] Built DBNGaussConv (28s)
+✔ [8726/8731] Built DBNSaddleAlg (7.7s)
+✔ [8727/8731] Built DBNSaddleBounds (6.5s)
+✔ [8728/8731] Built DBNSaddleSum (9.7s)
+✔ [8729/8731] Built DBNTheorem4 (4.3s)
+✔ [8730/8731] Built DBNNewman (5.8s)
+Build completed successfully (8731 jobs).
+'dbn_newman' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS murphy

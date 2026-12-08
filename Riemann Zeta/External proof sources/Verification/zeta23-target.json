@@ -1,0 +1,11 @@
+{
+  "source": "zeta23",
+  "command": [
+    "lake",
+    "build",
+    "Solution"
+  ],
+  "first_diagnostic": "warning: Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+  "exit": -15,
+  "gate": "failed"
+}

@@ -1,0 +1,7 @@
+RUN lake build Solution
+Build completed successfully (4029 jobs).
+RUN lake env lean /work/roadmap-20261207/LamzouriAudit.lean
+'ZetaZeros.Challenge.thm_simple_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaZeros.Challenge.thm_distinct_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZetaZeros.pairCorrelationFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS lamzouri

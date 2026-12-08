@@ -1,0 +1,8 @@
+{
+  "gate": "zero diagnostics",
+  "status": "failed",
+  "source": "duarte",
+  "warnings_seen": 21,
+  "first_relevant_diagnostic": "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:32:100: This line exceeds the 100 character limit, please shorten it!",
+  "decision": "Ended this build after the strict warning gate failed."
+}

@@ -1,0 +1,11 @@
+ℹ [18258/18268] Replayed SpeiserBoxes
+info: SpeiserBoxes.lean:18:0: 'Roadmap.Speiser.upper_cell' does not depend on any axioms
+info: SpeiserBoxes.lean:19:0: 'Roadmap.Speiser.lower_cell' does not depend on any axioms
+✔ [18260/18268] Built Speiser.Band.Zeta (6.0s)
+ℹ [18266/18268] Replayed SpeiserRectangles
+info: SpeiserRectangles.lean:30:0: 'Roadmap.Speiser.upper_deriv_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpeiserRectangles.lean:31:0: 'Roadmap.Speiser.lower_deriv_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18268 jobs).
+'Roadmap.Speiser.upper_deriv_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Roadmap.Speiser.lower_deriv_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS speiser

@@ -1,0 +1,37 @@
+{
+  "source": "weil",
+  "completed_build_in_log": false,
+  "warning_lines": 30,
+  "examples": [
+    "warning: StacksFrontier/CategoryTheory/Abelian/ScalarQuotientTower.lean:517:2: The `show` tactic should only be used to indicate intermediate goal states for readability.",
+    "warning: StacksFrontier/CategoryTheory/Abelian/ScalarQuotientTower.lean:571:2: The `show` tactic should only be used to indicate intermediate goal states for readability.",
+    "warning: StacksFrontier/CategoryTheory/Abelian/ScalarQuotientTower.lean:585:2: The `show` tactic should only be used to indicate intermediate goal states for readability.",
+    "warning: Weil/Defs/CategoryTheory/ObjectProperty/FullSubcategory.lean:1:1: * '-/':",
+    "warning: StacksFrontier/CategoryTheory/Abelian/TowerMittagLeffler.lean:122:4: The `show` tactic should only be used to indicate intermediate goal states for readability.",
+    "warning: StacksFrontier/CategoryTheory/Abelian/TowerMittagLeffler.lean:524:12: The `show` tactic should only be used to indicate intermediate goal states for readability.",
+    "warning: Weil/Defs/RingTheory/AdicCompletion/Basic.lean:1:1: * '-/':",
+    "warning: Weil/CategoryTheory/Abelian/Subcategory.lean:1:1: * '-/':"
+  ],
+  "checked_output": [
+    "RUN lake build"
+  ],
+  "runner_record": {
+    "project": "weil",
+    "lean": "4.34.0-rc2",
+    "dependencies": {
+      "Stacks": "012108f61d7f92a6ffc35ec3f263b6da5d438125",
+      "mathlib": "16edf57de7933555826307a3d81b4391a3657a09",
+      "plausible": "d9598f07b1bc701f1e3aae163d2681c1fd978793",
+      "LeanSearchClient": "ba67e212be1197b84c1f1f6299488a10a3002713",
+      "importGraph": "d8823026ac7ef130c253089d95685f9877b95323",
+      "proofwidgets": "a8acbfd87375ff4abe14ce09db5b7664d383bc7f",
+      "aesop": "18889deb9e83ea7420ef51c160d6f88552e744e3",
+      "Qq": "507746ab8f4b643ccdacb2ec4cdb5853fa9f8ab3",
+      "batteries": "7e23602c91bc04586b2b06de2708a041853e4681",
+      "Cli": "ab3a82db9fea14cf0fd7f5a2de650f4b534640af"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' died with <Signals.SIGTERM: 15>."
+  }
+}

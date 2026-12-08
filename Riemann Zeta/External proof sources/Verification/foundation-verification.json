@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-07T22:19:04.0639280-07:00",
+  "timezone": "Yukon Standard Time",
+  "mode": "development",
+  "status": "PASS",
+  "git": {
+    "commit": "2a6f96fb101b794647613c44295d96a4ec85c335",
+    "branch": "main",
+    "dirty": true
+  },
+  "toolchain": "leanprover/lean4:v4.30.0",
+  "verifierVersion": "gm-foundation-freeze-v1",
+  "verifierSha256": "c648a0dff965aa0585c2d693fcc08e315828193b64daee232d35b98ced33111b",
+  "publicationContractVersion": "GM-PUBLICATION-CONTRACT-v1",
+  "failures": [],
+  "log_filename": "foundation_freeze_20261207_221904.log",
+  "manifest_filename": "foundation_freeze_20261207_221904.json",
+  "log_sha256": "d602d1691d580a08d8daccbadb1e4bf45b4c566e659071a1abb5c3ca7657598c",
+  "manifest_sha256": "a0220c2f1454315fdf16fdb4569deb5eea8e232e9ca0af54e30caa2756b48576",
+  "jobs": 8857,
+  "nonprivate_theorems_audited": 14290,
+  "passed": [
+    "PASS: every non-root 9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/**/*.lean file has exactly one mechanical classification",
+    "PASS: postulate scanner regressions (declarations, fields, nested comments, and comment punctuation)",
+    "PASS: sorry/admit/sorryAx",
+    "PASS: project axiom/constant",
+    "PASS: unsafe proof bypass",
+    "PASS: Root/default production build (zero project warnings, tactic suggestions, and linter failures)",
+    "PASS: Exact publication contract (zero project warnings, tactic suggestions, and linter failures)",
+    "PASS: Retained regression TestExp (zero project warnings, tactic suggestions, and linter failures)",
+    "PASS: Retained regression test_separated (zero project warnings, tactic suggestions, and linter failures)",
+    "PASS: Transitive axiom and exact-output audit (zero project warnings, tactic suggestions, and linter failures)",
+    "PASS: Declaration linter gate (zero project warnings, tactic suggestions, and linter failures)"
+  ]
+}

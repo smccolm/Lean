@@ -1,0 +1,37 @@
+{
+  "source": "ramanujan",
+  "completed_build_in_log": false,
+  "warning_lines": 208,
+  "examples": [
+    "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:84:24: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:84:30: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:84:90: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:154:24: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:154:30: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:154:36: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/Modular/ES/PZ/EllipticAux.lean:75:17: Numeric projections are disallowed.",
+    "warning: RamanujanPetersson/Modular/ES/Basic.lean:88:52: Numeric projections are disallowed."
+  ],
+  "checked_output": [
+    "RUN lake build"
+  ],
+  "runner_record": {
+    "project": "ramanujan",
+    "lean": "4.36.0",
+    "dependencies": {
+      "Stacks": "73a233be04f79449284b49d7d5d4d8542e21c0c8",
+      "mathlib": "6c9a0a07bbbce9b0205b16c83a17b8458f4bcdf9",
+      "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' died with <Signals.SIGTERM: 15>."
+  }
+}

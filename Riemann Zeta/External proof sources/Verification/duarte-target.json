@@ -1,0 +1,11 @@
+{
+  "source": "duarte",
+  "command": [
+    "lake",
+    "build",
+    "LeanLab.Riemann.BaezDuarteForwardLimit"
+  ],
+  "first_diagnostic": "warning: LeanLab/Riemann/ZetaConvexity.lean:334:8: 'push_cast' tactic does nothing",
+  "exit": -15,
+  "gate": "failed"
+}

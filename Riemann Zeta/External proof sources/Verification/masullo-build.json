@@ -1,0 +1,37 @@
+{
+  "source": "masullo",
+  "completed_build_in_log": false,
+  "warning_lines": 17,
+  "examples": [
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:289:27: Unused tactic linter: `<;>` can be replaced with `;`.",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:289:39: Unused tactic linter: `rfl` does not change the goal.",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:289:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:832:27: Unused tactic linter: `<;>` can be replaced with `;`.",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:832:39: Unused tactic linter: `rfl` does not change the goal.",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:842:25: Unused tactic linter: `<;>` can be removed.",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:842:29: Unused tactic linter: `rfl` is never executed.",
+    "warning: RiemannMasullo/External/GaussianField/HermiteFunctions.lean:842:29: this tactic is never executed"
+  ],
+  "checked_output": [
+    "RUN lake build"
+  ],
+  "runner_record": {
+    "project": "masullo",
+    "lean": "4.36.0",
+    "dependencies": {
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "Nyll": "fc644f42dade5bdc7157fc3ef2eef4dbf2d6a565",
+      "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "Cli": "50810f72af7618bee62fe9800dc26e806c188703"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' died with <Signals.SIGTERM: 15>."
+  }
+}

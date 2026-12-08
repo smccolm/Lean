@@ -1,0 +1,5 @@
+Build completed successfully (9170 jobs).
+RUN lake exe axioms --root Papers
+duplicate-declarations: checked 7 local modules and 6290 dependency modules; no duplicate declarations.
+axioms: audited 554 declaration(s) in [Papers]; all within foundational axioms [propext, Classical.choice, Quot.sound] + 0 valid PaperLib megatheorem(s).
+axioms-used: ["propext","Classical.choice","Quot.sound"]

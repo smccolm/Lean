@@ -1,0 +1,2 @@
+warning: comparator/Challenge.lean:74:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:89:8: declaration uses `sorry`

@@ -1,0 +1,8 @@
+{
+  "gate": "zero diagnostics",
+  "status": "failed",
+  "source": "zeta23",
+  "warnings_seen": 113,
+  "first_relevant_diagnostic": "warning: Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead",
+  "decision": "Ended this build after the strict warning gate failed."
+}

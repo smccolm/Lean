@@ -1,0 +1,8 @@
+{
+  "gate": "zero diagnostics",
+  "status": "failed",
+  "source": "robin",
+  "warnings_seen": 227,
+  "first_relevant_diagnostic": "warning: Robin1984/NicolasLandau/RobinWeightedIntegral.lean:606:15: Variable name `hn` is not explicitly referenced.",
+  "decision": "Ended this build after the strict warning gate failed."
+}

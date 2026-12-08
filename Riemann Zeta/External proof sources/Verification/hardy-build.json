@@ -1,0 +1,53 @@
+{
+  "source": "hardy",
+  "completed_build_in_log": false,
+  "warning_lines": 362,
+  "examples": [
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:32:7: 'funext y' tactic does nothing",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:32:17: 'simp only [Pi.sub_apply, Pi.add_apply, id_eq]' tactic does nothing",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:32:64: 'ring' tactic does nothing",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:32:17: this tactic is never executed",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:32:64: this tactic is never executed",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:33:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:33:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "warning: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongElementaryTaylor.lean:56:7: 'funext y' tactic does nothing"
+  ],
+  "checked_output": [
+    "error: PrimeNumberTheoremAnd/MellinCalculus.lean:1:0: failed to read file '/work/roadmap-20261207/deps/LeanArchitect-d9013cc08bd2b5483e837368dfa4cc7ead92a5c2/.lake/build/lib/lean/Architect/Attribute.olean', incompatible header",
+    "error: Lean exited with code 1",
+    "error: PrimeNumberTheoremAnd/ZetaConj.lean:1:0: failed to read file '/work/roadmap-20261207/deps/LeanArchitect-d9013cc08bd2b5483e837368dfa4cc7ead92a5c2/.lake/build/lib/lean/Architect.olean', incompatible header",
+    "error: Lean exited with code 1",
+    "error: PrimeNumberTheoremAnd/ZetaBounds.lean:1:0: failed to read file '/work/roadmap-20261207/deps/LeanArchitect-d9013cc08bd2b5483e837368dfa4cc7ead92a5c2/.lake/build/lib/lean/Architect.olean', incompatible header",
+    "error: Lean exited with code 1",
+    "error: RiemannHypothesisProject/SchwartzZeroWindow.lean:1:0: failed to read file '/work/roadmap-20261207/deps/LeanSearchClient-c5d5b8fe6e5158def25cd28eb94e4141ad97c843/.lake/build/lib/lean/LeanSearchClient/Basic.olean', incompatible header",
+    "error: Lean exited with code 1",
+    "error: RiemannHypothesisProject/GuinandWeilConcrete/PolynomialGaussianFourierSource.lean:1:0: failed to read file '/work/roadmap-20261207/deps/LeanSearchClient-c5d5b8fe6e5158def25cd28eb94e4141ad97c843/.lake/build/lib/lean/LeanSearchClient/Basic.olean', incompatible header",
+    "error: Lean exited with code 1",
+    "error: RiemannHypothesisProject/RiemannVonMangoldt/BellottiWongGammaFiniteCertificateCompletion.lean:1:0: failed to read file '/work/roadmap-20261207/deps/LeanSearchClient-c5d5b8fe6e5158def25cd28eb94e4141ad97c843/.lake/build/lib/lean/LeanSearchClient.olean', incompatible header",
+    "error: Lean exited with code 1",
+    "error: build failed"
+  ],
+  "runner_record": {
+    "project": "hardy",
+    "lean": "4.32.2",
+    "dependencies": {
+      "mathlib": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "PrimeNumberTheoremAnd": "6a380f0c4658c04a420a9eb00b1ed62a1e3fde01",
+      "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "PrimeCert": "6cac6fcb55fe9070afc4c42cad1d0eaa1c59e6a1",
+      "leancert": "58edbea59458e9b010262238eaca27b6e0240dae",
+      "checkdecls": "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+      "LeanArchitect": "d9013cc08bd2b5483e837368dfa4cc7ead92a5c2",
+      "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' returned non-zero exit status 1."
+  }
+}

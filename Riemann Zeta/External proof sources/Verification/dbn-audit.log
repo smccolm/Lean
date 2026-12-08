@@ -1,0 +1,32 @@
+DBN.riemannHypothesis_iff : RiemannHypothesis ↔ ∀ (t : ℝ), 0 < t → DBN.OnlyRealZeros (DBN.H t)
+@DBN.newman_conjecture_infinite : ∀ {t : ℝ}, t < 0 → {z | DBN.H t z = 0 ∧ z.im ≠ 0}.Infinite
+@DBN.newman_conjecture : ∀ {t : ℝ}, t < 0 → ¬DBN.OnlyRealZeros (DBN.H t)
+DBN.onlyRealZeros_H_iff : RiemannHypothesis → ∀ (t : ℝ), DBN.OnlyRealZeros (DBN.H t) ↔ 0 ≤ t
+DBN.deBruijnNewmanConstant_eq_zero : RiemannHypothesis → DBN.deBruijnNewmanConstant = 0
+def DBN.Φ : ℝ → ℝ :=
+fun u =>
+  ∑' (n : ℕ),
+    (2 * Real.pi ^ 2 * (↑n + 1) ^ 4 * Real.exp (9 * u) - 3 * Real.pi * (↑n + 1) ^ 2 * Real.exp (5 * u)) *
+      Real.exp (-Real.pi * (↑n + 1) ^ 2 * Real.exp (4 * u))
+def DBN.H : ℝ → ℂ → ℂ :=
+fun t z => ∫ (u : ℝ) in Set.Ioi 0, ↑(Real.exp (t * u ^ 2) * DBN.Φ u) * Complex.cos (z * ↑u)
+def DBN.OnlyRealZeros : (ℂ → ℂ) → Prop :=
+fun f => ∀ (z : ℂ), f z = 0 → z.im = 0
+def DBN.deBruijnNewmanConstant : ℝ :=
+sInf {t | DBN.OnlyRealZeros (DBN.H t)}
+def RiemannHypothesis : Prop :=
+∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n, s = -2 * (↑n + 1)) → s ≠ 1 → s.re = 1 / 2
+DBN.summable_Φ_series : ∀ (u : ℝ),
+  Summable fun n =>
+    (2 * Real.pi ^ 2 * (↑n + 1) ^ 4 * Real.exp (9 * u) - 3 * Real.pi * (↑n + 1) ^ 2 * Real.exp (5 * u)) *
+      Real.exp (-Real.pi * (↑n + 1) ^ 2 * Real.exp (4 * u))
+DBN.integrableOn_H_integrand : ∀ (t : ℝ) (z : ℂ),
+  MeasureTheory.IntegrableOn (fun u => ↑(Real.exp (t * u ^ 2) * DBN.Φ u) * Complex.cos (z * ↑u)) (Set.Ioi 0)
+    MeasureTheory.volume
+'DBN.riemannHypothesis_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.newman_conjecture_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.newman_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.onlyRealZeros_H_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.deBruijnNewmanConstant_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.summable_Φ_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DBN.integrableOn_H_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]

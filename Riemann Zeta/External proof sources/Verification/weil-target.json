@@ -1,0 +1,11 @@
+{
+  "source": "weil",
+  "command": [
+    "lake",
+    "build",
+    "Weil.AlgebraicGeometry.EtaleCohomology.Trace.DeligneWeilConjecture"
+  ],
+  "first_diagnostic": "warning: StacksFrontier/Algebra/Homology/DerivedCategory/Products.lean:337:6: The `show` tactic should only be used to indicate intermediate goal states for readability.",
+  "exit": -15,
+  "gate": "failed"
+}

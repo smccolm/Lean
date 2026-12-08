@@ -1,0 +1,8 @@
+RUN lake env lean /work/roadmap-20261207/hardy-isolated-endpoints.lean
+'RiemannHypothesisProject.Hardy.nontrivial_criticalLine_zetaZero_set_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RiemannHypothesisProject.ComplexCompactExhaustion.mathlib_RH_iff_fullZetaLiCoefficient_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HARDY TARGETS PASS

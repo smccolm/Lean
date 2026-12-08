@@ -1,0 +1,8 @@
+{
+  "gate": "zero diagnostics",
+  "status": "failed",
+  "source": "ramanujan",
+  "warnings_seen": 208,
+  "first_relevant_diagnostic": "warning: RamanujanPetersson/EllipticCurve/JLine/VarChange.lean:84:24: Numeric projections are disallowed.",
+  "decision": "Ended this build after the strict warning gate failed."
+}

@@ -1,0 +1,4 @@
+RUN lake build
+Build completed successfully (3656 jobs).
+RUN lake env lean Audit.lean
+'AlpogeRHCore1.zeroFreeRegion' depends on axioms: [propext, Classical.choice, Quot.sound]

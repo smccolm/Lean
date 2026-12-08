@@ -1,0 +1,10 @@
+
+# The Lean Pool project `generalized-riemann-hypothesis` (LeanPool/lean-pool, commit 8ba47778),
+# copied into `grh/`; see extras/unconditional/README.md.
+[[lean_lib]]
+name = "LeanPool"
+srcDir = "grh"
+roots = ["LeanPool.GeneralizedRiemannHypothesis"]
+
+[[lean_lib]]
+name = "Unconditional"

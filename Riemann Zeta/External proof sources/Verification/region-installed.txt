@@ -1,0 +1,7 @@
+RUN lake build
+Build completed successfully (3656 jobs).
+RUN python3 /work/roadmap-20261207/check.py region /work/roadmap-20261207/installed-region
+Build completed successfully (3656 jobs).
+'AlpogeRHCore1.zeroFreeRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS region
+INSTALLED PASS region

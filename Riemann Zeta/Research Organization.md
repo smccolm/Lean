@@ -14,6 +14,8 @@ The [December 1, 2026 RH map](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid
 
 Each corridor contains numbered node directories matching the map. These are stable homes for source material, research notes, and Lean packages as each line of work matures. The placeholders do not claim that their corresponding results have been formalized.
 
+The [December 7 external proof sources](External%20proof%20sources/README.md) index maps 21 pinned repositories to 38 roadmap nodes and records the exact scope of each local check.
+
 ## Current formalizations and groundwork
 
 The December roadmap includes two Lean 4.36.0 packages published by Google DeepMind.

@@ -1,0 +1,11 @@
+RUN git apply --check /work/roadmap-20261207/hardy-strict.patch
+RUN git apply /work/roadmap-20261207/hardy-strict.patch
+RUN python3 /work/roadmap-20261207/check-hardy.py hardy .
+Build completed successfully (3764 jobs).
+'RiemannHypothesisProject.Hardy.nontrivial_criticalLine_zetaZero_set_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RiemannHypothesisProject.ComplexCompactExhaustion.mathlib_RH_iff_fullZetaLiCoefficient_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS hardy

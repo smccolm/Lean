@@ -1,0 +1,36 @@
+{
+  "source": "duarte",
+  "completed_build_in_log": false,
+  "warning_lines": 21,
+  "examples": [
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:32:100: This line exceeds the 100 character limit, please shorten it!",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:127:36: Try `simp at hs` instead of `simpa using hs`",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:171:34: Try `simp at hk` instead of `simpa using hk`",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:139:100: This line exceeds the 100 character limit, please shorten it!",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:152:100: This line exceeds the 100 character limit, please shorten it!",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:185:100: This line exceeds the 100 character limit, please shorten it!",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:188:100: This line exceeds the 100 character limit, please shorten it!",
+    "warning: LeanLab/Riemann/ComplexLaplaceGamma.lean:205:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  ],
+  "checked_output": [
+    "RUN lake build"
+  ],
+  "runner_record": {
+    "project": "duarte",
+    "lean": "4.31.0",
+    "dependencies": {
+      "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+      "plausible": "63045536fe95024e6c18fc7b48e03f506701c5bc",
+      "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "importGraph": "5c7542ed018c78194f1e2b903eaf6a792b74c03d",
+      "proofwidgets": "24b0d9dc081c5423f8eec7e866c441e5184f29d9",
+      "aesop": "e3cb2f741431ce31bf73549fb52316a57368b06f",
+      "Qq": "f46324995fca5f0483b742e4eb4daec7f4ee50d2",
+      "batteries": "fa08db58b30eb033edcdab331bba000827f9f785",
+      "Cli": "92564e5770e4d09f2d86dfbf8ada1e9c715b384c"
+    },
+    "result": "failed",
+    "stage": "build",
+    "detail": "Command '['lake', 'build']' died with <Signals.SIGTERM: 15>."
+  }
+}
