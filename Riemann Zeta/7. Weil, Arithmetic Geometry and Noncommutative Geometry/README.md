@@ -13,3 +13,5 @@ This directory mirrors the corresponding corridor in the [December 2026 RH map](
 - [84 Alpöge with Claude, 2026](84%20Alpoge,%202026/README.md) — Lean proof of classical RH and GRH for Dirichlet characters, with published independent kernel checks.
 - [85 Masullo, 2026](85%20Masullo%2C%202026/README.md) archives the proposed Hecke GRH argument and its incomplete formalization.
 - [86 Abelian ERH, 2026](86%20Abelian%20ERH,%202026/README.md) gives the Dedekind-zeta consequence of node 84 for all finite abelian extensions of ℚ.
+- [89 Anonymous Gaussian RH, 2026](89%20Anonymous%20Gaussian%20RH%2C%202026/README.md) verifies five results on zeta and Hecke L-functions.
+- [90 Anonymous Automorphic RH, 2026](90%20Anonymous%20Automorphic%20RH%2C%202026/README.md) is a placeholder.

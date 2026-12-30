@@ -1,5 +1,9 @@
 # Third-Party Notices
 
+## Node 89 · Anonymous Gaussian RH, 2026
+
+The [649-module selection](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Proof/CHANGES.md) adapts the import closure of [RiemannHypothesisAndCodes.lean](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean) from `constantterm/gln` under the [Apache License 2.0](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Proof/LICENSE). [Original SHA-256 hashes](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Verification/Original.sha256) and the [local patch](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Verification/Changes.patch.gz) identify the changes.
+
 ## PrimeNumberTheoremAnd (PNT+)
 
 The files under `9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026/GuthMaynardExternal/PNT/` are adapted from

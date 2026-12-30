@@ -1,0 +1,49 @@
+Supplementary foundation check on 2026-12-30. Run from the Riemann Zeta root.
+
+lake env lean --stdin
+
+import RiemannZeta
+import PublicationContract
+#lint in GuthMaynard
+#lint in GuthMaynardExternal
+#lint in HardyZ
+#lint in Nonvanishing
+#lint in CompletedZetaSymmetry
+#lint in FiniteDirichletPolynomial
+#lint in CrossNormProduct
+#lint in PublicationContract
+
+Exit code 0
+
+-- Found 0 errors in 9074 declarations (plus 7021 automatically generated ones) in GuthMaynard with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 275 declarations (plus 883 automatically generated ones) in GuthMaynardExternal with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 13 declarations (plus 3 automatically generated ones) in HardyZ with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 3 declarations (plus 0 automatically generated ones) in Nonvanishing with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 9 declarations (plus 1 automatically generated ones) in CompletedZetaSymmetry with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 9 declarations (plus 0 automatically generated ones) in FiniteDirichletPolynomial with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 8 declarations (plus 0 automatically generated ones) in CrossNormProduct with 16 linters
+
+
+-- All linting checks passed!
+-- Found 0 errors in 11 declarations (plus 17 automatically generated ones) in PublicationContract with 16 linters
+
+
+-- All linting checks passed!

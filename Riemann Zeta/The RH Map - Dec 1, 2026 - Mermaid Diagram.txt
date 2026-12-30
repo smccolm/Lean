@@ -2,6 +2,7 @@
 %% Nodes 84–86 record the Alpöge release, the Masullo project and the abelian ERH deduction.
 
 %% 7 December 2026: DeepMind packages added at nodes 60 and 67.
+%% 30 December 2026. Node 89 has five checked results. Node 90 is reserved.
 flowchart LR
 
     RH(("RIEMANN HYPOTHESIS"))
@@ -113,6 +114,8 @@ flowchart LR
         N84["84 Alpöge with Claude, 2026<br/>RH and Dirichlet GRH"]
         N85["85 Masullo, 2026<br/>Proposed Hecke GRH proof · incomplete"]
         N86["86 Abelian ERH, 2026<br/>Unconditional for finite abelian extensions of ℚ"]
+        N89["89 Anonymous Gaussian RH, 2026<br/>Classical RH · Hecke L-functions<br/>Prime ideal sums"]
+        N90["90 Anonymous Automorphic RH, 2026<br/>Reserved"]
     end
 
     subgraph PHYSICS["Quantum chaos, random matrices and spectral physics"]
@@ -270,6 +273,7 @@ flowchart LR
     FFRH -. Stepanov analogy .-> N84
     N84 ==>|independently machine-checked Lean proof| RH
     N84 ==>|Dirichlet GRH and Kronecker–Weber| N86
+    N89 ==>|Main.riemann| RH
     FFRH -.-> WEILPOS
     FFRH -.-> HP
 
@@ -340,7 +344,9 @@ flowchart LR
     class N16,N21,N26,N37,N41,N53,N57,N62,N64,N65,N66,N68,N72,N76,N79,N80,N82 pair;
     class N06,N11,N15,N23,N31,N32,N35,N40,N42,N44,N60 criteria;
     class N12,N20,N30,N45,N52,N55 heat;
-    class N10,N18,N29,N34,N39,N43,N48,N70,N84,N85,N86 geom;
+    class N10,N18,N29,N34,N39,N43,N48,N70,N84,N85,N86,N89 geom;
+    classDef pending fill:#fff3d8,stroke:#91601b,stroke-width:2px,stroke-dasharray:5 3,color:#452e0a;
+    class N90 pending;
     class N25,N27,N33,N38,N49,N50,N59,N61,N75 physics;
     class N14,N56 compute;
     class LINE,DENS1,ZD,PCC,PRIMES,PEXC,WEILPOS,HP,RMT,DBN,FFRH,COMP hub;

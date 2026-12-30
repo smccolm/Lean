@@ -1,0 +1,30 @@
+'GaussianFoundations.Main.riemann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.hecke_ideles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.hecke_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.primeSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified direct proof dependency: GaussianFoundations.Main.riemann uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.riemann uses GaussianFoundations.WeilBound.zeta
+Verified direct proof dependency: GaussianFoundations.Main.hecke uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.hecke uses GaussianFoundations.WeilBound.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.Main.hecke_ideles uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.hecke_ideles uses GaussianFoundations.WeilBound.idelic
+Verified direct proof dependency: GaussianFoundations.Main.hecke_ideles uses GaussianFoundations.sameCharacters
+Verified direct proof dependency: GaussianFoundations.Main.hecke_line uses GaussianFoundations.Main.hecke
+Verified direct proof dependency: GaussianFoundations.Main.hecke_line uses GaussianFoundations.Statement.RiemannHypothesis.criticalLine
+Verified direct proof dependency: GaussianFoundations.Main.primeSums uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.primeSums uses GaussianFoundations.WeilBound.primeSums
+Verified direct proof dependency: GaussianFoundations.Join.weilBound uses GaussianFoundations.Theta.weilBound
+Verified direct proof dependency: GaussianFoundations.WeilBound.zeta uses GaussianFoundations.WeilBound.dirichlet
+Verified direct proof dependency: GaussianFoundations.WeilBound.zeta uses GaussianFoundations.HeckeCharacters₂.zeta
+Verified direct proof dependency: GaussianFoundations.WeilBound.riemannHypothesis uses GaussianFoundations.HeckeCharacters₂.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.WeilBound.idelic uses GaussianFoundations.WeilBound.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.WeilBound.idelic uses GaussianFoundations.HeckeCharacters₂.idelic
+Verified direct proof dependency: GaussianFoundations.sameCharacters uses GaussianFoundations.HeckeCharacters₂.sameCharacters
+Verified direct proof dependency: GaussianFoundations.WeilBound.primeSums uses GaussianFoundations.WeilBound.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.WeilBound.primeSums uses GaussianFoundations.Statement.Hecke.primeSums
+Node 89: 649 modules, 29899 constants, 21876 theorems audited
+-- Found 0 errors in 17053 declarations (plus 12684 automatically generated ones) in GaussianModel with 15 linters
+
+
+-- All linting checks passed!

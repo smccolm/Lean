@@ -1,5 +1,9 @@
 # Third-Party Notices
 
+## Node 89 · Anonymous Gaussian RH, 2026
+
+The [649-module selection](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Proof/CHANGES.md) adapts the import closure of [RiemannHypothesisAndCodes.lean](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean) from `constantterm/gln` under the [Apache License 2.0](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Proof/LICENSE). [Original SHA-256 hashes](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Verification/Original.sha256) and the [local patch](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/Verification/Changes.patch.gz) identify the changes.
+
 The root `LICENSE` applies only to original repository material for which the
 repository owner holds the relevant rights. It does not relicense third-party
 source code, papers, books, scans, TeX archives, datasets, database snapshots,

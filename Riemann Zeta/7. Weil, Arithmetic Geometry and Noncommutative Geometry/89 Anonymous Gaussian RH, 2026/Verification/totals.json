@@ -1,0 +1,32 @@
+{
+  "files": 649,
+  "changed": 539,
+  "added_docs": 2824,
+  "lines": 93244,
+  "statements": [
+    [
+      "RiemannHypothesisAndCodes",
+      true
+    ],
+    [
+      "Statement/HeckeRiemannHypothesis",
+      true
+    ],
+    [
+      "Statement/CriticalLine",
+      true
+    ],
+    [
+      "Assembly/RiemannHypothesis",
+      true
+    ],
+    [
+      "Assembly/CriticalLine",
+      true
+    ],
+    [
+      "Hecke/Main",
+      true
+    ]
+  ]
+}

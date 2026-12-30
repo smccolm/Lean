@@ -1,0 +1,170 @@
+Wed Dec 30 20:36:41 UTC 2026
+PASS source integrity and 649-file manifest
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+✔ [9336/9573] Built GaussianModel.Foundations.Places.Ideal.Basic (47s)
+✔ [9341/9573] Built GaussianModel.Foundations.RiemannRoch.Regular (48s)
+✔ [9342/9573] Built GaussianModel.Foundations.Cube.InfinitelyManySites.OperatorLimits (48s)
+✔ [9346/9573] Built GaussianModel.Foundations.Classes.PartialEmbeddings (49s)
+✔ [9378/9573] Built GaussianModel.Foundations.Places.Length (49s)
+✔ [9379/9573] Built GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.Abelian (49s)
+✔ [9384/9573] Built GaussianModel.Foundations.ChargedBits.Charge (49s)
+✔ [9388/9573] Built GaussianModel.Foundations.Ideles.Main (51s)
+✔ [9422/9573] Built GaussianModel.Foundations.CategoriesAndStructures.Codes (52s)
+✔ [9452/9573] Built GaussianModel.Foundations.RiemannRoch.Lemmas (7.4s)
+✔ [9453/9573] Built GaussianModel.Foundations.Places.Ideal.LatticeOrder (8.0s)
+✔ [9454/9573] Built GaussianModel.Foundations.Graphs.Heights.WordsCutDivisor (8.3s)
+✔ [9455/9573] Built GaussianModel.Foundations.Places.Basic (8.7s)
+✔ [9456/9573] Built GaussianModel.Foundations.RiemannRoch.Basic (10s)
+✔ [9457/9573] Built GaussianModel.Foundations.RiemannRoch.Tower (8.9s)
+✔ [9458/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.RankOneReduction (8.2s)
+✔ [9459/9573] Built GaussianModel.Foundations.Places.Ideal.IndependentLatticeOrders (9.1s)
+✔ [9460/9573] Built GaussianModel.Foundations.Places.QuotientProducts (8.5s)
+✔ [9461/9573] Built GaussianModel.Foundations.Fibres.SortedChains (8.8s)
+✔ [9462/9573] Built GaussianModel.Foundations.Places.Values (10s)
+✔ [9463/9573] Built GaussianModel.Foundations.Categories.Frames.Charts (10s)
+✔ [9464/9573] Built GaussianModel.Foundations.Graphs.Heights.Sections (11s)
+✔ [9465/9573] Built GaussianModel.Foundations.RiemannRoch.Values (10s)
+✔ [9466/9573] Built GaussianModel.Foundations.Places.Orders.SmithSheafOrder (10s)
+✔ [9467/9573] Built GaussianModel.Foundations.Curve.GenericPointExistence (8.7s)
+✔ [9468/9573] Built GaussianModel.Foundations.Categories.Completion.TensorFactor (13s)
+✔ [9469/9573] Built GaussianModel.Foundations.CodesAndCurves.PurePlaces (9.4s)
+✔ [9470/9573] Built GaussianModel.Foundations.Orbits.Congruence (9.6s)
+✔ [9471/9573] Built GaussianModel.Foundations.Fibres.EnoughSections (10s)
+✔ [9472/9573] Built GaussianModel.Foundations.Categories.Frames.Words (9.5s)
+✔ [9473/9573] Built GaussianModel.Foundations.Graphs.Excess (10s)
+✔ [9474/9573] Built GaussianModel.Foundations.Categories.Frames.StrictFactors (10s)
+✔ [9475/9573] Built GaussianModel.Foundations.Graphs.Heights.SpanSheaves (10s)
+✔ [9476/9573] Built GaussianModel.Foundations.RiemannRoch.Representatives (8.5s)
+✔ [9477/9573] Built GaussianModel.Foundations.Categories.Frames.LimitOfCharts (14s)
+✔ [9478/9573] Built GaussianModel.Foundations.Curve.PurePlaces (8.7s)
+✔ [9479/9573] Built GaussianModel.Foundations.CodesAndCurves.Points (8.1s)
+✔ [9480/9573] Built GaussianModel.Foundations.Places.Orders.Products (9.8s)
+✔ [9481/9573] Built GaussianModel.Foundations.MovingDivisors.Defs (8.9s)
+✔ [9482/9573] Built GaussianModel.Foundations.Graphs.Boxes.Nakayama (8.3s)
+✔ [9483/9573] Built GaussianModel.Foundations.Categories.Frames.FrameIndependence (10s)
+✔ [9484/9573] Built GaussianModel.Foundations.Categories.Frames.WordSequences (9.0s)
+✔ [9485/9573] Built GaussianModel.Foundations.RiemannRoch.Resolutions (10s)
+✔ [9486/9573] Built GaussianModel.Foundations.Statement.Curves (9.1s)
+✔ [9487/9573] Built GaussianModel.Foundations.MovingDivisors.Vanishing (9.4s)
+✔ [9488/9573] Built GaussianModel.Foundations.Graphs.Defs (9.5s)
+✔ [9489/9573] Built GaussianModel.Foundations.Fibres.Defs (9.6s)
+✔ [9490/9573] Built GaussianModel.Foundations.Graphs.Boxes.Sorting (10s)
+✔ [9491/9573] Built GaussianModel.Foundations.MovingDivisors.Sheaf (11s)
+✔ [9492/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.Convergence (12s)
+✔ [9493/9573] Built GaussianModel.Foundations.Places.Orders.Norm (12s)
+✔ [9494/9573] Built GaussianModel.Foundations.Places.Orders.WordsAndQuantiles (12s)
+✔ [9495/9573] Built GaussianModel.Foundations.RiemannRoch.LagrangeInterpolation (11s)
+✔ [9496/9573] Built GaussianModel.Foundations.Categories.Frames.DirectSums (14s)
+✔ [9497/9573] Built GaussianModel.Foundations.Categories.Frames.Expressions (12s)
+✔ [9498/9573] Built GaussianModel.Foundations.Graphs.Heights.Defs (10s)
+✔ [9499/9573] Built GaussianModel.Foundations.Graphs.IsolatedCode (12s)
+✔ [9500/9573] Built GaussianModel.Foundations.Orbits.ClosedOrbits (12s)
+✔ [9501/9573] Built GaussianModel.Foundations.MovingDivisors.Kernel (10s)
+✔ [9502/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.Operations (11s)
+✔ [9503/9573] Built GaussianModel.Foundations.Graphs.Boxes.SheavesOnSquare (12s)
+✔ [9504/9573] Built GaussianModel.Foundations.Places.Orders.GridRule (13s)
+✔ [9505/9573] Built GaussianModel.Foundations.Categories.Frames.IncreasingConstants (11s)
+✔ [9506/9573] Built GaussianModel.Foundations.MovingDivisors.Basic (19s)
+✔ [9507/9573] Built GaussianModel.Foundations.RiemannRoch.ConstantLimit (13s)
+✔ [9508/9573] Built GaussianModel.Foundations.Orbits.Primes (9.0s)
+✔ [9509/9573] Built GaussianModel.Foundations.MovingDivisors.Construction (11s)
+✔ [9510/9573] Built GaussianModel.Foundations.Graphs.Heights.KernelHeight (14s)
+✔ [9511/9573] Built GaussianModel.Foundations.Graphs.Boxes.ChineseRemainder (11s)
+✔ [9512/9573] Built GaussianModel.Foundations.Graphs.Boxes.FactorExchange (12s)
+✔ [9513/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.Sections (13s)
+✔ [9514/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.Quantile (13s)
+✔ [9515/9573] Built GaussianModel.Foundations.Categories.Frames.Kernels (18s)
+✔ [9516/9573] Built GaussianModel.Foundations.Fibres.Overlap (13s)
+✔ [9517/9573] Built GaussianModel.Foundations.Fibres.PlacesAsConstants (12s)
+✔ [9518/9573] Built GaussianModel.Foundations.Categories.Frames.Existence (14s)
+✔ [9519/9573] Built GaussianModel.Foundations.MovingDivisors.Parts (11s)
+✔ [9520/9573] Built GaussianModel.Foundations.Graphs.SingleSheet (11s)
+✔ [9521/9573] Built GaussianModel.Foundations.Graphs.Heights.Main (10s)
+✔ [9522/9573] Built GaussianModel.Foundations.Graphs.Boxes.SliceFormulas (10s)
+✔ [9523/9573] Built GaussianModel.Foundations.MovingDivisors.GenericPoint (13s)
+✔ [9524/9573] Built GaussianModel.Foundations.Places.Orders.Formula (23s)
+✔ [9525/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.Length (11s)
+✔ [9526/9573] Built GaussianModel.Foundations.RiemannRoch.Sections (15s)
+✔ [9527/9573] Built GaussianModel.Foundations.Graphs.DivisorKernels (19s)
+✔ [9528/9573] Built GaussianModel.Foundations.Categories.Frames.Main (9.6s)
+✔ [9529/9573] Built GaussianModel.Foundations.Fibres.Vanishing (12s)
+✔ [9530/9573] Built GaussianModel.Foundations.MovingDivisors.RegularDivisors.Main (7.6s)
+✔ [9531/9573] Built GaussianModel.Foundations.Graphs.OrderScale (10s)
+✔ [9532/9573] Built GaussianModel.Foundations.Fibres.LeadingCoefficients (13s)
+✔ [9533/9573] Built GaussianModel.Foundations.MovingDivisors.ThinLayers (13s)
+✔ [9534/9573] Built GaussianModel.Foundations.Places.Main (11s)
+✔ [9535/9573] Built GaussianModel.Foundations.RiemannRoch.ZeroEstimate (12s)
+✔ [9536/9573] Built GaussianModel.Foundations.Graphs.SubspaceDrift (14s)
+✔ [9537/9573] Built GaussianModel.Foundations.Graphs.Normalisation (9.4s)
+✔ [9538/9573] Built GaussianModel.Foundations.MovingDivisors.Main (7.9s)
+✔ [9539/9573] Built GaussianModel.Foundations.CodesAndCurves.Main (7.5s)
+✔ [9540/9573] Built GaussianModel.Foundations.Graphs.ProfileDivisors (12s)
+✔ [9541/9573] Built GaussianModel.Foundations.RiemannRoch.ResolvedRiemannRoch (9.8s)
+✔ [9542/9573] Built GaussianModel.Foundations.Fibres.BoundedWidth (16s)
+✔ [9543/9573] Built GaussianModel.Foundations.Graphs.Basic (10s)
+✔ [9544/9573] Built GaussianModel.Foundations.Graphs.Boxes.BoxSymmetries (10s)
+✔ [9545/9573] Built GaussianModel.Foundations.Graphs.TranslationDegree (11s)
+✔ [9546/9573] Built GaussianModel.Foundations.Graphs.CodeModulus (11s)
+✔ [9547/9573] Built GaussianModel.Foundations.CodesAndCurves.CodesAnyClasses (14s)
+✔ [9548/9573] Built GaussianModel.Foundations.Fibres.Main (11s)
+✔ [9549/9573] Built GaussianModel.Foundations.Graphs.Thickness (8.2s)
+✔ [9550/9573] Built GaussianModel.Foundations.Orbits.Staircase (10s)
+✔ [9551/9573] Built GaussianModel.Foundations.RiemannRoch.SheafSections (14s)
+✔ [9552/9573] Built GaussianModel.Foundations.Graphs.Boxes.QuantileSheaves (12s)
+✔ [9553/9573] Built GaussianModel.Foundations.Categories.RescaledCodes.PrimeIntervals (9.0s)
+✔ [9554/9573] Built GaussianModel.Foundations.Assembly.HypothesisComparison (10s)
+✔ [9555/9573] Built GaussianModel.Foundations.Categories.RescaledCodes.FiniteOffsetTestObjects (10s)
+✔ [9556/9573] Built GaussianModel.Foundations.RiemannRoch.Main (8.0s)
+✔ [9557/9573] Built GaussianModel.Foundations.Graphs.Boxes.Main (9.1s)
+✔ [9558/9573] Built GaussianModel.Foundations.Orbits.IndependentConditions (12s)
+✔ [9559/9573] Built GaussianModel.Foundations.Categories.RescaledCodes.HiddenLimitDivisors (10s)
+✔ [9560/9573] Built GaussianModel.Foundations.Graphs.Main (9.5s)
+✔ [9561/9573] Built GaussianModel.Foundations.Categories.Completion.SectionIndependence (11s)
+✔ [9562/9573] Built GaussianModel.Foundations.Orbits.Bezout (10s)
+✔ [9563/9573] Built GaussianModel.Foundations.Categories.RescaledCodes.Codes (10s)
+✔ [9564/9573] Built GaussianModel.Foundations.Orbits.Theorems (8.3s)
+✔ [9565/9573] Built GaussianModel.Foundations.Categories.Completion.Main (15s)
+✔ [9566/9573] Built GaussianModel.Foundations.Orbits.Main (7.8s)
+✔ [9567/9573] Built GaussianModel.Foundations.Assembly.CurveTheorems (7.6s)
+✔ [9568/9573] Built GaussianModel.Foundations.Categories.RescaledCodes.Kernels (7.7s)
+✔ [9569/9573] Built GaussianModel.Foundations.Assembly.RiemannHypothesis (7.9s)
+✔ [9570/9573] Built GaussianModel.Foundations.Categories.RescaledCodes.Main (7.0s)
+✔ [9571/9573] Built GaussianModel.Foundations.Categories.Main (8.0s)
+✔ [9572/9573] Built GaussianModel.Foundations.RiemannHypothesisAndCodes (7.0s)
+Build completed successfully (9573 jobs).
+PASS Lake build
+'GaussianFoundations.Main.riemann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.hecke_ideles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.hecke_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Main.primeSums' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified direct proof dependency: GaussianFoundations.Main.riemann uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.riemann uses GaussianFoundations.WeilBound.zeta
+Verified direct proof dependency: GaussianFoundations.Main.hecke uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.hecke uses GaussianFoundations.WeilBound.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.Main.hecke_ideles uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.hecke_ideles uses GaussianFoundations.WeilBound.idelic
+Verified direct proof dependency: GaussianFoundations.Main.hecke_ideles uses GaussianFoundations.sameCharacters
+Verified direct proof dependency: GaussianFoundations.Main.hecke_line uses GaussianFoundations.Main.hecke
+Verified direct proof dependency: GaussianFoundations.Main.hecke_line uses GaussianFoundations.Statement.RiemannHypothesis.criticalLine
+Verified direct proof dependency: GaussianFoundations.Main.primeSums uses GaussianFoundations.Join.weilBound
+Verified direct proof dependency: GaussianFoundations.Main.primeSums uses GaussianFoundations.WeilBound.primeSums
+Verified direct proof dependency: GaussianFoundations.Join.weilBound uses GaussianFoundations.Theta.weilBound
+Verified direct proof dependency: GaussianFoundations.WeilBound.zeta uses GaussianFoundations.WeilBound.dirichlet
+Verified direct proof dependency: GaussianFoundations.WeilBound.zeta uses GaussianFoundations.HeckeCharacters₂.zeta
+Verified direct proof dependency: GaussianFoundations.WeilBound.riemannHypothesis uses GaussianFoundations.HeckeCharacters₂.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.WeilBound.idelic uses GaussianFoundations.WeilBound.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.WeilBound.idelic uses GaussianFoundations.HeckeCharacters₂.idelic
+Verified direct proof dependency: GaussianFoundations.sameCharacters uses GaussianFoundations.HeckeCharacters₂.sameCharacters
+Verified direct proof dependency: GaussianFoundations.WeilBound.primeSums uses GaussianFoundations.WeilBound.riemannHypothesis
+Verified direct proof dependency: GaussianFoundations.WeilBound.primeSums uses GaussianFoundations.Statement.Hecke.primeSums
+Node 89: 649 modules, 29899 constants, 21876 theorems audited
+-- Found 0 errors in 17053 declarations (plus 12684 automatically generated ones) in GaussianModel with 15 linters
+
+
+-- All linting checks passed!
+PASS all five statements, direct dependencies, all constants, lint and import coverage
+replaying GaussianModel.Foundations.RiemannHypothesisAndCodes with --fresh
+PASS fresh kernel replay
+Wed Dec 30 21:14:26 UTC 2026
+PASS node 89
