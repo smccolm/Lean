@@ -36,6 +36,23 @@ both retained regressions, executes the exhaustive dependency audit, and runs
 all project linters. Any Lean warning, tactic suggestion, linter finding,
 unclassified file, failed output gate, or nonzero stage fails the run.
 
+## Declaration coverage
+
+Batteries selects declarations by their Lean module prefix. The foundation root
+`RiemannZeta.lean` contains only imports. `Lint.lean` runs the full default set on
+the eight prefixes found in its import graph. The Lean 4.30.0 baseline is 9,402
+declarations plus 7,925 generated declarations, with 16 linters per prefix.
+
+The verifier checks the observed prefixes against the root graph and the
+per-prefix minimum counts in [lint_coverage.ps1](../scripts/lint_coverage.ps1).
+It fails on missing or duplicate reports, a drop below a declaration minimum,
+a reduced linter count or a skipped slow check. The JSON manifest records the
+counts and coverage failures under `lintCoverage`. When adding a new module
+prefix, update both the Lean checks and the coverage contract.
+
+Run the coverage regression tests from the project directory with
+`powershell -NoProfile -ExecutionPolicy Bypass -File verification/test_lint_coverage.ps1`.
+
 The former hosted workflow was retired during repository consolidation after
 historical runs `33258211182` and `33278864901` ended with external exit `143`
 before artifact upload. No hosted PASS or artifact is claimed. Local execution

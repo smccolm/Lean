@@ -8,7 +8,10 @@ param(
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version Latest
 
-$VerifierVersion = "gm-foundation-freeze-v1"
+$VerifierVersion = "gm-foundation-freeze-v2"
+$CoverageScript = Join-Path $PSScriptRoot "lint_coverage.ps1"
+. $CoverageScript
+$LintCoverage = $null
 $ProjectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $FoundationRelative = "9. Zero Density, Large Values and Prime Transfer/71 Guth-Maynard, 2026"
 $FoundationRoot = (Resolve-Path (Join-Path $ProjectRoot $FoundationRelative)).Path
@@ -178,6 +181,17 @@ function Invoke-LakeStage([string]$Name, [string[]]$Arguments,
   if ($BuiltInfoLines.Count -ne 0) { $StageFailed = $true }
   if ($LinterFailureLines.Count -ne 0) { $StageFailed = $true }
 
+  if ($AllowLintInfo) {
+    $RootModules = @($ModuleClassification | Where-Object { $_.classification -eq "ROOT_GRAPH" } |
+      ForEach-Object { $_.module })
+    $script:LintCoverage = Get-FoundationLintCoverage -Lines $StageOutput.ToArray() -RootModules $RootModules
+    Write-VerificationLine "Lint coverage: $($LintCoverage.declarations) declarations plus $($LintCoverage.generated) generated across $($LintCoverage.prefixes.Count) prefixes"
+    foreach ($Problem in $LintCoverage.problems) {
+      Write-VerificationLine "FAIL [lint coverage] $Problem"
+      $StageFailed = $true
+    }
+  }
+
   if ($StageFailed) {
     $Failures.Add($Name)
     Write-VerificationLine "FAIL: $Name (exit=$ExitCode warnings=$($WarningLines.Count) tactic-info=$($TacticInfoLines.Count) built-info=$($BuiltInfoLines.Count) linter=$($LinterFailureLines.Count))"
@@ -215,6 +229,12 @@ function Test-ModuleClosure {
   $LocalModules = @{}
   $RootFile = Join-Path $FoundationRoot "RiemannZeta.lean"
   $LocalModules["RiemannZeta"] = $RootFile
+  # Lint.lean checks the imported prefixes. Guard the import-only root too.
+  $RootText = ConvertTo-LeanCommentMaskedText ([System.IO.File]::ReadAllText($RootFile))
+  if ($RootText -cmatch '(?m)^[ \t]*(?!import\s)\S') {
+    $Failures.Add("root contains code outside the declaration lint prefixes")
+    Write-VerificationLine "FAIL [lint coverage] RiemannZeta.lean must contain only imports until its declarations have a lint gate"
+  }
   $SourceRoot = $FoundationRoot
   foreach ($File in Get-ChildItem -LiteralPath $SourceRoot -Recurse -File -Filter "*.lean") {
     if ($File.FullName -eq $RootFile) { continue }
@@ -407,6 +427,8 @@ $Result = [ordered]@{
   schemaVersion = 1
   verifierVersion = $VerifierVersion
   verifierSha256 = $VerifierHash
+  lintCoverageSha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $CoverageScript).Hash.ToLowerInvariant()
+  lintCoverage = $LintCoverage
   publicationContractVersion = $ContractVersion
   mode = $Mode
   status = $FinalStatus

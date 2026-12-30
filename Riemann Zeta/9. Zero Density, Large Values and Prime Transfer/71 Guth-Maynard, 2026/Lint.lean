@@ -3,9 +3,16 @@ import RiemannZeta
 /-!
 # Release linter gate
 
-Run the complete default declaration-linter set over the `RiemannZeta`
-package.  The canonical verifier elaborates this file and treats every linter
-diagnostic as a release failure.
+Batteries selects declarations by module prefix. The import-only root has
+no declarations of its own. Run the full default set on every prefix in
+the foundation's import graph. The verifier checks the reported coverage.
 -/
 
-#lint in RiemannZeta
+#lint in GuthMaynard
+#lint in GuthMaynardExternal
+#lint in HardyZ
+#lint in Nonvanishing
+#lint in CompletedZetaSymmetry
+#lint in FiniteDirichletPolynomial
+#lint in CrossNormProduct
+#lint in PublicationContract

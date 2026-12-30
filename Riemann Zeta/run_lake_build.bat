@@ -1,5 +1,7 @@
 @echo off
 setlocal EnableExtensions
+rem Windows PowerShell needs its built-in modules even when launched from pwsh.
+set "PSModulePath=%SystemRoot%\System32\WindowsPowerShell\v1.0\Modules;%ProgramFiles%\WindowsPowerShell\Modules;%PSModulePath%"
 
 rem Thin Windows wrapper around the platform-neutral canonical verifier.
 cd /d "%~dp0"
