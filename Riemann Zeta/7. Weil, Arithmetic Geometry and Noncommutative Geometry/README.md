@@ -15,3 +15,4 @@ This directory mirrors the corresponding corridor in the [December 2026 RH map](
 - [86 Abelian ERH, 2026](86%20Abelian%20ERH,%202026/README.md) gives the Dedekind-zeta consequence of node 84 for all finite abelian extensions of ℚ.
 - [89 Anonymous Gaussian RH, 2026](89%20Anonymous%20Gaussian%20RH%2C%202026/README.md) verifies five results on zeta and Hecke L-functions.
 - [90 Anonymous Automorphic RH, 2026](90%20Anonymous%20Automorphic%20RH%2C%202026/README.md) is a placeholder.
+- [91 OpenAI Spectral RH, 2026](91%20OpenAI%20Spectral%20RH%2C%202026/README.md) identifies each central order of Riemann zeta with a finite eigenspace dimension and checks the full divisor and classical RH.

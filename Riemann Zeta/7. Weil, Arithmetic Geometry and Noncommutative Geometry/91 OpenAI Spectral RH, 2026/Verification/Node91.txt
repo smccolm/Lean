@@ -1,0 +1,58 @@
+Fri Jan  1 14:39:56 UTC 2027
+PASS source integrity and 13810-file manifest
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+✔ [17298/18323] Built OAI.NumberTheory.Langlands.BTGaussian (5.6s)
+✔ [18633/18739] Built OAI.NumberTheory.Langlands.ArithmeticIntersections.Measurements.Vertical.Glass.Insert (6.1s)
+✔ [18715/18739] Built OAI.NumberTheory.Langlands.FundamentalCurve.Spindle.Convolve (5.3s)
+✔ [18726/18739] Built OAI.NumberTheory.Langlands.FundamentalCurve.Mirror.ArrayMerge (4.2s)
+✔ [18738/18739] Built OAI.Riemann91 (121s)
+Build completed successfully (18739 jobs).
+PASS Lake build
+'Riemann91.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Riemann91.order_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Riemann91.riemann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Langlands.HeckeChar.Law.zeta_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Langlands.HeckeChar.mem_zeta_eigenspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified direct proof dependency: Riemann91.riemann uses OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_spectral
+Verified direct proof dependency: Riemann91.order_eq uses meromorphicOrderAt_congr
+Verified direct proof dependency: Riemann91.order_eq uses OAI.NumberTheory.Langlands.HeckeLFunctions.zeta_L_eq
+Verified direct proof dependency: Riemann91.order_eq uses OAI.NumberTheory.Langlands.MerUnits.meromorphicOrderAt_eq
+Verified direct proof dependency: Riemann91.spectral uses Riemann91.order_eq
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.FundamentalCurve.Tower.spectralPackage
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.HeckeLFunctions.FieldReport.hecke
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.HeckeChar.Law.central
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.HeckeChar.Law.finite
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.HeckeChar.Law.zeta_divisor
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.HeckeLFunctions.HaveHarmonic.proved
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.FundamentalCurve.HaveTower.proved
+Verified direct proof dependency: Riemann91.spectral uses OAI.NumberTheory.Langlands.ArithmeticIntersections.haveBase
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_spectral uses OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_of_grh
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_spectral uses OAI.NumberTheory.Langlands.HeckeLFunctions.heckeGRH_and_OpenStrip
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_of_grh uses OAI.NumberTheory.Langlands.HeckeLFunctions.zeta_L_eq
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.riemannHypothesis_of_grh uses OAI.NumberTheory.Langlands.HeckeLFunctions.zeta.ord_L
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.heckeGRH_and_OpenStrip uses OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic uses OAI.NumberTheory.Langlands.FundamentalCurve.Tower.spectralPackage
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic uses OAI.NumberTheory.Langlands.HeckeLFunctions.FieldReport.hecke
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic uses OAI.NumberTheory.Langlands.HeckeLFunctions.HaveHarmonic.proved
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic uses OAI.NumberTheory.Langlands.FundamentalCurve.HaveTower.proved
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.hecke_analytic uses OAI.NumberTheory.Langlands.ArithmeticIntersections.haveBase
+Verified direct proof dependency: OAI.NumberTheory.Langlands.FundamentalCurve.Tower.spectralPackage uses OAI.NumberTheory.Langlands.HeckeLFunctions.tower_package
+Verified direct proof dependency: OAI.NumberTheory.Langlands.FundamentalCurve.Tower.spectralPackage uses OAI.NumberTheory.Langlands.EulerData.determinantEta
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.tower_package uses OAI.NumberTheory.Langlands.HeckeLFunctions.package
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeLFunctions.package uses OAI.NumberTheory.Langlands.HeckeChar.law
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeChar.Law.zeta_divisor uses OAI.NumberTheory.Langlands.HeckeLFunctions.zeta.ord_L
+Verified direct proof dependency: OAI.NumberTheory.Langlands.HeckeChar.Law.zeta_divisor uses OAI.NumberTheory.Langlands.HeckeChar.pure_one
+Node 91: 13810 modules, 320295 constants, 209566 theorems audited
+-- Found 0 errors in 206741 declarations (plus 110108 automatically generated ones) in OAI with 15 linters
+
+
+-- All linting checks passed!
+PASS spectral statements, direct dependencies, all constants, lint and import coverage
+replaying OAI.Riemann91 with --fresh
+PASS fresh kernel replay
+Fri Jan  1 15:22:47 UTC 2027
+PASS node 91

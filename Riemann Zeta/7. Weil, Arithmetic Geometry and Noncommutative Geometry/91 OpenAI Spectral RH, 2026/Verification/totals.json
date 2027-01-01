@@ -1,0 +1,30 @@
+{
+  "files": 13810,
+  "changed": 6111,
+  "upstreamLines": 1674274,
+  "editedLines": 1705838,
+  "docs": 25406,
+  "checks": {
+    "OAI.NumberTheory.Langlands.FundamentalCurve.Tower.SpectralPackage": true,
+    "OAI.NumberTheory.Langlands.HeckeChar.HeckeLaw": true,
+    "OAI.NumberTheory.Langlands.HeckeChar.Specialize": true,
+    "OAI.NumberTheory.Langlands.HeckeLFunctions.Package": true,
+    "OAI.NumberTheory.Langlands.HeckeLFunctions.ZerosAndOpenStrip": true,
+    "OAI.NumberTheory.Langlands.HeckeLFunctions.Zeta": true
+  },
+  "manifest": "1548cd783ff6ef9a60ca79b4ec23c24f5b471687de7aee8aa8909f0f2d116de6",
+  "constants": 320295,
+  "theorems": 209566,
+  "lint": 206741,
+  "generatedLint": 110108,
+  "byAxiomCount": {
+    "0": 13384,
+    "1": 15912,
+    "2": 9081,
+    "3": 281918
+  },
+  "emptyModules": [
+    "OAI.ArithmeticGeometry.Langlands.ArithmeticIntersections.ShuffleClosure",
+    "OAI.Logic.Langlands.GeoClosure"
+  ]
+}

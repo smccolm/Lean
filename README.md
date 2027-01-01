@@ -10,6 +10,8 @@ Author: **S. McColm**
 
 ## Start here
 
+The [node 91 spectral proof](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/91%20OpenAI%20Spectral%20RH%2C%202026/README.md) checks zero multiplicities, the signed divisor and RH for Riemann zeta in a standalone Lean 4.34.1 project.
+
 The [node 89 proof](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/README.md) has its own Lean 4.34.1 verifier. [Node 90](Riemann%20Zeta/7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/90%20Anonymous%20Automorphic%20RH%2C%202026/README.md) is reserved for the automorphic results.
 
 | Area | Role | Entry point |

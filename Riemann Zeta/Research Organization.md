@@ -1,5 +1,7 @@
 # Research Organization
 
+**1 January 2027** · [91 OpenAI Spectral RH, 2026](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/91%20OpenAI%20Spectral%20RH%2C%202026/README.md) identifies the order of ζ at ½ + it with the complex dimension of a harmonic eigenspace. Its [verification record](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/91%20OpenAI%20Spectral%20RH%2C%202026/Verification/README.md) covers the signed divisor and classical RH as well.
+
 **30 December 2026** · [89 Anonymous Gaussian RH, 2026](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/README.md) adds a standalone Lean check of classical RH, three Hecke results and a prime ideal sum estimate. [90 Anonymous Automorphic RH, 2026](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/90%20Anonymous%20Automorphic%20RH%2C%202026/README.md) is reserved for later review.
 
 The [December 1, 2026 RH map](The%20RH%20Map%20-%20Dec%201,%202026%20-%20Mermaid%20Diagram.txt) organizes the research tree into nine corridors.
@@ -24,6 +26,8 @@ The December roadmap includes two Lean 4.36.0 packages published by Google DeepM
 
 - [Node 60](4.%20Equivalent%20Criteria%20and%20Functional-Analytic%20Reformulations/60%20Conrey,%202024/README.md) · *Character sums and the Riemann Hypothesis*. Nonnegativity of Conrey’s Liouville sine series on [0, ¼] implies RH. His character-sum positivity conjecture also implies RH and remains an explicit hypothesis.
 - [Node 67](5.%20Critical%20Line,%20Mollifiers%20and%20Proportions/67%20Conrey%20et%20al.,%202025/README.md) · *Short mollifiers of the Riemann zeta-function*. For every sufficiently small positive mollifier length θ, an admissible weight gives κ > 2θ/3. Conrey’s 1989 theorem [28] supplies the arithmetic link to the proportion of critical-line zeros.
+
+- [91 OpenAI Spectral RH, 2026](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/91%20OpenAI%20Spectral%20RH%2C%202026/README.md) belongs on the Hilbert–Pólya branch. It takes the rational field and trivial character in the rank-one construction. Higher-rank Langlands and Ramanujan results are outside this selection.
 
 - [89 Anonymous Gaussian RH, 2026](7.%20Weil%2C%20Arithmetic%20Geometry%20and%20Noncommutative%20Geometry/89%20Anonymous%20Gaussian%20RH%2C%202026/README.md) contains the 649-module import closure, the five statement checks and the proof dependency audit. It is independent of the Guth–Maynard package.
 

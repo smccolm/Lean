@@ -1,0 +1,5 @@
+/logs/
+/Proof/.lake/
+# Build and Env are Lean source namespaces in this selection.
+!/Proof/OAI/**/Build/
+!/Proof/OAI/**/Env/
